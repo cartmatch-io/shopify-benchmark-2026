@@ -1,0 +1,894 @@
+{
+  "profile": "data-package",
+  "name": "shopify-benchmark-2026",
+  "title": "Shopify Storefront Speed, Theme & App Stack Benchmark (2026/2027)",
+  "version": "1.1.0",
+  "homepage": "https://cartmatch.io/guides/shopify-speed-optimization-data",
+  "description": "Open, confounder-controlled empirical dataset covering 27,165 Shopify storefronts (CrUX mobile p75 2026-10 x HTTP Archive 2026-11-01), 15 themes (15/15 official demos), 100 live-verified DTC brands, and live-verified pricing (2026-12-23).",
+  "keywords": [
+    "shopify",
+    "core-web-vitals",
+    "crux",
+    "http-archive",
+    "ecommerce",
+    "web-performance",
+    "open-data"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0 International"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "CartMatch",
+      "path": "https://cartmatch.io",
+      "role": "publisher"
+    }
+  ],
+  "sources": [
+    {
+      "title": "CartMatch Interactive Benchmark Report",
+      "path": "https://cartmatch.io/guides/shopify-speed-optimization-data"
+    },
+    {
+      "title": "HTTP Archive",
+      "path": "https://httparchive.org"
+    },
+    {
+      "title": "Chrome UX Report (CrUX)",
+      "path": "https://developer.chrome.com/docs/crux"
+    }
+  ],
+  "resources": [
+    {
+      "name": "head-to-head-okendo-vs-yotpo-json",
+      "path": "head-to-head/okendo-vs-yotpo.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 20897,
+      "hash": "sha256:bbdf753f60aa71b6c50c4ec50536b0a3a15bff5926814be68aad088ba919db37",
+      "description": "Controlled head-to-head comparison: Okendo vs. Yotpo (n=3,744 excl. 98 overlap), stack affinity, pricing, 10 live examples."
+    },
+    {
+      "name": "head-to-head-rebuy-vs-aftersell-json",
+      "path": "head-to-head/rebuy-vs-aftersell.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 21639,
+      "hash": "sha256:a575b4b447acca3f14ab93d00751a086436e35c66e6ff675609f551b9ef7dbad",
+      "description": "Controlled head-to-head comparison: Rebuy vs. AfterSell (n=2,512 excl. 17 overlap), stack affinity, pricing, 10 live examples."
+    },
+    {
+      "name": "speed-benchmark-json",
+      "path": "speed-benchmark.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 564470,
+      "hash": "sha256:3d5c95acfbbc11e497d7e92b2a4d41d44eb1eaa74892b174cd5d4e45f5f9d7bb",
+      "description": "Full CrUX/HTTP Archive speed benchmarks (n=27,165), 9 HC3 log-linear OLS regressions, partial R^2, A/B & pixel taxes."
+    },
+    {
+      "name": "store-examples-100-csv",
+      "path": "store-examples-100.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "bytes": 107228,
+      "hash": "sha256:b9f0a1e34aa670e7a33b295314de2d09dcc4ee6393e6849ab5fd2ca600221e90",
+      "description": "100 unique, live-verified (HTTP 200, 2026-12-23) multi-SKU Shopify DTC brands across 8 categories.",
+      "schema": {
+        "fields": [
+          {
+            "name": "domain"
+          },
+          {
+            "name": "brand_name"
+          },
+          {
+            "name": "vertical_key"
+          },
+          {
+            "name": "vertical_label"
+          },
+          {
+            "name": "country_primary"
+          },
+          {
+            "name": "crux_rank_bucket"
+          },
+          {
+            "name": "size_tier"
+          },
+          {
+            "name": "published_products_count"
+          },
+          {
+            "name": "published_products_cap"
+          },
+          {
+            "name": "published_products_label"
+          },
+          {
+            "name": "median_price"
+          },
+          {
+            "name": "currency"
+          },
+          {
+            "name": "geo_currency_note"
+          },
+          {
+            "name": "marketplace_note"
+          },
+          {
+            "name": "on_sale_pct"
+          },
+          {
+            "name": "oos_var_pct"
+          },
+          {
+            "name": "theme_schema_name"
+          },
+          {
+            "name": "theme_price_tier"
+          },
+          {
+            "name": "shopify_complexity_score"
+          },
+          {
+            "name": "mobile_p75_lcp_ms"
+          },
+          {
+            "name": "mobile_p75_inp_ms"
+          },
+          {
+            "name": "mobile_p75_cls"
+          },
+          {
+            "name": "speed_percentile_vs_27k"
+          },
+          {
+            "name": "home_script_count"
+          },
+          {
+            "name": "apps_by_job"
+          },
+          {
+            "name": "detected_upsell_apps"
+          },
+          {
+            "name": "bq_upsell_apps_2026_11"
+          },
+          {
+            "name": "upsell_source_note"
+          },
+          {
+            "name": "est_stack_spend_range"
+          },
+          {
+            "name": "order_tax_apps_count"
+          },
+          {
+            "name": "pixel_total"
+          },
+          {
+            "name": "pixel_custom_count"
+          },
+          {
+            "name": "pixel_source"
+          },
+          {
+            "name": "pixel_parse_status"
+          },
+          {
+            "name": "has_ab_testing"
+          },
+          {
+            "name": "has_express_checkout_pdp"
+          },
+          {
+            "name": "cart_drawer_has_upsell"
+          },
+          {
+            "name": "native_complementary_empty_ratio"
+          },
+          {
+            "name": "shipping_threshold_live"
+          },
+          {
+            "name": "shipping_threshold_amount"
+          },
+          {
+            "name": "shipping_threshold_currency"
+          },
+          {
+            "name": "below_shipping_pct"
+          },
+          {
+            "name": "currency_mismatch"
+          },
+          {
+            "name": "currency_mismatch_detail"
+          },
+          {
+            "name": "new_skus_30d"
+          },
+          {
+            "name": "unique_tag_count_sample50"
+          },
+          {
+            "name": "strength_data_backed"
+          },
+          {
+            "name": "observable_gap_data_backed"
+          },
+          {
+            "name": "live_verified_2026_12_23"
+          },
+          {
+            "name": "http_status_live"
+          },
+          {
+            "name": "og_image_url"
+          },
+          {
+            "name": "og_image_quality"
+          },
+          {
+            "name": "detector_url"
+          }
+        ]
+      },
+      "row_count": 100
+    },
+    {
+      "name": "store-examples-100-json",
+      "path": "store-examples-100.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 301734,
+      "hash": "sha256:61e1e11e3dcfa541050a3b3bd337d4f6514d033c54502786d20e9b497d170d8b",
+      "description": "100 live-verified Shopify DTC brands with category aggregates, stack breakdown, and data-backed strength/gap notes."
+    },
+    {
+      "name": "tables-speed-ab-testing-tax-csv",
+      "path": "tables/speed_ab_testing_tax.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "bytes": 701,
+      "hash": "sha256:f495444df8e87ed89645015e190c3564c8f38774950199d52088c73f0136a6d9",
+      "description": "Controlled LCP/INP impact of A/B testing tools (n=1,535 live signal cohort).",
+      "schema": {
+        "fields": [
+          {
+            "name": "tool"
+          },
+          {
+            "name": "n"
+          },
+          {
+            "name": "small_sample"
+          },
+          {
+            "name": "lcp_p50"
+          },
+          {
+            "name": "lcp_p75"
+          },
+          {
+            "name": "lcp_gt_2500_pct"
+          },
+          {
+            "name": "inp_p50"
+          },
+          {
+            "name": "inp_gt_200_pct"
+          },
+          {
+            "name": "scripts_p50"
+          },
+          {
+            "name": "pixels_p50"
+          },
+          {
+            "name": "ctrl_lcp_ms_no_scr"
+          },
+          {
+            "name": "ctrl_lcp_pct_no_scr"
+          },
+          {
+            "name": "ctrl_lcp_p_no_scr"
+          }
+        ]
+      },
+      "row_count": 7
+    },
+    {
+      "name": "tables-speed-country-baseline-csv",
+      "path": "tables/speed_country_baseline.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "bytes": 1478,
+      "hash": "sha256:d61c4fd21289c6a7f1c5d009cbaa8a71dd180073fd3a65843893476f2a8aea6e",
+      "description": "CrUX mobile p75 baseline & controlled latency deltas across 12 EN/DACH markets.",
+      "schema": {
+        "fields": [
+          {
+            "name": "country"
+          },
+          {
+            "name": "n"
+          },
+          {
+            "name": "lcp_p10"
+          },
+          {
+            "name": "lcp_p25"
+          },
+          {
+            "name": "lcp_p50"
+          },
+          {
+            "name": "lcp_p75"
+          },
+          {
+            "name": "lcp_p90"
+          },
+          {
+            "name": "lcp_ci95_lo"
+          },
+          {
+            "name": "lcp_ci95_hi"
+          },
+          {
+            "name": "lcp_gt_2500_pct"
+          },
+          {
+            "name": "inp_p50"
+          },
+          {
+            "name": "inp_p75"
+          },
+          {
+            "name": "inp_p90"
+          },
+          {
+            "name": "inp_gt_200_pct"
+          },
+          {
+            "name": "scripts_p50"
+          },
+          {
+            "name": "ctrl_lcp_pct_vs_us"
+          },
+          {
+            "name": "ctrl_lcp_ms_vs_us"
+          },
+          {
+            "name": "ctrl_inp_pct_vs_us"
+          }
+        ]
+      },
+      "row_count": 12
+    },
+    {
+      "name": "tables-speed-pixel-deciles-csv",
+      "path": "tables/speed_pixel_deciles.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "bytes": 287,
+      "hash": "sha256:fb51cbc72757f513ff1eee7b7acb83cbd1b73155462e1428f387b39118696502",
+      "description": "Core Web Vitals degradation by active Web Pixel count bucket (n=1,535).",
+      "schema": {
+        "fields": [
+          {
+            "name": "pixel_bucket"
+          },
+          {
+            "name": "n"
+          },
+          {
+            "name": "lcp_p50"
+          },
+          {
+            "name": "lcp_p75"
+          },
+          {
+            "name": "lcp_gt_2500_pct"
+          },
+          {
+            "name": "inp_p50"
+          },
+          {
+            "name": "inp_gt_200_pct"
+          },
+          {
+            "name": "cls_p50"
+          },
+          {
+            "name": "scripts_p50"
+          }
+        ]
+      },
+      "row_count": 4
+    },
+    {
+      "name": "tables-speed-redundancy-overlaps-csv",
+      "path": "tables/speed_redundancy_overlaps.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "bytes": 1459,
+      "hash": "sha256:e59572dec61bdd1f86c622af33d012669375abfc96ba92163e5d09cf9da67a28",
+      "description": "CWV failure rates for top overlapping upsell-app pairs and redundant tracking stacks.",
+      "schema": {
+        "fields": [
+          {
+            "name": "category"
+          },
+          {
+            "name": "combo"
+          },
+          {
+            "name": "n"
+          },
+          {
+            "name": "lcp_p50"
+          },
+          {
+            "name": "lcp_p75"
+          },
+          {
+            "name": "lcp_gt_2500_pct"
+          },
+          {
+            "name": "inp_p50"
+          },
+          {
+            "name": "inp_gt_200_pct"
+          },
+          {
+            "name": "scripts_p50"
+          },
+          {
+            "name": "small_sample"
+          }
+        ]
+      },
+      "row_count": 16
+    },
+    {
+      "name": "tables-speed-regression-summary-csv",
+      "path": "tables/speed_regression_summary.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "bytes": 36415,
+      "hash": "sha256:d5e0a57b02e260c10f333db32a0593882557234b5fe2840fddae022938849808",
+      "description": "Full HC3 robust regression coefficients, SEs, 95% CIs, and p-values across benchmark models.",
+      "schema": {
+        "fields": [
+          {
+            "name": "model"
+          },
+          {
+            "name": "n"
+          },
+          {
+            "name": "r2"
+          },
+          {
+            "name": "param"
+          },
+          {
+            "name": "coef"
+          },
+          {
+            "name": "se_hc3"
+          },
+          {
+            "name": "p_value"
+          },
+          {
+            "name": "pct_effect"
+          },
+          {
+            "name": "pct_ci95_lo"
+          },
+          {
+            "name": "pct_ci95_hi"
+          },
+          {
+            "name": "delta_ms_at_ref_median"
+          }
+        ]
+      },
+      "row_count": 396
+    },
+    {
+      "name": "tables-speed-review-apps-csv",
+      "path": "tables/speed_review_apps.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "bytes": 665,
+      "hash": "sha256:806818f34739d611b6757ab0c69ff543552b77be3e081ae4524c120a5ccc397e",
+      "description": "CrUX speed distributions by detected review vendor (n=1,535).",
+      "schema": {
+        "fields": [
+          {
+            "name": "review_vendor"
+          },
+          {
+            "name": "n"
+          },
+          {
+            "name": "small_sample"
+          },
+          {
+            "name": "lcp_p50"
+          },
+          {
+            "name": "inp_p50"
+          },
+          {
+            "name": "scripts_p50"
+          },
+          {
+            "name": "lcp_gt_2500_pct"
+          },
+          {
+            "name": "inp_gt_200_pct"
+          },
+          {
+            "name": "ctrl_lcp_ms_no_scr"
+          },
+          {
+            "name": "ctrl_lcp_pct_no_scr"
+          },
+          {
+            "name": "ctrl_lcp_p"
+          }
+        ]
+      },
+      "row_count": 8
+    },
+    {
+      "name": "tables-speed-single-app-us-csv",
+      "path": "tables/speed_single_app_us.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "bytes": 2766,
+      "hash": "sha256:427184b24703dd9e17bfc30677b9145aebfd8ff1035124fa7ce59c70b194f757",
+      "description": "US single-app marginal LCP/INP cost table (raw vs. controlled; includes decontaminated BOGOS split; iCart quarantined).",
+      "schema": {
+        "fields": [
+          {
+            "name": "app"
+          },
+          {
+            "name": "n_us"
+          },
+          {
+            "name": "n_us_exclusive"
+          },
+          {
+            "name": "raw_lcp_p50"
+          },
+          {
+            "name": "raw_lcp_delta_vs_0"
+          },
+          {
+            "name": "raw_lcp_gt_2500_pct"
+          },
+          {
+            "name": "ctrl_a_lcp_pct"
+          },
+          {
+            "name": "ctrl_a_lcp_ms"
+          },
+          {
+            "name": "ctrl_a_ci95_lo_ms"
+          },
+          {
+            "name": "ctrl_a_ci95_hi_ms"
+          },
+          {
+            "name": "ctrl_a_p"
+          },
+          {
+            "name": "ctrl_b_lcp_ms_after_scripts"
+          },
+          {
+            "name": "ctrl_b_lcp_p"
+          },
+          {
+            "name": "raw_inp_p50"
+          },
+          {
+            "name": "raw_inp_gt_200_pct"
+          },
+          {
+            "name": "ctrl_a_inp_pct"
+          },
+          {
+            "name": "ctrl_a_inp_ms"
+          },
+          {
+            "name": "scripts_p50"
+          },
+          {
+            "name": "strat_ate_lcp_ms"
+          },
+          {
+            "name": "note"
+          }
+        ]
+      },
+      "row_count": 18
+    },
+    {
+      "name": "tables-speed-upsell-stacking-all-csv",
+      "path": "tables/speed_upsell_stacking_all.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "bytes": 2750,
+      "hash": "sha256:f7a1e6cb34ba9be4170045586e946d7fb26743fade620105044f3f696f7d117c",
+      "description": "CWV failure cliffs by number of detected upsell apps (all 27,165 storefronts, stratified by CrUX bucket).",
+      "schema": {
+        "fields": [
+          {
+            "name": "scope"
+          },
+          {
+            "name": "stratum"
+          },
+          {
+            "name": "upsell_tier"
+          },
+          {
+            "name": "n"
+          },
+          {
+            "name": "lcp_p10"
+          },
+          {
+            "name": "lcp_p25"
+          },
+          {
+            "name": "lcp_p50"
+          },
+          {
+            "name": "lcp_p75"
+          },
+          {
+            "name": "lcp_p90"
+          },
+          {
+            "name": "lcp_gt_2500_pct"
+          },
+          {
+            "name": "lcp_gt_4000_pct"
+          },
+          {
+            "name": "inp_p50"
+          },
+          {
+            "name": "inp_p75"
+          },
+          {
+            "name": "inp_p90"
+          },
+          {
+            "name": "inp_gt_200_pct"
+          },
+          {
+            "name": "scripts_p50"
+          },
+          {
+            "name": "ctrl_lcp_ms_vs_0"
+          },
+          {
+            "name": "ctrl_lcp_pct_vs_0"
+          },
+          {
+            "name": "ctrl_ci95_lo_ms"
+          },
+          {
+            "name": "ctrl_ci95_hi_ms"
+          },
+          {
+            "name": "small_sample"
+          }
+        ]
+      },
+      "row_count": 20
+    },
+    {
+      "name": "tables-speed-upsell-stacking-us-csv",
+      "path": "tables/speed_upsell_stacking_us.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "bytes": 2548,
+      "hash": "sha256:1a8b0d00b5c653ddd40c3fac0f47dcc99f9f45f177f993118587bffa05e5a082",
+      "description": "CWV failure cliffs by number of detected upsell apps (US cohort, n=10,208).",
+      "schema": {
+        "fields": [
+          {
+            "name": "scope"
+          },
+          {
+            "name": "stratum"
+          },
+          {
+            "name": "upsell_tier"
+          },
+          {
+            "name": "n"
+          },
+          {
+            "name": "lcp_p10"
+          },
+          {
+            "name": "lcp_p25"
+          },
+          {
+            "name": "lcp_p50"
+          },
+          {
+            "name": "lcp_p75"
+          },
+          {
+            "name": "lcp_p90"
+          },
+          {
+            "name": "lcp_gt_2500_pct"
+          },
+          {
+            "name": "lcp_gt_4000_pct"
+          },
+          {
+            "name": "inp_p50"
+          },
+          {
+            "name": "inp_p75"
+          },
+          {
+            "name": "inp_p90"
+          },
+          {
+            "name": "inp_gt_200_pct"
+          },
+          {
+            "name": "scripts_p50"
+          },
+          {
+            "name": "ctrl_lcp_ms_vs_0"
+          },
+          {
+            "name": "ctrl_lcp_pct_vs_0"
+          },
+          {
+            "name": "ctrl_ci95_lo_ms"
+          },
+          {
+            "name": "ctrl_ci95_hi_ms"
+          },
+          {
+            "name": "small_sample"
+          }
+        ]
+      },
+      "row_count": 19
+    },
+    {
+      "name": "theme-dossiers-csv",
+      "path": "theme-dossiers.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "bytes": 2497,
+      "hash": "sha256:2fd00144bcd430a81ed90d07b6fc734ddc7853e0898fa38a4e527ef0aec107a7",
+      "description": "Flat summary of 15 Shopify themes: CrUX distributions, official demo script counts, and controlled M1/M2 deltas vs. Dawn.",
+      "schema": {
+        "fields": [
+          {
+            "name": "slug"
+          },
+          {
+            "name": "name"
+          },
+          {
+            "name": "developer"
+          },
+          {
+            "name": "price_usd"
+          },
+          {
+            "name": "positive_pct"
+          },
+          {
+            "name": "review_count"
+          },
+          {
+            "name": "n_field"
+          },
+          {
+            "name": "small_sample"
+          },
+          {
+            "name": "lcp_p50"
+          },
+          {
+            "name": "lcp_p75"
+          },
+          {
+            "name": "lcp_gt_2500_pct"
+          },
+          {
+            "name": "inp_p50"
+          },
+          {
+            "name": "inp_p75"
+          },
+          {
+            "name": "inp_gt_200_pct"
+          },
+          {
+            "name": "scripts_p50"
+          },
+          {
+            "name": "pixels_p50"
+          },
+          {
+            "name": "product_count_p50"
+          },
+          {
+            "name": "demo_scripts_total"
+          },
+          {
+            "name": "demo_scripts_ext"
+          },
+          {
+            "name": "demo_cscore"
+          },
+          {
+            "name": "ctrl_m1_lcp_ms_vs_dawn"
+          },
+          {
+            "name": "ctrl_m1_inp_ms_vs_dawn"
+          },
+          {
+            "name": "ctrl_m2_lcp_ms_vs_dawn"
+          },
+          {
+            "name": "ctrl_m2_inp_ms_vs_dawn"
+          },
+          {
+            "name": "ab_test_pct"
+          },
+          {
+            "name": "comp_empty_pct"
+          }
+        ]
+      },
+      "row_count": 15
+    },
+    {
+      "name": "theme-dossiers-json",
+      "path": "theme-dossiers.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 261014,
+      "hash": "sha256:8cd2527f31c3021b3821dff8c3d843175ff3c9bb70a6dc48d20f4072680cb921",
+      "description": "Full dossiers for 15 Shopify themes incl. 15/15 demo-vs-live static JS comparisons and 128 live-verified same-theme examples."
+    },
+    {
+      "name": "upsell-apps-benchmark-json",
+      "path": "upsell-apps-benchmark.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 179357,
+      "hash": "sha256:c4130a3c07213ed6961f47815fd0695ec3b1a78bae9c7defdca4a8d3a1f30cd0",
+      "description": "Upsell app adoption, vendor-regex decontamination audit, co-installs, Express Checkout rates, n=167 widget audits, and TCO matrix."
+    }
+  ]
+}

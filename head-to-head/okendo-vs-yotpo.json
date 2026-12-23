@@ -1,0 +1,987 @@
+{
+  "slug": "okendo-vs-yotpo",
+  "generated_at": "2026-12-23T09:33:34.636270+00:00",
+  "source": "BQ 27,165 HTTP Archive (dtc_maturity_apps)",
+  "sample_sizes": {
+    "Okendo_only": 1264,
+    "Yotpo_only": 2480,
+    "both_overlap_double_billing_signal": 98,
+    "overlap_pct_of_a": 7.2,
+    "overlap_pct_of_b": 3.8
+  },
+  "adoption_by_country": {
+    "US": {
+      "n_country": 10208,
+      "Okendo": {
+        "k": 768,
+        "n": 10208,
+        "pct": 7.52,
+        "ci95_pct": [
+          7.03,
+          8.05
+        ]
+      },
+      "Yotpo": {
+        "k": 1365,
+        "n": 10208,
+        "pct": 13.37,
+        "ci95_pct": [
+          12.73,
+          14.05
+        ]
+      },
+      "both_overlap": 60
+    },
+    "GB": {
+      "n_country": 4261,
+      "Okendo": {
+        "k": 114,
+        "n": 4261,
+        "pct": 2.68,
+        "ci95_pct": [
+          2.23,
+          3.2
+        ]
+      },
+      "Yotpo": {
+        "k": 342,
+        "n": 4261,
+        "pct": 8.03,
+        "ci95_pct": [
+          7.25,
+          8.88
+        ]
+      },
+      "both_overlap": 7
+    },
+    "CA": {
+      "n_country": 2188,
+      "Okendo": {
+        "k": 92,
+        "n": 2188,
+        "pct": 4.2,
+        "ci95_pct": [
+          3.44,
+          5.13
+        ]
+      },
+      "Yotpo": {
+        "k": 200,
+        "n": 2188,
+        "pct": 9.14,
+        "ci95_pct": [
+          8.0,
+          10.42
+        ]
+      },
+      "both_overlap": 4
+    },
+    "AU": {
+      "n_country": 1953,
+      "Okendo": {
+        "k": 180,
+        "n": 1953,
+        "pct": 9.22,
+        "ci95_pct": [
+          8.01,
+          10.58
+        ]
+      },
+      "Yotpo": {
+        "k": 240,
+        "n": 1953,
+        "pct": 12.29,
+        "ci95_pct": [
+          10.91,
+          13.82
+        ]
+      },
+      "both_overlap": 16
+    },
+    "NZ": {
+      "n_country": 862,
+      "Okendo": {
+        "k": 81,
+        "n": 862,
+        "pct": 9.4,
+        "ci95_pct": [
+          7.63,
+          11.53
+        ]
+      },
+      "Yotpo": {
+        "k": 85,
+        "n": 862,
+        "pct": 9.86,
+        "ci95_pct": [
+          8.05,
+          12.03
+        ]
+      },
+      "both_overlap": 5
+    },
+    "DE": {
+      "n_country": 3351,
+      "Okendo": {
+        "k": 45,
+        "n": 3351,
+        "pct": 1.34,
+        "ci95_pct": [
+          1.01,
+          1.79
+        ]
+      },
+      "Yotpo": {
+        "k": 100,
+        "n": 3351,
+        "pct": 2.98,
+        "ci95_pct": [
+          2.46,
+          3.62
+        ]
+      },
+      "both_overlap": 2
+    },
+    "NL": {
+      "n_country": 1486,
+      "Okendo": {
+        "k": 14,
+        "n": 1486,
+        "pct": 0.94,
+        "ci95_pct": [
+          0.56,
+          1.58
+        ]
+      },
+      "Yotpo": {
+        "k": 80,
+        "n": 1486,
+        "pct": 5.38,
+        "ci95_pct": [
+          4.35,
+          6.65
+        ]
+      },
+      "both_overlap": 2
+    },
+    "IE": {
+      "n_country": 810,
+      "Okendo": {
+        "k": 25,
+        "n": 810,
+        "pct": 3.09,
+        "ci95_pct": [
+          2.1,
+          4.52
+        ]
+      },
+      "Yotpo": {
+        "k": 55,
+        "n": 810,
+        "pct": 6.79,
+        "ci95_pct": [
+          5.25,
+          8.73
+        ]
+      },
+      "both_overlap": 1
+    },
+    "DK": {
+      "n_country": 674,
+      "Okendo": {
+        "k": 22,
+        "n": 674,
+        "pct": 3.26,
+        "ci95_pct": [
+          2.17,
+          4.89
+        ]
+      },
+      "Yotpo": {
+        "k": 37,
+        "n": 674,
+        "pct": 5.49,
+        "ci95_pct": [
+          4.01,
+          7.48
+        ]
+      },
+      "both_overlap": 1
+    },
+    "CH": {
+      "n_country": 561,
+      "Okendo": {
+        "k": 7,
+        "n": 561,
+        "pct": 1.25,
+        "ci95_pct": [
+          0.61,
+          2.55
+        ]
+      },
+      "Yotpo": {
+        "k": 38,
+        "n": 561,
+        "pct": 6.77,
+        "ci95_pct": [
+          4.97,
+          9.16
+        ]
+      },
+      "both_overlap": 0
+    },
+    "SE": {
+      "n_country": 491,
+      "Okendo": {
+        "k": 8,
+        "n": 491,
+        "pct": 1.63,
+        "ci95_pct": [
+          0.83,
+          3.18
+        ]
+      },
+      "Yotpo": {
+        "k": 25,
+        "n": 491,
+        "pct": 5.09,
+        "ci95_pct": [
+          3.47,
+          7.41
+        ]
+      },
+      "both_overlap": 0
+    },
+    "AT": {
+      "n_country": 320,
+      "Okendo": {
+        "k": 6,
+        "n": 320,
+        "pct": 1.88,
+        "ci95_pct": [
+          0.86,
+          4.03
+        ]
+      },
+      "Yotpo": {
+        "k": 11,
+        "n": 320,
+        "pct": 3.44,
+        "ci95_pct": [
+          1.93,
+          6.05
+        ]
+      },
+      "both_overlap": 0
+    }
+  },
+  "adoption_by_crux_bucket": {
+    "<=100k": {
+      "n_bucket": 1369,
+      "Okendo": {
+        "k": 53,
+        "n": 1369,
+        "pct": 3.87,
+        "ci95_pct": [
+          2.97,
+          5.03
+        ]
+      },
+      "Yotpo": {
+        "k": 171,
+        "n": 1369,
+        "pct": 12.49,
+        "ci95_pct": [
+          10.84,
+          14.35
+        ]
+      }
+    },
+    "100k-500k": {
+      "n_bucket": 10140,
+      "Okendo": {
+        "k": 647,
+        "n": 10140,
+        "pct": 6.38,
+        "ci95_pct": [
+          5.92,
+          6.87
+        ]
+      },
+      "Yotpo": {
+        "k": 1173,
+        "n": 10140,
+        "pct": 11.57,
+        "ci95_pct": [
+          10.96,
+          12.21
+        ]
+      }
+    },
+    "500k-1M": {
+      "n_bucket": 15656,
+      "Okendo": {
+        "k": 662,
+        "n": 15656,
+        "pct": 4.23,
+        "ci95_pct": [
+          3.92,
+          4.56
+        ]
+      },
+      "Yotpo": {
+        "k": 1234,
+        "n": 15656,
+        "pct": 7.88,
+        "ci95_pct": [
+          7.47,
+          8.31
+        ]
+      }
+    }
+  },
+  "distributions": {
+    "Okendo_only": {
+      "lcp_ms": {
+        "n": 1260,
+        "small_sample": false,
+        "no_ranking_claim": false,
+        "mean": 1711.03,
+        "sd": 598.47,
+        "p10": 1100.0,
+        "p25": 1300.0,
+        "p50": 1600.0,
+        "p75": 2000.0,
+        "p90": 2500.0,
+        "iqr": 700.0,
+        "median_ci95": [
+          1600.0,
+          1700.0
+        ],
+        "mean_ci95": [
+          1677.14,
+          1745.4
+        ]
+      },
+      "inp_ms": {
+        "n": 1238,
+        "small_sample": false,
+        "no_ranking_claim": false,
+        "mean": 155.25,
+        "sd": 68.9,
+        "p10": 100.0,
+        "p25": 125.0,
+        "p50": 150.0,
+        "p75": 175.0,
+        "p90": 225.0,
+        "iqr": 50.0,
+        "median_ci95": [
+          150.0,
+          150.0
+        ],
+        "mean_ci95": [
+          151.57,
+          159.23
+        ]
+      },
+      "scripts": {
+        "n": 1264,
+        "small_sample": false,
+        "no_ranking_claim": false,
+        "mean": 320.81,
+        "sd": 91.85,
+        "p10": 201.0,
+        "p25": 284.0,
+        "p50": 332.0,
+        "p75": 375.0,
+        "p90": 420.0,
+        "iqr": 91.0,
+        "median_ci95": [
+          326.0,
+          337.0
+        ],
+        "mean_ci95": [
+          315.5,
+          325.89
+        ]
+      },
+      "cwv": {
+        "lcp": {
+          "n": 1260,
+          "good_lte_2500": {
+            "k": 1161,
+            "n": 1260,
+            "pct": 92.14,
+            "ci95_pct": [
+              90.53,
+              93.5
+            ]
+          },
+          "needs_improvement_2500_4000": {
+            "k": 93,
+            "n": 1260,
+            "pct": 7.38,
+            "ci95_pct": [
+              6.06,
+              8.96
+            ]
+          },
+          "poor_gt_4000": {
+            "k": 6,
+            "n": 1260,
+            "pct": 0.48,
+            "ci95_pct": [
+              0.22,
+              1.04
+            ]
+          },
+          "not_good_gt_2500": {
+            "k": 99,
+            "n": 1260,
+            "pct": 7.86,
+            "ci95_pct": [
+              6.5,
+              9.47
+            ]
+          }
+        },
+        "inp": {
+          "n": 1238,
+          "good_lte_200": {
+            "k": 1091,
+            "n": 1238,
+            "pct": 88.13,
+            "ci95_pct": [
+              86.21,
+              89.81
+            ]
+          },
+          "needs_improvement_200_500": {
+            "k": 143,
+            "n": 1238,
+            "pct": 11.55,
+            "ci95_pct": [
+              9.89,
+              13.45
+            ]
+          },
+          "poor_gt_500": {
+            "k": 4,
+            "n": 1238,
+            "pct": 0.32,
+            "ci95_pct": [
+              0.13,
+              0.83
+            ]
+          },
+          "not_good_gt_200": {
+            "k": 147,
+            "n": 1238,
+            "pct": 11.87,
+            "ci95_pct": [
+              10.19,
+              13.79
+            ]
+          }
+        }
+      }
+    },
+    "Yotpo_only": {
+      "lcp_ms": {
+        "n": 2468,
+        "small_sample": false,
+        "no_ranking_claim": false,
+        "mean": 1660.86,
+        "sd": 583.67,
+        "p10": 1070.0,
+        "p25": 1300.0,
+        "p50": 1600.0,
+        "p75": 1900.0,
+        "p90": 2400.0,
+        "iqr": 600.0,
+        "median_ci95": [
+          1500.0,
+          1600.0
+        ],
+        "mean_ci95": [
+          1637.8,
+          1684.32
+        ]
+      },
+      "inp_ms": {
+        "n": 2424,
+        "small_sample": false,
+        "no_ranking_claim": false,
+        "mean": 156.93,
+        "sd": 95.61,
+        "p10": 100.0,
+        "p25": 125.0,
+        "p50": 150.0,
+        "p75": 175.0,
+        "p90": 225.0,
+        "iqr": 50.0,
+        "median_ci95": [
+          150.0,
+          150.0
+        ],
+        "mean_ci95": [
+          153.32,
+          160.9
+        ]
+      },
+      "scripts": {
+        "n": 2480,
+        "small_sample": false,
+        "no_ranking_claim": false,
+        "mean": 307.52,
+        "sd": 90.79,
+        "p10": 185.0,
+        "p25": 263.75,
+        "p50": 318.0,
+        "p75": 363.0,
+        "p90": 410.0,
+        "iqr": 99.25,
+        "median_ci95": [
+          316.0,
+          322.0
+        ],
+        "mean_ci95": [
+          303.9,
+          311.2
+        ]
+      },
+      "cwv": {
+        "lcp": {
+          "n": 2468,
+          "good_lte_2500": {
+            "k": 2294,
+            "n": 2468,
+            "pct": 92.95,
+            "ci95_pct": [
+              91.87,
+              93.89
+            ]
+          },
+          "needs_improvement_2500_4000": {
+            "k": 166,
+            "n": 2468,
+            "pct": 6.73,
+            "ci95_pct": [
+              5.8,
+              7.78
+            ]
+          },
+          "poor_gt_4000": {
+            "k": 8,
+            "n": 2468,
+            "pct": 0.32,
+            "ci95_pct": [
+              0.16,
+              0.64
+            ]
+          },
+          "not_good_gt_2500": {
+            "k": 174,
+            "n": 2468,
+            "pct": 7.05,
+            "ci95_pct": [
+              6.11,
+              8.13
+            ]
+          }
+        },
+        "inp": {
+          "n": 2424,
+          "good_lte_200": {
+            "k": 2108,
+            "n": 2424,
+            "pct": 86.96,
+            "ci95_pct": [
+              85.56,
+              88.25
+            ]
+          },
+          "needs_improvement_200_500": {
+            "k": 302,
+            "n": 2424,
+            "pct": 12.46,
+            "ci95_pct": [
+              11.2,
+              13.83
+            ]
+          },
+          "poor_gt_500": {
+            "k": 14,
+            "n": 2424,
+            "pct": 0.58,
+            "ci95_pct": [
+              0.34,
+              0.97
+            ]
+          },
+          "not_good_gt_200": {
+            "k": 316,
+            "n": 2424,
+            "pct": 13.04,
+            "ci95_pct": [
+              11.75,
+              14.44
+            ]
+          }
+        }
+      }
+    },
+    "both_overlap": {
+      "lcp_ms": {
+        "n": 98,
+        "small_sample": false,
+        "no_ranking_claim": false,
+        "mean": 1770.41,
+        "sd": 630.2,
+        "p10": 1100.0,
+        "p25": 1400.0,
+        "p50": 1600.0,
+        "p75": 2100.0,
+        "p90": 2400.0,
+        "iqr": 700.0,
+        "median_ci95": [
+          1600.0,
+          1800.0
+        ],
+        "mean_ci95": [
+          1652.02,
+          1898.98
+        ]
+      },
+      "inp_ms": {
+        "n": 98,
+        "small_sample": false,
+        "no_ranking_claim": false,
+        "mean": 167.35,
+        "sd": 77.61,
+        "p10": 100.0,
+        "p25": 125.0,
+        "p50": 150.0,
+        "p75": 193.75,
+        "p90": 257.5,
+        "iqr": 68.75,
+        "median_ci95": [
+          150.0,
+          175.0
+        ],
+        "mean_ci95": [
+          153.06,
+          183.93
+        ]
+      },
+      "scripts": {
+        "n": 98,
+        "small_sample": false,
+        "no_ranking_claim": false,
+        "mean": 346.48,
+        "sd": 85.15,
+        "p10": 232.5,
+        "p25": 304.75,
+        "p50": 357.0,
+        "p75": 399.0,
+        "p90": 444.0,
+        "iqr": 94.25,
+        "median_ci95": [
+          337.0,
+          373.0
+        ],
+        "mean_ci95": [
+          330.21,
+          362.53
+        ]
+      }
+    }
+  },
+  "direct_head_to_head_controlled": {
+    "interpretation": "Positive coefficient = Okendo slower than Yotpo (reference); negative = Okendo faster.",
+    "lcp_excl_scripts_total_footprint": {
+      "coef": 0.0084,
+      "se_hc3": 0.011257,
+      "ci95": [
+        -0.013664,
+        0.030464
+      ],
+      "z": 0.746,
+      "p_value": 0.455572,
+      "pct_effect": 0.84,
+      "pct_ci95": [
+        -1.36,
+        3.09
+      ],
+      "delta_at_ref_median": 13.5,
+      "delta_ci95_at_ref": [
+        -21.7,
+        49.5
+      ]
+    },
+    "lcp_incl_scripts_residual": {
+      "coef": 0.006683,
+      "se_hc3": 0.011272,
+      "ci95": [
+        -0.015409,
+        0.028775
+      ],
+      "z": 0.593,
+      "p_value": 0.553251,
+      "pct_effect": 0.67,
+      "pct_ci95": [
+        -1.53,
+        2.92
+      ],
+      "delta_at_ref_median": 10.7,
+      "delta_ci95_at_ref": [
+        -24.5,
+        46.7
+      ]
+    },
+    "inp_excl_scripts_total_footprint": {
+      "coef": -0.002378,
+      "se_hc3": 0.012258,
+      "ci95": [
+        -0.026402,
+        0.021647
+      ],
+      "z": -0.194,
+      "p_value": 0.846205,
+      "pct_effect": -0.24,
+      "pct_ci95": [
+        -2.61,
+        2.19
+      ],
+      "delta_at_ref_median": -0.4,
+      "delta_ci95_at_ref": [
+        -3.9,
+        3.3
+      ]
+    },
+    "stratified_nonparametric_lcp": {
+      "strata_used": 25,
+      "n_treat": 1247,
+      "n_control": 2400,
+      "weighted_diff_mean": 21.65,
+      "ci95": [
+        -17.65,
+        60.28
+      ],
+      "geometric_pct_diff": 1.3
+    },
+    "raw_diff_median_lcp": {
+      "n_a": 1260,
+      "n_b": 2468,
+      "median_a": 1600.0,
+      "median_b": 1600.0,
+      "diff": 0.0,
+      "ci95": [
+        0.0,
+        100.0
+      ],
+      "p_boot_two_sided": 1.0,
+      "small_sample": false
+    }
+  },
+  "tech_stack_affinity": {
+    "Okendo": {
+      "klaviyo_pct": 86.71,
+      "gorgias_pct": 39.0,
+      "elevar_pct": 21.04,
+      "attentive_pct": 15.43,
+      "northbeam_pct": 10.28,
+      "postscript_pct": 9.57,
+      "skio_pct": 1.98,
+      "paid_ads_pct": 89.08,
+      "ab_testing_pct_xray": 30.5,
+      "xray_n": 269,
+      "top_themes_xray": [
+        [
+          "Dawn",
+          37
+        ],
+        [
+          "Prestige",
+          10
+        ],
+        [
+          "Horizon",
+          10
+        ],
+        [
+          "Impulse",
+          10
+        ],
+        [
+          "Impact",
+          7
+        ]
+      ]
+    },
+    "Yotpo": {
+      "klaviyo_pct": 77.5,
+      "gorgias_pct": 33.27,
+      "elevar_pct": 15.0,
+      "attentive_pct": 16.17,
+      "northbeam_pct": 4.11,
+      "postscript_pct": 5.32,
+      "skio_pct": 1.05,
+      "paid_ads_pct": 83.35,
+      "ab_testing_pct_xray": 22.2,
+      "xray_n": 352,
+      "top_themes_xray": [
+        [
+          "Dawn",
+          46
+        ],
+        [
+          "Horizon",
+          18
+        ],
+        [
+          "Impact",
+          15
+        ],
+        [
+          "Prestige",
+          14
+        ],
+        [
+          "Impulse",
+          13
+        ]
+      ]
+    }
+  },
+  "verified_pricing": {
+    "Okendo": {
+      "source_url": "https://apps.shopify.com/okendo-reviews",
+      "verification_status": "live_app_store_http_200",
+      "rating": 4.8,
+      "review_count": 1457,
+      "verified_at": "2026-12-23",
+      "tco_500_orders": "$119/mo (Growth, <=1,500 orders; Klaviyo requires Power $299/mo!)",
+      "tco_2000_orders": "$299/mo (Power, <=3,500 orders; incl. Klaviyo/SMS integrations)",
+      "tco_5000_orders": "~$499/mo (Advanced, <=10,000 orders; secondary/sales-led)*",
+      "key_tradeoff": "Modern DTC attribute/fit reviews & quizzes; Klaviyo/SMS integrations are gated behind the $299/mo Power tier on the live App Store card."
+    },
+    "Yotpo": {
+      "source_url": "https://www.yotpo.com/pricing/",
+      "verification_status": "web_search_secondary (App Store 429 during batch)",
+      "rating": null,
+      "review_count": null,
+      "verified_at": "2026-12-23",
+      "tco_500_orders": "~$79–$89/mo Starter / ~$169/mo Pro*",
+      "tco_2000_orders": "~$129+ Starter / ~$200–$400+/mo Pro*",
+      "tco_5000_orders": "Custom quote (typically $600–$1,500+/mo)*",
+      "key_tradeoff": "Enterprise syndication (Meta, TikTok, retail); steeper order-tier jumps and separate billing for Loyalty after Email/SMS retirement."
+    }
+  },
+  "example_brands": {
+    "Okendo": [
+      {
+        "domain": "shopakira.com",
+        "country": "US",
+        "crux_rank_bucket": "<=100k",
+        "mobile_p75_lcp_ms": 1700.0,
+        "mobile_p75_inp_ms": 350.0,
+        "home_script_count": 525,
+        "live_verified_2026_12_23": true,
+        "detector_url": "/tools/shopify-app-detector?domain=shopakira.com"
+      },
+      {
+        "domain": "goosecreek.com",
+        "country": "US",
+        "crux_rank_bucket": "<=100k",
+        "mobile_p75_lcp_ms": 2700.0,
+        "mobile_p75_inp_ms": 200.0,
+        "home_script_count": 465,
+        "live_verified_2026_12_23": true,
+        "detector_url": "/tools/shopify-app-detector?domain=goosecreek.com"
+      },
+      {
+        "domain": "passenger-clothing.com",
+        "country": "GB",
+        "crux_rank_bucket": "<=100k",
+        "mobile_p75_lcp_ms": 1100.0,
+        "mobile_p75_inp_ms": 200.0,
+        "home_script_count": 368,
+        "live_verified_2026_12_23": true,
+        "detector_url": "/tools/shopify-app-detector?domain=passenger-clothing.com"
+      },
+      {
+        "domain": "lucyandyak.com",
+        "country": "GB",
+        "crux_rank_bucket": "<=100k",
+        "mobile_p75_lcp_ms": 1600.0,
+        "mobile_p75_inp_ms": 175.0,
+        "home_script_count": 416,
+        "live_verified_2026_12_23": true,
+        "detector_url": "/tools/shopify-app-detector?domain=lucyandyak.com"
+      },
+      {
+        "domain": "diamondartclub.com",
+        "country": "US",
+        "crux_rank_bucket": "<=100k",
+        "mobile_p75_lcp_ms": 2500.0,
+        "mobile_p75_inp_ms": 175.0,
+        "home_script_count": 315,
+        "live_verified_2026_12_23": true,
+        "detector_url": "/tools/shopify-app-detector?domain=diamondartclub.com"
+      }
+    ],
+    "Yotpo": [
+      {
+        "domain": "stevemadden.com",
+        "country": "US",
+        "crux_rank_bucket": "<=100k",
+        "mobile_p75_lcp_ms": 1800.0,
+        "mobile_p75_inp_ms": 200.0,
+        "home_script_count": 306,
+        "live_verified_2026_12_23": true,
+        "detector_url": "/tools/shopify-app-detector?domain=stevemadden.com"
+      },
+      {
+        "domain": "naturallife.com",
+        "country": "US",
+        "crux_rank_bucket": "<=100k",
+        "mobile_p75_lcp_ms": 3100.0,
+        "mobile_p75_inp_ms": 175.0,
+        "home_script_count": 407,
+        "live_verified_2026_12_23": true,
+        "detector_url": "/tools/shopify-app-detector?domain=naturallife.com"
+      },
+      {
+        "domain": "kuiu.com",
+        "country": "US",
+        "crux_rank_bucket": "<=100k",
+        "mobile_p75_lcp_ms": 2300.0,
+        "mobile_p75_inp_ms": 175.0,
+        "home_script_count": 373,
+        "live_verified_2026_12_23": true,
+        "detector_url": "/tools/shopify-app-detector?domain=kuiu.com"
+      },
+      {
+        "domain": "rudis.com",
+        "country": "US",
+        "crux_rank_bucket": "<=100k",
+        "mobile_p75_lcp_ms": 1700.0,
+        "mobile_p75_inp_ms": 200.0,
+        "home_script_count": 451,
+        "live_verified_2026_12_23": true,
+        "detector_url": "/tools/shopify-app-detector?domain=rudis.com"
+      },
+      {
+        "domain": "tnuck.com",
+        "country": "US",
+        "crux_rank_bucket": "<=100k",
+        "mobile_p75_lcp_ms": 2100.0,
+        "mobile_p75_inp_ms": 150.0,
+        "home_script_count": 474,
+        "live_verified_2026_12_23": true,
+        "detector_url": "/tools/shopify-app-detector?domain=tnuck.com"
+      }
+    ]
+  }
+}

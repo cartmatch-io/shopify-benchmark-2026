@@ -1,0 +1,17 @@
+category,combo,n,lcp_p50,lcp_p75,lcp_gt_2500_pct,inp_p50,inp_gt_200_pct,scripts_p50,small_sample
+upsell_app_pair,BOGOS + Rebuy,191,1600.0,2000.0,6.28,150.0,13.23,340.0,False
+upsell_app_pair,AfterSell + Kaching,183,1800.0,2500.0,22.35,150.0,12.99,290.0,False
+upsell_app_pair,AfterSell + UpCart,179,1600.0,2100.0,10.11,125.0,6.74,314.0,False
+upsell_app_pair,Rebuy + AfterSell,17,2000.0,2400.0,11.76,125.0,17.65,348.0,True
+upsell_app_pair,Rebuy + UpCart,25,1800.0,2300.0,20.0,150.0,16.0,360.0,False
+upsell_app_pair,BOGOS + Kaching,113,1700.0,2425.0,24.11,150.0,15.18,310.0,False
+upsell_app_pair,Selleasy + CBB_FBT,67,1600.0,2100.0,16.42,125.0,16.13,321.0,False
+upsell_app_pair,Rebuy + Kaching,37,2000.0,2600.0,27.03,150.0,25.0,344.0,False
+upsell_app_pair,BOGOS + AfterSell,84,1600.0,2000.0,13.25,150.0,15.66,337.0,False
+upsell_app_pair,Selleasy + UpCart,47,1400.0,1950.0,6.38,125.0,6.38,300.0,False
+upsell_app_pair,BoostCommerce + Rebuy,96,1700.0,2000.0,6.25,150.0,12.77,330.5,False
+upsell_app_pair,Rebuy + CBB_FBT,49,1600.0,2050.0,12.5,125.0,8.89,339.0,False
+xray_v10_redundancy,2+_heatmap_session_recorders,85,1800.0,2200.0,5.95,150.0,17.86,345.0,False
+xray_v10_redundancy,2+_attribution_or_capi_tools (TripleWhale/Northbeam/Elevar),98,1800.0,2100.0,6.12,175.0,16.49,355.5,False
+xray_v10_redundancy,both_triplewhale_and_northbeam,19,1900.0,2200.0,5.26,150.0,15.79,364.0,True
+xray_v10_redundancy,2+_ab_testing_tools,18,1750.0,2275.0,5.56,150.0,22.22,352.0,True

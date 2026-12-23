@@ -1,0 +1,7889 @@
+{
+  "generated_at": "2026-12-23T09:33:34.227181+00:00",
+  "data_sources": {
+    "bigquery_n": 27165,
+    "bigquery_primary_dedup_n": 26300,
+    "v32_stage3_verified_n": 167,
+    "v32_stage3_dropped_fallback_n": 114,
+    "full_stage3_used": false
+  },
+  "vendor_regex_decontamination_audit": [
+    {
+      "app": "BOGOS",
+      "raw_bq_count": 2134,
+      "raw_bq_pct_27k": 7.86,
+      "url_confirmed_count": 1034,
+      "url_confirmed_pct_27k": 3.81,
+      "other_app_same_vendor_count": 1045,
+      "no_url_in_limit12_count": 55,
+      "verdict": "MAJOR_CONFLATION"
+    },
+    {
+      "app": "iCart",
+      "raw_bq_count": 276,
+      "raw_bq_pct_27k": 1.02,
+      "url_confirmed_count": 15,
+      "url_confirmed_pct_27k": 0.06,
+      "other_app_same_vendor_count": 71,
+      "no_url_in_limit12_count": 190,
+      "verdict": "MODERATE_CONFLATION"
+    },
+    {
+      "app": "Selleasy",
+      "raw_bq_count": 1222,
+      "raw_bq_pct_27k": 4.5,
+      "url_confirmed_count": 1119,
+      "url_confirmed_pct_27k": 4.12,
+      "other_app_same_vendor_count": 98,
+      "no_url_in_limit12_count": 5,
+      "verdict": "MODERATE_CONFLATION"
+    },
+    {
+      "app": "UpCart",
+      "raw_bq_count": 925,
+      "raw_bq_pct_27k": 3.41,
+      "url_confirmed_count": 919,
+      "url_confirmed_pct_27k": 3.38,
+      "other_app_same_vendor_count": 0,
+      "no_url_in_limit12_count": 6,
+      "verdict": "CLEAN"
+    },
+    {
+      "app": "AfterSell",
+      "raw_bq_count": 757,
+      "raw_bq_pct_27k": 2.79,
+      "url_confirmed_count": 750,
+      "url_confirmed_pct_27k": 2.76,
+      "other_app_same_vendor_count": 0,
+      "no_url_in_limit12_count": 7,
+      "verdict": "CLEAN"
+    },
+    {
+      "app": "Rebuy",
+      "raw_bq_count": 1789,
+      "raw_bq_pct_27k": 6.59,
+      "url_confirmed_count": 1789,
+      "url_confirmed_pct_27k": 6.59,
+      "other_app_same_vendor_count": 0,
+      "no_url_in_limit12_count": 0,
+      "verdict": "CLEAN"
+    },
+    {
+      "app": "CandyRack",
+      "raw_bq_count": 212,
+      "raw_bq_pct_27k": 0.78,
+      "url_confirmed_count": 212,
+      "url_confirmed_pct_27k": 0.78,
+      "other_app_same_vendor_count": 0,
+      "no_url_in_limit12_count": 0,
+      "verdict": "CLEAN"
+    },
+    {
+      "app": "CBB_FBT",
+      "raw_bq_count": 1103,
+      "raw_bq_pct_27k": 4.06,
+      "url_confirmed_count": 981,
+      "url_confirmed_pct_27k": 3.61,
+      "other_app_same_vendor_count": 0,
+      "no_url_in_limit12_count": 122,
+      "verdict": "CLEAN"
+    },
+    {
+      "app": "Nosto",
+      "raw_bq_count": 334,
+      "raw_bq_pct_27k": 1.23,
+      "url_confirmed_count": 334,
+      "url_confirmed_pct_27k": 1.23,
+      "other_app_same_vendor_count": 0,
+      "no_url_in_limit12_count": 0,
+      "verdict": "CLEAN"
+    },
+    {
+      "app": "Clerk",
+      "raw_bq_count": 73,
+      "raw_bq_pct_27k": 0.27,
+      "url_confirmed_count": 73,
+      "url_confirmed_pct_27k": 0.27,
+      "other_app_same_vendor_count": 0,
+      "no_url_in_limit12_count": 0,
+      "verdict": "CLEAN"
+    },
+    {
+      "app": "BOGOS_US_speed_split",
+      "true_bogos_n_us": 430,
+      "true_bogos_lcp_p50": 1500.0,
+      "true_bogos_lcp_gt_2500_pct": 5.81,
+      "secomapp_other_n_us": 479,
+      "secomapp_other_lcp_p50": 1400.0,
+      "secomapp_other_lcp_gt_2500_pct": 3.55
+    }
+  ],
+  "adoption_and_co_installs": [
+    {
+      "app": "BOGOS",
+      "raw_bq_count": 2134,
+      "raw_bq_pct_27k": {
+        "k": 2134,
+        "n": 27165,
+        "pct": 7.86,
+        "ci95_pct": [
+          7.54,
+          8.18
+        ]
+      },
+      "dedup_primary_count": 2085,
+      "url_confirmed_count_if_audited": 1034,
+      "url_confirmed_pct_27k_if_audited": 3.81,
+      "by_country": {
+        "US": {
+          "k": 910,
+          "n": 10208,
+          "pct": 8.91,
+          "ci95_pct": [
+            8.38,
+            9.48
+          ]
+        },
+        "GB": {
+          "k": 247,
+          "n": 4261,
+          "pct": 5.8,
+          "ci95_pct": [
+            5.13,
+            6.54
+          ]
+        },
+        "DE": {
+          "k": 321,
+          "n": 3351,
+          "pct": 9.58,
+          "ci95_pct": [
+            8.63,
+            10.62
+          ]
+        },
+        "CA": {
+          "k": 135,
+          "n": 2188,
+          "pct": 6.17,
+          "ci95_pct": [
+            5.24,
+            7.26
+          ]
+        },
+        "AU": {
+          "k": 187,
+          "n": 1953,
+          "pct": 9.58,
+          "ci95_pct": [
+            8.35,
+            10.96
+          ]
+        },
+        "NL": {
+          "k": 83,
+          "n": 1486,
+          "pct": 5.59,
+          "ci95_pct": [
+            4.53,
+            6.87
+          ]
+        },
+        "NZ": {
+          "k": 57,
+          "n": 862,
+          "pct": 6.61,
+          "ci95_pct": [
+            5.14,
+            8.47
+          ]
+        },
+        "IE": {
+          "k": 57,
+          "n": 810,
+          "pct": 7.04,
+          "ci95_pct": [
+            5.47,
+            9.01
+          ]
+        },
+        "DK": {
+          "k": 45,
+          "n": 674,
+          "pct": 6.68,
+          "ci95_pct": [
+            5.03,
+            8.82
+          ]
+        },
+        "CH": {
+          "k": 41,
+          "n": 561,
+          "pct": 7.31,
+          "ci95_pct": [
+            5.43,
+            9.76
+          ]
+        },
+        "SE": {
+          "k": 22,
+          "n": 491,
+          "pct": 4.48,
+          "ci95_pct": [
+            2.98,
+            6.69
+          ]
+        },
+        "AT": {
+          "k": 29,
+          "n": 320,
+          "pct": 9.06,
+          "ci95_pct": [
+            6.38,
+            12.71
+          ]
+        }
+      },
+      "by_crux_bucket": {
+        "<=100k": {
+          "k": 81,
+          "n": 1369,
+          "pct": 5.92,
+          "ci95_pct": [
+            4.79,
+            7.29
+          ]
+        },
+        "100k-500k": {
+          "k": 830,
+          "n": 10140,
+          "pct": 8.19,
+          "ci95_pct": [
+            7.67,
+            8.73
+          ]
+        },
+        "500k-1M": {
+          "k": 1223,
+          "n": 15656,
+          "pct": 7.81,
+          "ci95_pct": [
+            7.4,
+            8.24
+          ]
+        }
+      },
+      "us_speed_summary": {
+        "app": "BOGOS",
+        "n_us_all": 910,
+        "n_us_exclusive": 509,
+        "small_sample": false,
+        "no_ranking_claim": false,
+        "raw_lcp_ms": {
+          "n": 909,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 1521.01,
+          "sd": 543.94,
+          "p10": 900.0,
+          "p25": 1100.0,
+          "p50": 1500.0,
+          "p75": 1800.0,
+          "p90": 2200.0,
+          "iqr": 700.0,
+          "median_ci95": [
+            1400.0,
+            1500.0
+          ],
+          "mean_ci95": [
+            1485.81,
+            1557.21
+          ]
+        },
+        "raw_lcp_delta_vs_0_apps_ms": 200.0,
+        "raw_inp_ms": {
+          "n": 909,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 138.2,
+          "sd": 79.18,
+          "p10": 75.0,
+          "p25": 100.0,
+          "p50": 125.0,
+          "p75": 150.0,
+          "p90": 200.0,
+          "iqr": 50.0,
+          "median_ci95": [
+            125.0,
+            125.0
+          ],
+          "mean_ci95": [
+            133.11,
+            143.68
+          ]
+        },
+        "raw_scripts": {
+          "n": 910,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 305.77,
+          "sd": 94.94,
+          "p10": 183.9,
+          "p25": 256.0,
+          "p50": 320.0,
+          "p75": 364.0,
+          "p90": 410.1,
+          "iqr": 108.0,
+          "median_ci95": [
+            311.0,
+            326.0
+          ],
+          "mean_ci95": [
+            299.63,
+            311.91
+          ]
+        },
+        "exclusive_lcp_p50": 1400.0,
+        "lcp_gt_2500": {
+          "k": 42,
+          "n": 909,
+          "pct": 4.62,
+          "ci95_pct": [
+            3.44,
+            6.19
+          ]
+        },
+        "inp_gt_200": {
+          "k": 71,
+          "n": 909,
+          "pct": 7.81,
+          "ci95_pct": [
+            6.24,
+            9.74
+          ]
+        },
+        "controlled_lcp_model_a_total_footprint": {
+          "coef": 0.00834,
+          "se_hc3": 0.011423,
+          "ci95": [
+            -0.014049,
+            0.030729
+          ],
+          "z": 0.73,
+          "p_value": 0.465327,
+          "pct_effect": 0.84,
+          "pct_ci95": [
+            -1.4,
+            3.12
+          ],
+          "delta_at_ref_median": 11.7,
+          "delta_ci95_at_ref": [
+            -19.5,
+            43.7
+          ]
+        },
+        "controlled_lcp_model_b_excl_script_mediator": {
+          "coef": 0.010371,
+          "se_hc3": 0.011448,
+          "ci95": [
+            -0.012067,
+            0.032808
+          ],
+          "z": 0.906,
+          "p_value": 0.364983,
+          "pct_effect": 1.04,
+          "pct_ci95": [
+            -1.2,
+            3.34
+          ],
+          "delta_at_ref_median": 14.6,
+          "delta_ci95_at_ref": [
+            -16.8,
+            46.7
+          ]
+        },
+        "controlled_inp_model_a_total_footprint": {
+          "coef": 0.059129,
+          "se_hc3": 0.012893,
+          "ci95": [
+            0.033859,
+            0.084398
+          ],
+          "z": 4.586,
+          "p_value": 5e-06,
+          "pct_effect": 6.09,
+          "pct_ci95": [
+            3.44,
+            8.81
+          ],
+          "delta_at_ref_median": 7.6,
+          "delta_ci95_at_ref": [
+            4.3,
+            11.0
+          ]
+        },
+        "controlled_inp_model_b_excl_script_mediator": {
+          "coef": 0.059682,
+          "se_hc3": 0.012919,
+          "ci95": [
+            0.034361,
+            0.085003
+          ],
+          "z": 4.62,
+          "p_value": 4e-06,
+          "pct_effect": 6.15,
+          "pct_ci95": [
+            3.5,
+            8.87
+          ],
+          "delta_at_ref_median": 7.7,
+          "delta_ci95_at_ref": [
+            4.4,
+            11.1
+          ]
+        },
+        "stratified_ate_lcp_vs_0_apps": {
+          "strata_used": 6,
+          "n_treat": 909,
+          "n_control": 5889,
+          "weighted_diff_mean": 65.64,
+          "ci95": [
+            30.12,
+            102.7
+          ],
+          "geometric_pct_diff": 6.43
+        },
+        "vendor_regex_caveat": "Raw pooled BQ label (incl. Secomapp Affiliate). See dedicated controlled rows BOGOS_url_confirmed (n=430) and Secomapp_other_affiliate (n=479) below.",
+        "raw_lcp_rank": 8,
+        "controlled_lcp_rank": 13,
+        "rank_shift_raw_to_controlled": -5
+      },
+      "top_co_installs": [
+        {
+          "app": "Rebuy",
+          "n_both": 191,
+          "pct_of_app_users": 8.95
+        },
+        {
+          "app": "Selleasy",
+          "n_both": 145,
+          "pct_of_app_users": 6.79
+        },
+        {
+          "app": "CBB_FBT",
+          "n_both": 127,
+          "pct_of_app_users": 5.95
+        },
+        {
+          "app": "Kaching",
+          "n_both": 113,
+          "pct_of_app_users": 5.3
+        },
+        {
+          "app": "UpCart",
+          "n_both": 99,
+          "pct_of_app_users": 4.64
+        }
+      ]
+    },
+    {
+      "app": "Rebuy",
+      "raw_bq_count": 1789,
+      "raw_bq_pct_27k": {
+        "k": 1789,
+        "n": 27165,
+        "pct": 6.59,
+        "ci95_pct": [
+          6.3,
+          6.89
+        ]
+      },
+      "dedup_primary_count": 1753,
+      "url_confirmed_count_if_audited": null,
+      "url_confirmed_pct_27k_if_audited": null,
+      "by_country": {
+        "US": {
+          "k": 1090,
+          "n": 10208,
+          "pct": 10.68,
+          "ci95_pct": [
+            10.09,
+            11.29
+          ]
+        },
+        "GB": {
+          "k": 178,
+          "n": 4261,
+          "pct": 4.18,
+          "ci95_pct": [
+            3.62,
+            4.82
+          ]
+        },
+        "DE": {
+          "k": 71,
+          "n": 3351,
+          "pct": 2.12,
+          "ci95_pct": [
+            1.68,
+            2.66
+          ]
+        },
+        "CA": {
+          "k": 152,
+          "n": 2188,
+          "pct": 6.95,
+          "ci95_pct": [
+            5.96,
+            8.09
+          ]
+        },
+        "AU": {
+          "k": 108,
+          "n": 1953,
+          "pct": 5.53,
+          "ci95_pct": [
+            4.6,
+            6.63
+          ]
+        },
+        "NL": {
+          "k": 43,
+          "n": 1486,
+          "pct": 2.89,
+          "ci95_pct": [
+            2.16,
+            3.87
+          ]
+        },
+        "NZ": {
+          "k": 44,
+          "n": 862,
+          "pct": 5.1,
+          "ci95_pct": [
+            3.82,
+            6.78
+          ]
+        },
+        "IE": {
+          "k": 44,
+          "n": 810,
+          "pct": 5.43,
+          "ci95_pct": [
+            4.07,
+            7.21
+          ]
+        },
+        "DK": {
+          "k": 25,
+          "n": 674,
+          "pct": 3.71,
+          "ci95_pct": [
+            2.52,
+            5.42
+          ]
+        },
+        "CH": {
+          "k": 12,
+          "n": 561,
+          "pct": 2.14,
+          "ci95_pct": [
+            1.23,
+            3.7
+          ]
+        },
+        "SE": {
+          "k": 15,
+          "n": 491,
+          "pct": 3.05,
+          "ci95_pct": [
+            1.86,
+            4.98
+          ]
+        },
+        "AT": {
+          "k": 7,
+          "n": 320,
+          "pct": 2.19,
+          "ci95_pct": [
+            1.06,
+            4.45
+          ]
+        }
+      },
+      "by_crux_bucket": {
+        "<=100k": {
+          "k": 48,
+          "n": 1369,
+          "pct": 3.51,
+          "ci95_pct": [
+            2.65,
+            4.62
+          ]
+        },
+        "100k-500k": {
+          "k": 725,
+          "n": 10140,
+          "pct": 7.15,
+          "ci95_pct": [
+            6.66,
+            7.67
+          ]
+        },
+        "500k-1M": {
+          "k": 1016,
+          "n": 15656,
+          "pct": 6.49,
+          "ci95_pct": [
+            6.11,
+            6.89
+          ]
+        }
+      },
+      "us_speed_summary": {
+        "app": "Rebuy",
+        "n_us_all": 1090,
+        "n_us_exclusive": 753,
+        "small_sample": false,
+        "no_ranking_claim": false,
+        "raw_lcp_ms": {
+          "n": 1090,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 1619.63,
+          "sd": 519.18,
+          "p10": 1100.0,
+          "p25": 1300.0,
+          "p50": 1500.0,
+          "p75": 1900.0,
+          "p90": 2300.0,
+          "iqr": 600.0,
+          "median_ci95": [
+            1500.0,
+            1600.0
+          ],
+          "mean_ci95": [
+            1589.17,
+            1650.56
+          ]
+        },
+        "raw_lcp_delta_vs_0_apps_ms": 200.0,
+        "raw_inp_ms": {
+          "n": 1089,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 144.81,
+          "sd": 97.83,
+          "p10": 75.0,
+          "p25": 100.0,
+          "p50": 125.0,
+          "p75": 150.0,
+          "p90": 200.0,
+          "iqr": 50.0,
+          "median_ci95": [
+            125.0,
+            125.0
+          ],
+          "mean_ci95": [
+            139.6,
+            151.24
+          ]
+        },
+        "raw_scripts": {
+          "n": 1090,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 323.73,
+          "sd": 88.62,
+          "p10": 209.0,
+          "p25": 284.0,
+          "p50": 332.0,
+          "p75": 378.0,
+          "p90": 419.0,
+          "iqr": 94.0,
+          "median_ci95": [
+            328.0,
+            336.5
+          ],
+          "mean_ci95": [
+            318.32,
+            328.91
+          ]
+        },
+        "exclusive_lcp_p50": 1500.0,
+        "lcp_gt_2500": {
+          "k": 52,
+          "n": 1090,
+          "pct": 4.77,
+          "ci95_pct": [
+            3.66,
+            6.2
+          ]
+        },
+        "inp_gt_200": {
+          "k": 83,
+          "n": 1089,
+          "pct": 7.62,
+          "ci95_pct": [
+            6.19,
+            9.35
+          ]
+        },
+        "controlled_lcp_model_a_total_footprint": {
+          "coef": 0.029984,
+          "se_hc3": 0.010242,
+          "ci95": [
+            0.009911,
+            0.050057
+          ],
+          "z": 2.928,
+          "p_value": 0.003415,
+          "pct_effect": 3.04,
+          "pct_ci95": [
+            1.0,
+            5.13
+          ],
+          "delta_at_ref_median": 42.6,
+          "delta_ci95_at_ref": [
+            13.9,
+            71.9
+          ]
+        },
+        "controlled_lcp_model_b_excl_script_mediator": {
+          "coef": 0.032452,
+          "se_hc3": 0.010273,
+          "ci95": [
+            0.012316,
+            0.052587
+          ],
+          "z": 3.159,
+          "p_value": 0.001584,
+          "pct_effect": 3.3,
+          "pct_ci95": [
+            1.24,
+            5.4
+          ],
+          "delta_at_ref_median": 46.2,
+          "delta_ci95_at_ref": [
+            17.3,
+            75.6
+          ]
+        },
+        "controlled_inp_model_a_total_footprint": {
+          "coef": 0.039262,
+          "se_hc3": 0.012379,
+          "ci95": [
+            0.014999,
+            0.063524
+          ],
+          "z": 3.172,
+          "p_value": 0.001516,
+          "pct_effect": 4.0,
+          "pct_ci95": [
+            1.51,
+            6.56
+          ],
+          "delta_at_ref_median": 5.0,
+          "delta_ci95_at_ref": [
+            1.9,
+            8.2
+          ]
+        },
+        "controlled_inp_model_b_excl_script_mediator": {
+          "coef": 0.039933,
+          "se_hc3": 0.012449,
+          "ci95": [
+            0.015534,
+            0.064332
+          ],
+          "z": 3.208,
+          "p_value": 0.001338,
+          "pct_effect": 4.07,
+          "pct_ci95": [
+            1.57,
+            6.64
+          ],
+          "delta_at_ref_median": 5.1,
+          "delta_ci95_at_ref": [
+            2.0,
+            8.3
+          ]
+        },
+        "stratified_ate_lcp_vs_0_apps": {
+          "strata_used": 6,
+          "n_treat": 1090,
+          "n_control": 5889,
+          "weighted_diff_mean": 164.0,
+          "ci95": [
+            130.51,
+            198.98
+          ],
+          "geometric_pct_diff": 14.65
+        },
+        "vendor_regex_caveat": null,
+        "raw_lcp_rank": 9,
+        "controlled_lcp_rank": 10,
+        "rank_shift_raw_to_controlled": -1
+      },
+      "top_co_installs": [
+        {
+          "app": "BOGOS",
+          "n_both": 191,
+          "pct_of_app_users": 10.68
+        },
+        {
+          "app": "BoostCommerce",
+          "n_both": 96,
+          "pct_of_app_users": 5.37
+        },
+        {
+          "app": "CBB_FBT",
+          "n_both": 49,
+          "pct_of_app_users": 2.74
+        },
+        {
+          "app": "Selleasy",
+          "n_both": 46,
+          "pct_of_app_users": 2.57
+        },
+        {
+          "app": "Kaching",
+          "n_both": 37,
+          "pct_of_app_users": 2.07
+        }
+      ]
+    },
+    {
+      "app": "Selleasy",
+      "raw_bq_count": 1222,
+      "raw_bq_pct_27k": {
+        "k": 1222,
+        "n": 27165,
+        "pct": 4.5,
+        "ci95_pct": [
+          4.26,
+          4.75
+        ]
+      },
+      "dedup_primary_count": 1177,
+      "url_confirmed_count_if_audited": 1119,
+      "url_confirmed_pct_27k_if_audited": 4.12,
+      "by_country": {
+        "US": {
+          "k": 486,
+          "n": 10208,
+          "pct": 4.76,
+          "ci95_pct": [
+            4.36,
+            5.19
+          ]
+        },
+        "GB": {
+          "k": 217,
+          "n": 4261,
+          "pct": 5.09,
+          "ci95_pct": [
+            4.47,
+            5.79
+          ]
+        },
+        "DE": {
+          "k": 148,
+          "n": 3351,
+          "pct": 4.42,
+          "ci95_pct": [
+            3.77,
+            5.17
+          ]
+        },
+        "CA": {
+          "k": 99,
+          "n": 2188,
+          "pct": 4.52,
+          "ci95_pct": [
+            3.73,
+            5.48
+          ]
+        },
+        "AU": {
+          "k": 69,
+          "n": 1953,
+          "pct": 3.53,
+          "ci95_pct": [
+            2.8,
+            4.45
+          ]
+        },
+        "NL": {
+          "k": 66,
+          "n": 1486,
+          "pct": 4.44,
+          "ci95_pct": [
+            3.51,
+            5.61
+          ]
+        },
+        "NZ": {
+          "k": 34,
+          "n": 862,
+          "pct": 3.94,
+          "ci95_pct": [
+            2.84,
+            5.46
+          ]
+        },
+        "IE": {
+          "k": 24,
+          "n": 810,
+          "pct": 2.96,
+          "ci95_pct": [
+            2.0,
+            4.37
+          ]
+        },
+        "DK": {
+          "k": 24,
+          "n": 674,
+          "pct": 3.56,
+          "ci95_pct": [
+            2.4,
+            5.24
+          ]
+        },
+        "CH": {
+          "k": 21,
+          "n": 561,
+          "pct": 3.74,
+          "ci95_pct": [
+            2.46,
+            5.65
+          ]
+        },
+        "SE": {
+          "k": 20,
+          "n": 491,
+          "pct": 4.07,
+          "ci95_pct": [
+            2.65,
+            6.21
+          ]
+        },
+        "AT": {
+          "k": 14,
+          "n": 320,
+          "pct": 4.38,
+          "ci95_pct": [
+            2.62,
+            7.21
+          ]
+        }
+      },
+      "by_crux_bucket": {
+        "<=100k": {
+          "k": 40,
+          "n": 1369,
+          "pct": 2.92,
+          "ci95_pct": [
+            2.15,
+            3.95
+          ]
+        },
+        "100k-500k": {
+          "k": 448,
+          "n": 10140,
+          "pct": 4.42,
+          "ci95_pct": [
+            4.04,
+            4.84
+          ]
+        },
+        "500k-1M": {
+          "k": 734,
+          "n": 15656,
+          "pct": 4.69,
+          "ci95_pct": [
+            4.37,
+            5.03
+          ]
+        }
+      },
+      "us_speed_summary": {
+        "app": "Selleasy",
+        "n_us_all": 486,
+        "n_us_exclusive": 299,
+        "small_sample": false,
+        "no_ranking_claim": false,
+        "raw_lcp_ms": {
+          "n": 485,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 1494.85,
+          "sd": 503.12,
+          "p10": 900.0,
+          "p25": 1100.0,
+          "p50": 1400.0,
+          "p75": 1800.0,
+          "p90": 2100.0,
+          "iqr": 700.0,
+          "median_ci95": [
+            1300.0,
+            1500.0
+          ],
+          "mean_ci95": [
+            1451.75,
+            1538.36
+          ]
+        },
+        "raw_lcp_delta_vs_0_apps_ms": 100.0,
+        "raw_inp_ms": {
+          "n": 482,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 135.37,
+          "sd": 124.5,
+          "p10": 75.0,
+          "p25": 100.0,
+          "p50": 125.0,
+          "p75": 150.0,
+          "p90": 175.0,
+          "iqr": 50.0,
+          "median_ci95": [
+            125.0,
+            125.0
+          ],
+          "mean_ci95": [
+            126.71,
+            148.13
+          ]
+        },
+        "raw_scripts": {
+          "n": 486,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 296.5,
+          "sd": 101.14,
+          "p10": 160.0,
+          "p25": 249.0,
+          "p50": 307.0,
+          "p75": 361.5,
+          "p90": 405.5,
+          "iqr": 112.5,
+          "median_ci95": [
+            297.0,
+            318.0
+          ],
+          "mean_ci95": [
+            287.43,
+            305.3
+          ]
+        },
+        "exclusive_lcp_p50": 1300.0,
+        "lcp_gt_2500": {
+          "k": 17,
+          "n": 485,
+          "pct": 3.51,
+          "ci95_pct": [
+            2.2,
+            5.54
+          ]
+        },
+        "inp_gt_200": {
+          "k": 28,
+          "n": 482,
+          "pct": 5.81,
+          "ci95_pct": [
+            4.05,
+            8.27
+          ]
+        },
+        "controlled_lcp_model_a_total_footprint": {
+          "coef": 0.025976,
+          "se_hc3": 0.014997,
+          "ci95": [
+            -0.003417,
+            0.055369
+          ],
+          "z": 1.732,
+          "p_value": 0.083255,
+          "pct_effect": 2.63,
+          "pct_ci95": [
+            -0.34,
+            5.69
+          ],
+          "delta_at_ref_median": 36.8,
+          "delta_ci95_at_ref": [
+            -4.8,
+            79.7
+          ]
+        },
+        "controlled_lcp_model_b_excl_script_mediator": {
+          "coef": 0.027994,
+          "se_hc3": 0.014976,
+          "ci95": [
+            -0.001358,
+            0.057345
+          ],
+          "z": 1.869,
+          "p_value": 0.061584,
+          "pct_effect": 2.84,
+          "pct_ci95": [
+            -0.14,
+            5.9
+          ],
+          "delta_at_ref_median": 39.7,
+          "delta_ci95_at_ref": [
+            -1.9,
+            82.6
+          ]
+        },
+        "controlled_inp_model_a_total_footprint": {
+          "coef": 0.058016,
+          "se_hc3": 0.017549,
+          "ci95": [
+            0.023621,
+            0.09241
+          ],
+          "z": 3.306,
+          "p_value": 0.000946,
+          "pct_effect": 5.97,
+          "pct_ci95": [
+            2.39,
+            9.68
+          ],
+          "delta_at_ref_median": 7.5,
+          "delta_ci95_at_ref": [
+            3.0,
+            12.1
+          ]
+        },
+        "controlled_inp_model_b_excl_script_mediator": {
+          "coef": 0.058584,
+          "se_hc3": 0.017556,
+          "ci95": [
+            0.024175,
+            0.092993
+          ],
+          "z": 3.337,
+          "p_value": 0.000847,
+          "pct_effect": 6.03,
+          "pct_ci95": [
+            2.45,
+            9.75
+          ],
+          "delta_at_ref_median": 7.5,
+          "delta_ci95_at_ref": [
+            3.1,
+            12.2
+          ]
+        },
+        "stratified_ate_lcp_vs_0_apps": {
+          "strata_used": 5,
+          "n_treat": 483,
+          "n_control": 5846,
+          "weighted_diff_mean": 46.89,
+          "ci95": [
+            1.46,
+            91.69
+          ],
+          "geometric_pct_diff": 5.77
+        },
+        "vendor_regex_caveat": "~8% non-Selleasy logbase.io scripts in raw BQ column (1,119/1,222 URL-confirmed globally).",
+        "raw_lcp_rank": 10,
+        "controlled_lcp_rank": 11,
+        "rank_shift_raw_to_controlled": -1
+      },
+      "top_co_installs": [
+        {
+          "app": "BOGOS",
+          "n_both": 145,
+          "pct_of_app_users": 11.87
+        },
+        {
+          "app": "CBB_FBT",
+          "n_both": 67,
+          "pct_of_app_users": 5.48
+        },
+        {
+          "app": "Kaching",
+          "n_both": 56,
+          "pct_of_app_users": 4.58
+        },
+        {
+          "app": "UpCart",
+          "n_both": 47,
+          "pct_of_app_users": 3.85
+        },
+        {
+          "app": "Rebuy",
+          "n_both": 46,
+          "pct_of_app_users": 3.76
+        }
+      ]
+    },
+    {
+      "app": "Kaching",
+      "raw_bq_count": 1164,
+      "raw_bq_pct_27k": {
+        "k": 1164,
+        "n": 27165,
+        "pct": 4.28,
+        "ci95_pct": [
+          4.05,
+          4.53
+        ]
+      },
+      "dedup_primary_count": 1161,
+      "url_confirmed_count_if_audited": null,
+      "url_confirmed_pct_27k_if_audited": null,
+      "by_country": {
+        "US": {
+          "k": 331,
+          "n": 10208,
+          "pct": 3.24,
+          "ci95_pct": [
+            2.92,
+            3.6
+          ]
+        },
+        "GB": {
+          "k": 163,
+          "n": 4261,
+          "pct": 3.83,
+          "ci95_pct": [
+            3.29,
+            4.44
+          ]
+        },
+        "DE": {
+          "k": 177,
+          "n": 3351,
+          "pct": 5.28,
+          "ci95_pct": [
+            4.57,
+            6.09
+          ]
+        },
+        "CA": {
+          "k": 68,
+          "n": 2188,
+          "pct": 3.11,
+          "ci95_pct": [
+            2.46,
+            3.92
+          ]
+        },
+        "AU": {
+          "k": 58,
+          "n": 1953,
+          "pct": 2.97,
+          "ci95_pct": [
+            2.3,
+            3.82
+          ]
+        },
+        "NL": {
+          "k": 90,
+          "n": 1486,
+          "pct": 6.06,
+          "ci95_pct": [
+            4.95,
+            7.39
+          ]
+        },
+        "NZ": {
+          "k": 88,
+          "n": 862,
+          "pct": 10.21,
+          "ci95_pct": [
+            8.36,
+            12.41
+          ]
+        },
+        "IE": {
+          "k": 39,
+          "n": 810,
+          "pct": 4.81,
+          "ci95_pct": [
+            3.54,
+            6.51
+          ]
+        },
+        "DK": {
+          "k": 44,
+          "n": 674,
+          "pct": 6.53,
+          "ci95_pct": [
+            4.9,
+            8.65
+          ]
+        },
+        "CH": {
+          "k": 45,
+          "n": 561,
+          "pct": 8.02,
+          "ci95_pct": [
+            6.05,
+            10.57
+          ]
+        },
+        "SE": {
+          "k": 36,
+          "n": 491,
+          "pct": 7.33,
+          "ci95_pct": [
+            5.34,
+            9.98
+          ]
+        },
+        "AT": {
+          "k": 25,
+          "n": 320,
+          "pct": 7.81,
+          "ci95_pct": [
+            5.35,
+            11.28
+          ]
+        }
+      },
+      "by_crux_bucket": {
+        "<=100k": {
+          "k": 24,
+          "n": 1369,
+          "pct": 1.75,
+          "ci95_pct": [
+            1.18,
+            2.6
+          ]
+        },
+        "100k-500k": {
+          "k": 474,
+          "n": 10140,
+          "pct": 4.67,
+          "ci95_pct": [
+            4.28,
+            5.1
+          ]
+        },
+        "500k-1M": {
+          "k": 666,
+          "n": 15656,
+          "pct": 4.25,
+          "ci95_pct": [
+            3.95,
+            4.58
+          ]
+        }
+      },
+      "us_speed_summary": {
+        "app": "Kaching",
+        "n_us_all": 331,
+        "n_us_exclusive": 155,
+        "small_sample": false,
+        "no_ranking_claim": false,
+        "raw_lcp_ms": {
+          "n": 331,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 1913.29,
+          "sd": 742.68,
+          "p10": 1100.0,
+          "p25": 1450.0,
+          "p50": 1800.0,
+          "p75": 2200.0,
+          "p90": 3000.0,
+          "iqr": 750.0,
+          "median_ci95": [
+            1700.0,
+            1900.0
+          ],
+          "mean_ci95": [
+            1832.31,
+            1995.17
+          ]
+        },
+        "raw_lcp_delta_vs_0_apps_ms": 500.0,
+        "raw_inp_ms": {
+          "n": 331,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 150.53,
+          "sd": 73.48,
+          "p10": 100.0,
+          "p25": 100.0,
+          "p50": 125.0,
+          "p75": 175.0,
+          "p90": 200.0,
+          "iqr": 75.0,
+          "median_ci95": [
+            125.0,
+            150.0
+          ],
+          "mean_ci95": [
+            143.5,
+            158.91
+          ]
+        },
+        "raw_scripts": {
+          "n": 331,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 272.56,
+          "sd": 104.33,
+          "p10": 79.0,
+          "p25": 239.0,
+          "p50": 293.0,
+          "p75": 334.5,
+          "p90": 382.0,
+          "iqr": 95.5,
+          "median_ci95": [
+            281.0,
+            301.0
+          ],
+          "mean_ci95": [
+            261.03,
+            284.23
+          ]
+        },
+        "exclusive_lcp_p50": 1800.0,
+        "lcp_gt_2500": {
+          "k": 63,
+          "n": 331,
+          "pct": 19.03,
+          "ci95_pct": [
+            15.17,
+            23.61
+          ]
+        },
+        "inp_gt_200": {
+          "k": 31,
+          "n": 331,
+          "pct": 9.37,
+          "ci95_pct": [
+            6.68,
+            12.99
+          ]
+        },
+        "controlled_lcp_model_a_total_footprint": {
+          "coef": 0.248962,
+          "se_hc3": 0.022061,
+          "ci95": [
+            0.205724,
+            0.292201
+          ],
+          "z": 11.285,
+          "p_value": 1.55e-29,
+          "pct_effect": 28.27,
+          "pct_ci95": [
+            22.84,
+            33.94
+          ],
+          "delta_at_ref_median": 395.8,
+          "delta_ci95_at_ref": [
+            319.8,
+            475.1
+          ]
+        },
+        "controlled_lcp_model_b_excl_script_mediator": {
+          "coef": 0.247477,
+          "se_hc3": 0.022093,
+          "ci95": [
+            0.204176,
+            0.290778
+          ],
+          "z": 11.202,
+          "p_value": 4e-29,
+          "pct_effect": 28.08,
+          "pct_ci95": [
+            22.65,
+            33.75
+          ],
+          "delta_at_ref_median": 393.1,
+          "delta_ci95_at_ref": [
+            317.1,
+            472.5
+          ]
+        },
+        "controlled_inp_model_a_total_footprint": {
+          "coef": 0.180902,
+          "se_hc3": 0.02043,
+          "ci95": [
+            0.14086,
+            0.220944
+          ],
+          "z": 8.855,
+          "p_value": 8.39e-19,
+          "pct_effect": 19.83,
+          "pct_ci95": [
+            15.13,
+            24.73
+          ],
+          "delta_at_ref_median": 24.8,
+          "delta_ci95_at_ref": [
+            18.9,
+            30.9
+          ]
+        },
+        "controlled_inp_model_b_excl_script_mediator": {
+          "coef": 0.180492,
+          "se_hc3": 0.020419,
+          "ci95": [
+            0.140471,
+            0.220512
+          ],
+          "z": 8.839,
+          "p_value": 9.62e-19,
+          "pct_effect": 19.78,
+          "pct_ci95": [
+            15.08,
+            24.67
+          ],
+          "delta_at_ref_median": 24.7,
+          "delta_ci95_at_ref": [
+            18.9,
+            30.8
+          ]
+        },
+        "stratified_ate_lcp_vs_0_apps": {
+          "strata_used": 5,
+          "n_treat": 329,
+          "n_control": 5846,
+          "weighted_diff_mean": 459.82,
+          "ci95": [
+            382.59,
+            540.28
+          ],
+          "geometric_pct_diff": 32.07
+        },
+        "vendor_regex_caveat": null,
+        "raw_lcp_rank": 1,
+        "controlled_lcp_rank": 1,
+        "rank_shift_raw_to_controlled": 0
+      },
+      "top_co_installs": [
+        {
+          "app": "AfterSell",
+          "n_both": 183,
+          "pct_of_app_users": 15.72
+        },
+        {
+          "app": "UpCart",
+          "n_both": 174,
+          "pct_of_app_users": 14.95
+        },
+        {
+          "app": "BOGOS",
+          "n_both": 113,
+          "pct_of_app_users": 9.71
+        },
+        {
+          "app": "Selleasy",
+          "n_both": 56,
+          "pct_of_app_users": 4.81
+        },
+        {
+          "app": "Rebuy",
+          "n_both": 37,
+          "pct_of_app_users": 3.18
+        }
+      ]
+    },
+    {
+      "app": "CBB_FBT",
+      "raw_bq_count": 1103,
+      "raw_bq_pct_27k": {
+        "k": 1103,
+        "n": 27165,
+        "pct": 4.06,
+        "ci95_pct": [
+          3.83,
+          4.3
+        ]
+      },
+      "dedup_primary_count": 1076,
+      "url_confirmed_count_if_audited": null,
+      "url_confirmed_pct_27k_if_audited": null,
+      "by_country": {
+        "US": {
+          "k": 485,
+          "n": 10208,
+          "pct": 4.75,
+          "ci95_pct": [
+            4.36,
+            5.18
+          ]
+        },
+        "GB": {
+          "k": 177,
+          "n": 4261,
+          "pct": 4.15,
+          "ci95_pct": [
+            3.59,
+            4.8
+          ]
+        },
+        "DE": {
+          "k": 111,
+          "n": 3351,
+          "pct": 3.31,
+          "ci95_pct": [
+            2.76,
+            3.97
+          ]
+        },
+        "CA": {
+          "k": 83,
+          "n": 2188,
+          "pct": 3.79,
+          "ci95_pct": [
+            3.07,
+            4.68
+          ]
+        },
+        "AU": {
+          "k": 105,
+          "n": 1953,
+          "pct": 5.38,
+          "ci95_pct": [
+            4.46,
+            6.47
+          ]
+        },
+        "NL": {
+          "k": 29,
+          "n": 1486,
+          "pct": 1.95,
+          "ci95_pct": [
+            1.36,
+            2.79
+          ]
+        },
+        "NZ": {
+          "k": 43,
+          "n": 862,
+          "pct": 4.99,
+          "ci95_pct": [
+            3.72,
+            6.65
+          ]
+        },
+        "IE": {
+          "k": 24,
+          "n": 810,
+          "pct": 2.96,
+          "ci95_pct": [
+            2.0,
+            4.37
+          ]
+        },
+        "DK": {
+          "k": 20,
+          "n": 674,
+          "pct": 2.97,
+          "ci95_pct": [
+            1.93,
+            4.54
+          ]
+        },
+        "CH": {
+          "k": 9,
+          "n": 561,
+          "pct": 1.6,
+          "ci95_pct": [
+            0.85,
+            3.02
+          ]
+        },
+        "SE": {
+          "k": 9,
+          "n": 491,
+          "pct": 1.83,
+          "ci95_pct": [
+            0.97,
+            3.45
+          ]
+        },
+        "AT": {
+          "k": 8,
+          "n": 320,
+          "pct": 2.5,
+          "ci95_pct": [
+            1.27,
+            4.85
+          ]
+        }
+      },
+      "by_crux_bucket": {
+        "<=100k": {
+          "k": 46,
+          "n": 1369,
+          "pct": 3.36,
+          "ci95_pct": [
+            2.53,
+            4.45
+          ]
+        },
+        "100k-500k": {
+          "k": 400,
+          "n": 10140,
+          "pct": 3.94,
+          "ci95_pct": [
+            3.58,
+            4.34
+          ]
+        },
+        "500k-1M": {
+          "k": 657,
+          "n": 15656,
+          "pct": 4.2,
+          "ci95_pct": [
+            3.89,
+            4.52
+          ]
+        }
+      },
+      "us_speed_summary": {
+        "app": "CBB_FBT",
+        "n_us_all": 485,
+        "n_us_exclusive": 270,
+        "small_sample": false,
+        "no_ranking_claim": false,
+        "raw_lcp_ms": {
+          "n": 485,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 1536.49,
+          "sd": 578.69,
+          "p10": 900.0,
+          "p25": 1100.0,
+          "p50": 1400.0,
+          "p75": 1800.0,
+          "p90": 2300.0,
+          "iqr": 700.0,
+          "median_ci95": [
+            1400.0,
+            1500.0
+          ],
+          "mean_ci95": [
+            1485.77,
+            1589.48
+          ]
+        },
+        "raw_lcp_delta_vs_0_apps_ms": 100.0,
+        "raw_inp_ms": {
+          "n": 480,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 126.56,
+          "sd": 121.17,
+          "p10": 75.0,
+          "p25": 100.0,
+          "p50": 125.0,
+          "p75": 150.0,
+          "p90": 175.0,
+          "iqr": 50.0,
+          "median_ci95": [
+            100.0,
+            125.0
+          ],
+          "mean_ci95": [
+            118.23,
+            139.38
+          ]
+        },
+        "raw_scripts": {
+          "n": 485,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 279.42,
+          "sd": 105.86,
+          "p10": 133.0,
+          "p25": 219.0,
+          "p50": 293.0,
+          "p75": 345.0,
+          "p90": 394.0,
+          "iqr": 126.0,
+          "median_ci95": [
+            282.0,
+            307.0
+          ],
+          "mean_ci95": [
+            270.07,
+            288.75
+          ]
+        },
+        "exclusive_lcp_p50": 1400.0,
+        "lcp_gt_2500": {
+          "k": 29,
+          "n": 485,
+          "pct": 5.98,
+          "ci95_pct": [
+            4.2,
+            8.46
+          ]
+        },
+        "inp_gt_200": {
+          "k": 18,
+          "n": 480,
+          "pct": 3.75,
+          "ci95_pct": [
+            2.39,
+            5.85
+          ]
+        },
+        "controlled_lcp_model_a_total_footprint": {
+          "coef": 0.054615,
+          "se_hc3": 0.016246,
+          "ci95": [
+            0.022775,
+            0.086456
+          ],
+          "z": 3.362,
+          "p_value": 0.000774,
+          "pct_effect": 5.61,
+          "pct_ci95": [
+            2.3,
+            9.03
+          ],
+          "delta_at_ref_median": 78.6,
+          "delta_ci95_at_ref": [
+            32.3,
+            126.4
+          ]
+        },
+        "controlled_lcp_model_b_excl_script_mediator": {
+          "coef": 0.054987,
+          "se_hc3": 0.016233,
+          "ci95": [
+            0.02317,
+            0.086804
+          ],
+          "z": 3.387,
+          "p_value": 0.000706,
+          "pct_effect": 5.65,
+          "pct_ci95": [
+            2.34,
+            9.07
+          ],
+          "delta_at_ref_median": 79.1,
+          "delta_ci95_at_ref": [
+            32.8,
+            127.0
+          ]
+        },
+        "controlled_inp_model_a_total_footprint": {
+          "coef": 0.008988,
+          "se_hc3": 0.017955,
+          "ci95": [
+            -0.026204,
+            0.04418
+          ],
+          "z": 0.501,
+          "p_value": 0.616669,
+          "pct_effect": 0.9,
+          "pct_ci95": [
+            -2.59,
+            4.52
+          ],
+          "delta_at_ref_median": 1.1,
+          "delta_ci95_at_ref": [
+            -3.2,
+            5.6
+          ]
+        },
+        "controlled_inp_model_b_excl_script_mediator": {
+          "coef": 0.009093,
+          "se_hc3": 0.017956,
+          "ci95": [
+            -0.0261,
+            0.044286
+          ],
+          "z": 0.506,
+          "p_value": 0.612581,
+          "pct_effect": 0.91,
+          "pct_ci95": [
+            -2.58,
+            4.53
+          ],
+          "delta_at_ref_median": 1.1,
+          "delta_ci95_at_ref": [
+            -3.2,
+            5.7
+          ]
+        },
+        "stratified_ate_lcp_vs_0_apps": {
+          "strata_used": 5,
+          "n_treat": 483,
+          "n_control": 5846,
+          "weighted_diff_mean": 88.12,
+          "ci95": [
+            33.47,
+            141.6
+          ],
+          "geometric_pct_diff": 7.75
+        },
+        "vendor_regex_caveat": null,
+        "raw_lcp_rank": 11,
+        "controlled_lcp_rank": 8,
+        "rank_shift_raw_to_controlled": 3
+      },
+      "top_co_installs": [
+        {
+          "app": "BOGOS",
+          "n_both": 127,
+          "pct_of_app_users": 11.51
+        },
+        {
+          "app": "Selleasy",
+          "n_both": 67,
+          "pct_of_app_users": 6.07
+        },
+        {
+          "app": "BoostCommerce",
+          "n_both": 55,
+          "pct_of_app_users": 4.99
+        },
+        {
+          "app": "Rebuy",
+          "n_both": 49,
+          "pct_of_app_users": 4.44
+        },
+        {
+          "app": "UpCart",
+          "n_both": 43,
+          "pct_of_app_users": 3.9
+        }
+      ]
+    },
+    {
+      "app": "UpCart",
+      "raw_bq_count": 925,
+      "raw_bq_pct_27k": {
+        "k": 925,
+        "n": 27165,
+        "pct": 3.41,
+        "ci95_pct": [
+          3.2,
+          3.63
+        ]
+      },
+      "dedup_primary_count": 917,
+      "url_confirmed_count_if_audited": null,
+      "url_confirmed_pct_27k_if_audited": null,
+      "by_country": {
+        "US": {
+          "k": 393,
+          "n": 10208,
+          "pct": 3.85,
+          "ci95_pct": [
+            3.49,
+            4.24
+          ]
+        },
+        "GB": {
+          "k": 137,
+          "n": 4261,
+          "pct": 3.22,
+          "ci95_pct": [
+            2.73,
+            3.79
+          ]
+        },
+        "DE": {
+          "k": 100,
+          "n": 3351,
+          "pct": 2.98,
+          "ci95_pct": [
+            2.46,
+            3.62
+          ]
+        },
+        "CA": {
+          "k": 71,
+          "n": 2188,
+          "pct": 3.24,
+          "ci95_pct": [
+            2.58,
+            4.07
+          ]
+        },
+        "AU": {
+          "k": 69,
+          "n": 1953,
+          "pct": 3.53,
+          "ci95_pct": [
+            2.8,
+            4.45
+          ]
+        },
+        "NL": {
+          "k": 34,
+          "n": 1486,
+          "pct": 2.29,
+          "ci95_pct": [
+            1.64,
+            3.18
+          ]
+        },
+        "NZ": {
+          "k": 38,
+          "n": 862,
+          "pct": 4.41,
+          "ci95_pct": [
+            3.23,
+            5.99
+          ]
+        },
+        "IE": {
+          "k": 25,
+          "n": 810,
+          "pct": 3.09,
+          "ci95_pct": [
+            2.1,
+            4.52
+          ]
+        },
+        "DK": {
+          "k": 10,
+          "n": 674,
+          "pct": 1.48,
+          "ci95_pct": [
+            0.81,
+            2.71
+          ]
+        },
+        "CH": {
+          "k": 19,
+          "n": 561,
+          "pct": 3.39,
+          "ci95_pct": [
+            2.18,
+            5.23
+          ]
+        },
+        "SE": {
+          "k": 19,
+          "n": 491,
+          "pct": 3.87,
+          "ci95_pct": [
+            2.49,
+            5.96
+          ]
+        },
+        "AT": {
+          "k": 10,
+          "n": 320,
+          "pct": 3.12,
+          "ci95_pct": [
+            1.71,
+            5.66
+          ]
+        }
+      },
+      "by_crux_bucket": {
+        "<=100k": {
+          "k": 14,
+          "n": 1369,
+          "pct": 1.02,
+          "ci95_pct": [
+            0.61,
+            1.71
+          ]
+        },
+        "100k-500k": {
+          "k": 347,
+          "n": 10140,
+          "pct": 3.42,
+          "ci95_pct": [
+            3.09,
+            3.79
+          ]
+        },
+        "500k-1M": {
+          "k": 564,
+          "n": 15656,
+          "pct": 3.6,
+          "ci95_pct": [
+            3.32,
+            3.91
+          ]
+        }
+      },
+      "us_speed_summary": {
+        "app": "UpCart",
+        "n_us_all": 393,
+        "n_us_exclusive": 176,
+        "small_sample": false,
+        "no_ranking_claim": false,
+        "raw_lcp_ms": {
+          "n": 393,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 1550.89,
+          "sd": 583.89,
+          "p10": 900.0,
+          "p25": 1100.0,
+          "p50": 1400.0,
+          "p75": 1900.0,
+          "p90": 2300.0,
+          "iqr": 800.0,
+          "median_ci95": [
+            1300.0,
+            1500.0
+          ],
+          "mean_ci95": [
+            1495.92,
+            1609.68
+          ]
+        },
+        "raw_lcp_delta_vs_0_apps_ms": 100.0,
+        "raw_inp_ms": {
+          "n": 393,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 131.68,
+          "sd": 54.27,
+          "p10": 75.0,
+          "p25": 100.0,
+          "p50": 125.0,
+          "p75": 150.0,
+          "p90": 200.0,
+          "iqr": 50.0,
+          "median_ci95": [
+            125.0,
+            125.0
+          ],
+          "mean_ci95": [
+            126.46,
+            137.28
+          ]
+        },
+        "raw_scripts": {
+          "n": 393,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 300.73,
+          "sd": 108.56,
+          "p10": 168.8,
+          "p25": 259.0,
+          "p50": 310.0,
+          "p75": 373.0,
+          "p90": 411.6,
+          "iqr": 114.0,
+          "median_ci95": [
+            304.98,
+            320.0
+          ],
+          "mean_ci95": [
+            290.51,
+            311.04
+          ]
+        },
+        "exclusive_lcp_p50": 1300.0,
+        "lcp_gt_2500": {
+          "k": 24,
+          "n": 393,
+          "pct": 6.11,
+          "ci95_pct": [
+            4.14,
+            8.93
+          ]
+        },
+        "inp_gt_200": {
+          "k": 22,
+          "n": 393,
+          "pct": 5.6,
+          "ci95_pct": [
+            3.73,
+            8.33
+          ]
+        },
+        "controlled_lcp_model_a_total_footprint": {
+          "coef": -0.033706,
+          "se_hc3": 0.018147,
+          "ci95": [
+            -0.069272,
+            0.001861
+          ],
+          "z": -1.857,
+          "p_value": 0.063251,
+          "pct_effect": -3.31,
+          "pct_ci95": [
+            -6.69,
+            0.19
+          ],
+          "delta_at_ref_median": -46.4,
+          "delta_ci95_at_ref": [
+            -93.7,
+            2.6
+          ]
+        },
+        "controlled_lcp_model_b_excl_script_mediator": {
+          "coef": -0.032519,
+          "se_hc3": 0.018218,
+          "ci95": [
+            -0.068225,
+            0.003188
+          ],
+          "z": -1.785,
+          "p_value": 0.074262,
+          "pct_effect": -3.2,
+          "pct_ci95": [
+            -6.59,
+            0.32
+          ],
+          "delta_at_ref_median": -44.8,
+          "delta_ci95_at_ref": [
+            -92.3,
+            4.5
+          ]
+        },
+        "controlled_inp_model_a_total_footprint": {
+          "coef": -0.005539,
+          "se_hc3": 0.017993,
+          "ci95": [
+            -0.040804,
+            0.029726
+          ],
+          "z": -0.308,
+          "p_value": 0.758184,
+          "pct_effect": -0.55,
+          "pct_ci95": [
+            -4.0,
+            3.02
+          ],
+          "delta_at_ref_median": -0.7,
+          "delta_ci95_at_ref": [
+            -5.0,
+            3.8
+          ]
+        },
+        "controlled_inp_model_b_excl_script_mediator": {
+          "coef": -0.005216,
+          "se_hc3": 0.017995,
+          "ci95": [
+            -0.040485,
+            0.030053
+          ],
+          "z": -0.29,
+          "p_value": 0.771915,
+          "pct_effect": -0.52,
+          "pct_ci95": [
+            -3.97,
+            3.05
+          ],
+          "delta_at_ref_median": -0.7,
+          "delta_ci95_at_ref": [
+            -5.0,
+            3.8
+          ]
+        },
+        "stratified_ate_lcp_vs_0_apps": {
+          "strata_used": 5,
+          "n_treat": 392,
+          "n_control": 5846,
+          "weighted_diff_mean": 102.21,
+          "ci95": [
+            44.54,
+            159.65
+          ],
+          "geometric_pct_diff": 8.07
+        },
+        "vendor_regex_caveat": null,
+        "raw_lcp_rank": 12,
+        "controlled_lcp_rank": 15,
+        "rank_shift_raw_to_controlled": -3
+      },
+      "top_co_installs": [
+        {
+          "app": "AfterSell",
+          "n_both": 179,
+          "pct_of_app_users": 19.35
+        },
+        {
+          "app": "Kaching",
+          "n_both": 174,
+          "pct_of_app_users": 18.81
+        },
+        {
+          "app": "BOGOS",
+          "n_both": 99,
+          "pct_of_app_users": 10.7
+        },
+        {
+          "app": "Selleasy",
+          "n_both": 47,
+          "pct_of_app_users": 5.08
+        },
+        {
+          "app": "CBB_FBT",
+          "n_both": 43,
+          "pct_of_app_users": 4.65
+        }
+      ]
+    },
+    {
+      "app": "AfterSell",
+      "raw_bq_count": 757,
+      "raw_bq_pct_27k": {
+        "k": 757,
+        "n": 27165,
+        "pct": 2.79,
+        "ci95_pct": [
+          2.6,
+          2.99
+        ]
+      },
+      "dedup_primary_count": 754,
+      "url_confirmed_count_if_audited": null,
+      "url_confirmed_pct_27k_if_audited": null,
+      "by_country": {
+        "US": {
+          "k": 357,
+          "n": 10208,
+          "pct": 3.5,
+          "ci95_pct": [
+            3.16,
+            3.87
+          ]
+        },
+        "GB": {
+          "k": 92,
+          "n": 4261,
+          "pct": 2.16,
+          "ci95_pct": [
+            1.76,
+            2.64
+          ]
+        },
+        "DE": {
+          "k": 71,
+          "n": 3351,
+          "pct": 2.12,
+          "ci95_pct": [
+            1.68,
+            2.66
+          ]
+        },
+        "CA": {
+          "k": 48,
+          "n": 2188,
+          "pct": 2.19,
+          "ci95_pct": [
+            1.66,
+            2.9
+          ]
+        },
+        "AU": {
+          "k": 46,
+          "n": 1953,
+          "pct": 2.36,
+          "ci95_pct": [
+            1.77,
+            3.13
+          ]
+        },
+        "NL": {
+          "k": 19,
+          "n": 1486,
+          "pct": 1.28,
+          "ci95_pct": [
+            0.82,
+            1.99
+          ]
+        },
+        "NZ": {
+          "k": 40,
+          "n": 862,
+          "pct": 4.64,
+          "ci95_pct": [
+            3.43,
+            6.26
+          ]
+        },
+        "IE": {
+          "k": 22,
+          "n": 810,
+          "pct": 2.72,
+          "ci95_pct": [
+            1.8,
+            4.08
+          ]
+        },
+        "DK": {
+          "k": 23,
+          "n": 674,
+          "pct": 3.41,
+          "ci95_pct": [
+            2.28,
+            5.07
+          ]
+        },
+        "CH": {
+          "k": 21,
+          "n": 561,
+          "pct": 3.74,
+          "ci95_pct": [
+            2.46,
+            5.65
+          ]
+        },
+        "SE": {
+          "k": 8,
+          "n": 491,
+          "pct": 1.63,
+          "ci95_pct": [
+            0.83,
+            3.18
+          ]
+        },
+        "AT": {
+          "k": 10,
+          "n": 320,
+          "pct": 3.12,
+          "ci95_pct": [
+            1.71,
+            5.66
+          ]
+        }
+      },
+      "by_crux_bucket": {
+        "<=100k": {
+          "k": 24,
+          "n": 1369,
+          "pct": 1.75,
+          "ci95_pct": [
+            1.18,
+            2.6
+          ]
+        },
+        "100k-500k": {
+          "k": 337,
+          "n": 10140,
+          "pct": 3.32,
+          "ci95_pct": [
+            2.99,
+            3.69
+          ]
+        },
+        "500k-1M": {
+          "k": 396,
+          "n": 15656,
+          "pct": 2.53,
+          "ci95_pct": [
+            2.29,
+            2.79
+          ]
+        }
+      },
+      "us_speed_summary": {
+        "app": "AfterSell",
+        "n_us_all": 357,
+        "n_us_exclusive": 142,
+        "small_sample": false,
+        "no_ranking_claim": false,
+        "raw_lcp_ms": {
+          "n": 357,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 1732.49,
+          "sd": 666.12,
+          "p10": 1000.0,
+          "p25": 1300.0,
+          "p50": 1600.0,
+          "p75": 2100.0,
+          "p90": 2600.0,
+          "iqr": 800.0,
+          "median_ci95": [
+            1500.0,
+            1700.0
+          ],
+          "mean_ci95": [
+            1664.94,
+            1802.8
+          ]
+        },
+        "raw_lcp_delta_vs_0_apps_ms": 300.0,
+        "raw_inp_ms": {
+          "n": 357,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 141.39,
+          "sd": 51.05,
+          "p10": 100.0,
+          "p25": 100.0,
+          "p50": 125.0,
+          "p75": 175.0,
+          "p90": 200.0,
+          "iqr": 75.0,
+          "median_ci95": [
+            125.0,
+            150.0
+          ],
+          "mean_ci95": [
+            136.13,
+            147.06
+          ]
+        },
+        "raw_scripts": {
+          "n": 357,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 301.78,
+          "sd": 107.33,
+          "p10": 141.8,
+          "p25": 264.0,
+          "p50": 322.0,
+          "p75": 366.0,
+          "p90": 410.0,
+          "iqr": 102.0,
+          "median_ci95": [
+            313.0,
+            331.0
+          ],
+          "mean_ci95": [
+            290.22,
+            313.17
+          ]
+        },
+        "exclusive_lcp_p50": 1700.0,
+        "lcp_gt_2500": {
+          "k": 37,
+          "n": 357,
+          "pct": 10.36,
+          "ci95_pct": [
+            7.61,
+            13.96
+          ]
+        },
+        "inp_gt_200": {
+          "k": 20,
+          "n": 357,
+          "pct": 5.6,
+          "ci95_pct": [
+            3.66,
+            8.49
+          ]
+        },
+        "controlled_lcp_model_a_total_footprint": {
+          "coef": 0.076192,
+          "se_hc3": 0.019616,
+          "ci95": [
+            0.037745,
+            0.114639
+          ],
+          "z": 3.884,
+          "p_value": 0.000103,
+          "pct_effect": 7.92,
+          "pct_ci95": [
+            3.85,
+            12.15
+          ],
+          "delta_at_ref_median": 110.8,
+          "delta_ci95_at_ref": [
+            53.9,
+            170.1
+          ]
+        },
+        "controlled_lcp_model_b_excl_script_mediator": {
+          "coef": 0.077095,
+          "se_hc3": 0.019672,
+          "ci95": [
+            0.038539,
+            0.115651
+          ],
+          "z": 3.919,
+          "p_value": 8.9e-05,
+          "pct_effect": 8.01,
+          "pct_ci95": [
+            3.93,
+            12.26
+          ],
+          "delta_at_ref_median": 112.2,
+          "delta_ci95_at_ref": [
+            55.0,
+            171.6
+          ]
+        },
+        "controlled_inp_model_a_total_footprint": {
+          "coef": 0.053886,
+          "se_hc3": 0.018526,
+          "ci95": [
+            0.017575,
+            0.090197
+          ],
+          "z": 2.909,
+          "p_value": 0.00363,
+          "pct_effect": 5.54,
+          "pct_ci95": [
+            1.77,
+            9.44
+          ],
+          "delta_at_ref_median": 6.9,
+          "delta_ci95_at_ref": [
+            2.2,
+            11.8
+          ]
+        },
+        "controlled_inp_model_b_excl_script_mediator": {
+          "coef": 0.05413,
+          "se_hc3": 0.01852,
+          "ci95": [
+            0.017832,
+            0.090429
+          ],
+          "z": 2.923,
+          "p_value": 0.003469,
+          "pct_effect": 5.56,
+          "pct_ci95": [
+            1.8,
+            9.46
+          ],
+          "delta_at_ref_median": 7.0,
+          "delta_ci95_at_ref": [
+            2.2,
+            11.8
+          ]
+        },
+        "stratified_ate_lcp_vs_0_apps": {
+          "strata_used": 6,
+          "n_treat": 357,
+          "n_control": 5889,
+          "weighted_diff_mean": 268.73,
+          "ci95": [
+            197.12,
+            335.47
+          ],
+          "geometric_pct_diff": 19.25
+        },
+        "vendor_regex_caveat": null,
+        "raw_lcp_rank": 5,
+        "controlled_lcp_rank": 5,
+        "rank_shift_raw_to_controlled": 0
+      },
+      "top_co_installs": [
+        {
+          "app": "Kaching",
+          "n_both": 183,
+          "pct_of_app_users": 24.17
+        },
+        {
+          "app": "UpCart",
+          "n_both": 179,
+          "pct_of_app_users": 23.65
+        },
+        {
+          "app": "BOGOS",
+          "n_both": 84,
+          "pct_of_app_users": 11.1
+        },
+        {
+          "app": "CBB_FBT",
+          "n_both": 21,
+          "pct_of_app_users": 2.77
+        },
+        {
+          "app": "Selleasy",
+          "n_both": 21,
+          "pct_of_app_users": 2.77
+        }
+      ]
+    },
+    {
+      "app": "BoostCommerce",
+      "raw_bq_count": 703,
+      "raw_bq_pct_27k": {
+        "k": 703,
+        "n": 27165,
+        "pct": 2.59,
+        "ci95_pct": [
+          2.41,
+          2.78
+        ]
+      },
+      "dedup_primary_count": 687,
+      "url_confirmed_count_if_audited": null,
+      "url_confirmed_pct_27k_if_audited": null,
+      "by_country": {
+        "US": {
+          "k": 286,
+          "n": 10208,
+          "pct": 2.8,
+          "ci95_pct": [
+            2.5,
+            3.14
+          ]
+        },
+        "GB": {
+          "k": 120,
+          "n": 4261,
+          "pct": 2.82,
+          "ci95_pct": [
+            2.36,
+            3.36
+          ]
+        },
+        "DE": {
+          "k": 40,
+          "n": 3351,
+          "pct": 1.19,
+          "ci95_pct": [
+            0.88,
+            1.62
+          ]
+        },
+        "CA": {
+          "k": 67,
+          "n": 2188,
+          "pct": 3.06,
+          "ci95_pct": [
+            2.42,
+            3.87
+          ]
+        },
+        "AU": {
+          "k": 84,
+          "n": 1953,
+          "pct": 4.3,
+          "ci95_pct": [
+            3.49,
+            5.29
+          ]
+        },
+        "NL": {
+          "k": 20,
+          "n": 1486,
+          "pct": 1.35,
+          "ci95_pct": [
+            0.87,
+            2.07
+          ]
+        },
+        "NZ": {
+          "k": 23,
+          "n": 862,
+          "pct": 2.67,
+          "ci95_pct": [
+            1.78,
+            3.97
+          ]
+        },
+        "IE": {
+          "k": 32,
+          "n": 810,
+          "pct": 3.95,
+          "ci95_pct": [
+            2.81,
+            5.52
+          ]
+        },
+        "DK": {
+          "k": 13,
+          "n": 674,
+          "pct": 1.93,
+          "ci95_pct": [
+            1.13,
+            3.27
+          ]
+        },
+        "CH": {
+          "k": 4,
+          "n": 561,
+          "pct": 0.71,
+          "ci95_pct": [
+            0.28,
+            1.82
+          ]
+        },
+        "SE": {
+          "k": 7,
+          "n": 491,
+          "pct": 1.43,
+          "ci95_pct": [
+            0.69,
+            2.91
+          ]
+        },
+        "AT": {
+          "k": 7,
+          "n": 320,
+          "pct": 2.19,
+          "ci95_pct": [
+            1.06,
+            4.45
+          ]
+        }
+      },
+      "by_crux_bucket": {
+        "<=100k": {
+          "k": 27,
+          "n": 1369,
+          "pct": 1.97,
+          "ci95_pct": [
+            1.36,
+            2.85
+          ]
+        },
+        "100k-500k": {
+          "k": 279,
+          "n": 10140,
+          "pct": 2.75,
+          "ci95_pct": [
+            2.45,
+            3.09
+          ]
+        },
+        "500k-1M": {
+          "k": 397,
+          "n": 15656,
+          "pct": 2.54,
+          "ci95_pct": [
+            2.3,
+            2.79
+          ]
+        }
+      },
+      "us_speed_summary": {
+        "app": "BoostCommerce",
+        "n_us_all": 286,
+        "n_us_exclusive": 146,
+        "small_sample": false,
+        "no_ranking_claim": false,
+        "raw_lcp_ms": {
+          "n": 285,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 1664.21,
+          "sd": 455.54,
+          "p10": 1100.0,
+          "p25": 1300.0,
+          "p50": 1600.0,
+          "p75": 2000.0,
+          "p90": 2200.0,
+          "iqr": 700.0,
+          "median_ci95": [
+            1500.0,
+            1700.0
+          ],
+          "mean_ci95": [
+            1611.22,
+            1717.19
+          ]
+        },
+        "raw_lcp_delta_vs_0_apps_ms": 300.0,
+        "raw_inp_ms": {
+          "n": 285,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 135.88,
+          "sd": 54.1,
+          "p10": 75.0,
+          "p25": 100.0,
+          "p50": 125.0,
+          "p75": 150.0,
+          "p90": 200.0,
+          "iqr": 50.0,
+          "median_ci95": [
+            125.0,
+            125.0
+          ],
+          "mean_ci95": [
+            130.09,
+            142.72
+          ]
+        },
+        "raw_scripts": {
+          "n": 286,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 288.04,
+          "sd": 91.62,
+          "p10": 163.0,
+          "p25": 232.5,
+          "p50": 299.5,
+          "p75": 345.0,
+          "p90": 394.5,
+          "iqr": 112.5,
+          "median_ci95": [
+            288.0,
+            310.0
+          ],
+          "mean_ci95": [
+            277.3,
+            298.82
+          ]
+        },
+        "exclusive_lcp_p50": 1600.0,
+        "lcp_gt_2500": {
+          "k": 12,
+          "n": 285,
+          "pct": 4.21,
+          "ci95_pct": [
+            2.42,
+            7.21
+          ]
+        },
+        "inp_gt_200": {
+          "k": 17,
+          "n": 285,
+          "pct": 5.96,
+          "ci95_pct": [
+            3.76,
+            9.34
+          ]
+        },
+        "controlled_lcp_model_a_total_footprint": {
+          "coef": 0.118259,
+          "se_hc3": 0.016342,
+          "ci95": [
+            0.086229,
+            0.150289
+          ],
+          "z": 7.237,
+          "p_value": 4.6e-13,
+          "pct_effect": 12.55,
+          "pct_ci95": [
+            9.01,
+            16.22
+          ],
+          "delta_at_ref_median": 175.7,
+          "delta_ci95_at_ref": [
+            126.1,
+            227.0
+          ]
+        },
+        "controlled_lcp_model_b_excl_script_mediator": {
+          "coef": 0.117573,
+          "se_hc3": 0.016372,
+          "ci95": [
+            0.085483,
+            0.149662
+          ],
+          "z": 7.181,
+          "p_value": 6.91e-13,
+          "pct_effect": 12.48,
+          "pct_ci95": [
+            8.92,
+            16.14
+          ],
+          "delta_at_ref_median": 174.7,
+          "delta_ci95_at_ref": [
+            124.9,
+            226.0
+          ]
+        },
+        "controlled_inp_model_a_total_footprint": {
+          "coef": 0.056586,
+          "se_hc3": 0.019268,
+          "ci95": [
+            0.018821,
+            0.094351
+          ],
+          "z": 2.937,
+          "p_value": 0.003317,
+          "pct_effect": 5.82,
+          "pct_ci95": [
+            1.9,
+            9.89
+          ],
+          "delta_at_ref_median": 7.3,
+          "delta_ci95_at_ref": [
+            2.4,
+            12.4
+          ]
+        },
+        "controlled_inp_model_b_excl_script_mediator": {
+          "coef": 0.0564,
+          "se_hc3": 0.019267,
+          "ci95": [
+            0.018637,
+            0.094163
+          ],
+          "z": 2.927,
+          "p_value": 0.00342,
+          "pct_effect": 5.8,
+          "pct_ci95": [
+            1.88,
+            9.87
+          ],
+          "delta_at_ref_median": 7.3,
+          "delta_ci95_at_ref": [
+            2.4,
+            12.3
+          ]
+        },
+        "stratified_ate_lcp_vs_0_apps": {
+          "strata_used": 5,
+          "n_treat": 284,
+          "n_control": 5846,
+          "weighted_diff_mean": 210.67,
+          "ci95": [
+            157.57,
+            272.23
+          ],
+          "geometric_pct_diff": 19.37
+        },
+        "vendor_regex_caveat": null,
+        "raw_lcp_rank": 6,
+        "controlled_lcp_rank": 4,
+        "rank_shift_raw_to_controlled": 2
+      },
+      "top_co_installs": [
+        {
+          "app": "Rebuy",
+          "n_both": 96,
+          "pct_of_app_users": 13.66
+        },
+        {
+          "app": "CBB_FBT",
+          "n_both": 55,
+          "pct_of_app_users": 7.82
+        },
+        {
+          "app": "BOGOS",
+          "n_both": 46,
+          "pct_of_app_users": 6.54
+        },
+        {
+          "app": "Qikify",
+          "n_both": 28,
+          "pct_of_app_users": 3.98
+        },
+        {
+          "app": "Selleasy",
+          "n_both": 22,
+          "pct_of_app_users": 3.13
+        }
+      ]
+    },
+    {
+      "app": "Qikify",
+      "raw_bq_count": 485,
+      "raw_bq_pct_27k": {
+        "k": 485,
+        "n": 27165,
+        "pct": 1.79,
+        "ci95_pct": [
+          1.63,
+          1.95
+        ]
+      },
+      "dedup_primary_count": 473,
+      "url_confirmed_count_if_audited": null,
+      "url_confirmed_pct_27k_if_audited": null,
+      "by_country": {
+        "US": {
+          "k": 191,
+          "n": 10208,
+          "pct": 1.87,
+          "ci95_pct": [
+            1.63,
+            2.15
+          ]
+        },
+        "GB": {
+          "k": 80,
+          "n": 4261,
+          "pct": 1.88,
+          "ci95_pct": [
+            1.51,
+            2.33
+          ]
+        },
+        "DE": {
+          "k": 63,
+          "n": 3351,
+          "pct": 1.88,
+          "ci95_pct": [
+            1.47,
+            2.4
+          ]
+        },
+        "CA": {
+          "k": 42,
+          "n": 2188,
+          "pct": 1.92,
+          "ci95_pct": [
+            1.42,
+            2.58
+          ]
+        },
+        "AU": {
+          "k": 46,
+          "n": 1953,
+          "pct": 2.36,
+          "ci95_pct": [
+            1.77,
+            3.13
+          ]
+        },
+        "NL": {
+          "k": 16,
+          "n": 1486,
+          "pct": 1.08,
+          "ci95_pct": [
+            0.66,
+            1.74
+          ]
+        },
+        "NZ": {
+          "k": 10,
+          "n": 862,
+          "pct": 1.16,
+          "ci95_pct": [
+            0.63,
+            2.12
+          ]
+        },
+        "IE": {
+          "k": 12,
+          "n": 810,
+          "pct": 1.48,
+          "ci95_pct": [
+            0.85,
+            2.57
+          ]
+        },
+        "DK": {
+          "k": 9,
+          "n": 674,
+          "pct": 1.34,
+          "ci95_pct": [
+            0.7,
+            2.52
+          ]
+        },
+        "CH": {
+          "k": 6,
+          "n": 561,
+          "pct": 1.07,
+          "ci95_pct": [
+            0.49,
+            2.31
+          ]
+        },
+        "SE": {
+          "k": 5,
+          "n": 491,
+          "pct": 1.02,
+          "ci95_pct": [
+            0.44,
+            2.36
+          ]
+        },
+        "AT": {
+          "k": 5,
+          "n": 320,
+          "pct": 1.56,
+          "ci95_pct": [
+            0.67,
+            3.6
+          ]
+        }
+      },
+      "by_crux_bucket": {
+        "<=100k": {
+          "k": 14,
+          "n": 1369,
+          "pct": 1.02,
+          "ci95_pct": [
+            0.61,
+            1.71
+          ]
+        },
+        "100k-500k": {
+          "k": 166,
+          "n": 10140,
+          "pct": 1.64,
+          "ci95_pct": [
+            1.41,
+            1.9
+          ]
+        },
+        "500k-1M": {
+          "k": 305,
+          "n": 15656,
+          "pct": 1.95,
+          "ci95_pct": [
+            1.74,
+            2.18
+          ]
+        }
+      },
+      "us_speed_summary": {
+        "app": "Qikify",
+        "n_us_all": 191,
+        "n_us_exclusive": 103,
+        "small_sample": false,
+        "no_ranking_claim": false,
+        "raw_lcp_ms": {
+          "n": 191,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 1508.38,
+          "sd": 487.56,
+          "p10": 1000.0,
+          "p25": 1150.0,
+          "p50": 1400.0,
+          "p75": 1800.0,
+          "p90": 2100.0,
+          "iqr": 650.0,
+          "median_ci95": [
+            1300.0,
+            1500.0
+          ],
+          "mean_ci95": [
+            1439.78,
+            1573.3
+          ]
+        },
+        "raw_lcp_delta_vs_0_apps_ms": 100.0,
+        "raw_inp_ms": {
+          "n": 189,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 123.28,
+          "sd": 49.74,
+          "p10": 75.0,
+          "p25": 100.0,
+          "p50": 125.0,
+          "p75": 150.0,
+          "p90": 180.0,
+          "iqr": 50.0,
+          "median_ci95": [
+            100.0,
+            125.0
+          ],
+          "mean_ci95": [
+            116.13,
+            130.42
+          ]
+        },
+        "raw_scripts": {
+          "n": 191,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 283.54,
+          "sd": 94.02,
+          "p10": 163.0,
+          "p25": 241.5,
+          "p50": 296.0,
+          "p75": 335.0,
+          "p90": 393.0,
+          "iqr": 93.5,
+          "median_ci95": [
+            282.0,
+            305.0
+          ],
+          "mean_ci95": [
+            269.93,
+            296.26
+          ]
+        },
+        "exclusive_lcp_p50": 1400.0,
+        "lcp_gt_2500": {
+          "k": 7,
+          "n": 191,
+          "pct": 3.66,
+          "ci95_pct": [
+            1.79,
+            7.37
+          ]
+        },
+        "inp_gt_200": {
+          "k": 12,
+          "n": 189,
+          "pct": 6.35,
+          "ci95_pct": [
+            3.67,
+            10.77
+          ]
+        },
+        "controlled_lcp_model_a_total_footprint": {
+          "coef": 0.025265,
+          "se_hc3": 0.022692,
+          "ci95": [
+            -0.019211,
+            0.069742
+          ],
+          "z": 1.113,
+          "p_value": 0.265546,
+          "pct_effect": 2.56,
+          "pct_ci95": [
+            -1.9,
+            7.22
+          ],
+          "delta_at_ref_median": 35.8,
+          "delta_ci95_at_ref": [
+            -26.6,
+            101.1
+          ]
+        },
+        "controlled_lcp_model_b_excl_script_mediator": {
+          "coef": 0.025392,
+          "se_hc3": 0.022657,
+          "ci95": [
+            -0.019016,
+            0.0698
+          ],
+          "z": 1.121,
+          "p_value": 0.262418,
+          "pct_effect": 2.57,
+          "pct_ci95": [
+            -1.88,
+            7.23
+          ],
+          "delta_at_ref_median": 36.0,
+          "delta_ci95_at_ref": [
+            -26.4,
+            101.2
+          ]
+        },
+        "controlled_inp_model_a_total_footprint": {
+          "coef": -0.014685,
+          "se_hc3": 0.025417,
+          "ci95": [
+            -0.064501,
+            0.03513
+          ],
+          "z": -0.578,
+          "p_value": 0.56341,
+          "pct_effect": -1.46,
+          "pct_ci95": [
+            -6.25,
+            3.58
+          ],
+          "delta_at_ref_median": -1.8,
+          "delta_ci95_at_ref": [
+            -7.8,
+            4.5
+          ]
+        },
+        "controlled_inp_model_b_excl_script_mediator": {
+          "coef": -0.014664,
+          "se_hc3": 0.025418,
+          "ci95": [
+            -0.064482,
+            0.035154
+          ],
+          "z": -0.577,
+          "p_value": 0.563987,
+          "pct_effect": -1.46,
+          "pct_ci95": [
+            -6.24,
+            3.58
+          ],
+          "delta_at_ref_median": -1.8,
+          "delta_ci95_at_ref": [
+            -7.8,
+            4.5
+          ]
+        },
+        "stratified_ate_lcp_vs_0_apps": {
+          "strata_used": 5,
+          "n_treat": 190,
+          "n_control": 5846,
+          "weighted_diff_mean": 61.49,
+          "ci95": [
+            -8.73,
+            131.72
+          ],
+          "geometric_pct_diff": 7.22
+        },
+        "vendor_regex_caveat": null,
+        "raw_lcp_rank": 13,
+        "controlled_lcp_rank": 12,
+        "rank_shift_raw_to_controlled": 1
+      },
+      "top_co_installs": [
+        {
+          "app": "BOGOS",
+          "n_both": 46,
+          "pct_of_app_users": 9.48
+        },
+        {
+          "app": "Selleasy",
+          "n_both": 40,
+          "pct_of_app_users": 8.25
+        },
+        {
+          "app": "CBB_FBT",
+          "n_both": 39,
+          "pct_of_app_users": 8.04
+        },
+        {
+          "app": "BoostCommerce",
+          "n_both": 28,
+          "pct_of_app_users": 5.77
+        },
+        {
+          "app": "Rebuy",
+          "n_both": 24,
+          "pct_of_app_users": 4.95
+        }
+      ]
+    },
+    {
+      "app": "Nosto",
+      "raw_bq_count": 334,
+      "raw_bq_pct_27k": {
+        "k": 334,
+        "n": 27165,
+        "pct": 1.23,
+        "ci95_pct": [
+          1.11,
+          1.37
+        ]
+      },
+      "dedup_primary_count": 308,
+      "url_confirmed_count_if_audited": null,
+      "url_confirmed_pct_27k_if_audited": null,
+      "by_country": {
+        "US": {
+          "k": 135,
+          "n": 10208,
+          "pct": 1.32,
+          "ci95_pct": [
+            1.12,
+            1.56
+          ]
+        },
+        "GB": {
+          "k": 52,
+          "n": 4261,
+          "pct": 1.22,
+          "ci95_pct": [
+            0.93,
+            1.6
+          ]
+        },
+        "DE": {
+          "k": 20,
+          "n": 3351,
+          "pct": 0.6,
+          "ci95_pct": [
+            0.39,
+            0.92
+          ]
+        },
+        "CA": {
+          "k": 18,
+          "n": 2188,
+          "pct": 0.82,
+          "ci95_pct": [
+            0.52,
+            1.3
+          ]
+        },
+        "AU": {
+          "k": 43,
+          "n": 1953,
+          "pct": 2.2,
+          "ci95_pct": [
+            1.64,
+            2.95
+          ]
+        },
+        "NL": {
+          "k": 14,
+          "n": 1486,
+          "pct": 0.94,
+          "ci95_pct": [
+            0.56,
+            1.58
+          ]
+        },
+        "NZ": {
+          "k": 16,
+          "n": 862,
+          "pct": 1.86,
+          "ci95_pct": [
+            1.15,
+            2.99
+          ]
+        },
+        "IE": {
+          "k": 9,
+          "n": 810,
+          "pct": 1.11,
+          "ci95_pct": [
+            0.59,
+            2.1
+          ]
+        },
+        "DK": {
+          "k": 2,
+          "n": 674,
+          "pct": 0.3,
+          "ci95_pct": [
+            0.08,
+            1.08
+          ]
+        },
+        "CH": {
+          "k": 19,
+          "n": 561,
+          "pct": 3.39,
+          "ci95_pct": [
+            2.18,
+            5.23
+          ]
+        },
+        "SE": {
+          "k": 3,
+          "n": 491,
+          "pct": 0.61,
+          "ci95_pct": [
+            0.21,
+            1.78
+          ]
+        },
+        "AT": {
+          "k": 3,
+          "n": 320,
+          "pct": 0.94,
+          "ci95_pct": [
+            0.32,
+            2.72
+          ]
+        }
+      },
+      "by_crux_bucket": {
+        "<=100k": {
+          "k": 43,
+          "n": 1369,
+          "pct": 3.14,
+          "ci95_pct": [
+            2.34,
+            4.2
+          ]
+        },
+        "100k-500k": {
+          "k": 166,
+          "n": 10140,
+          "pct": 1.64,
+          "ci95_pct": [
+            1.41,
+            1.9
+          ]
+        },
+        "500k-1M": {
+          "k": 125,
+          "n": 15656,
+          "pct": 0.8,
+          "ci95_pct": [
+            0.67,
+            0.95
+          ]
+        }
+      },
+      "us_speed_summary": {
+        "app": "Nosto",
+        "n_us_all": 135,
+        "n_us_exclusive": 91,
+        "small_sample": false,
+        "no_ranking_claim": false,
+        "raw_lcp_ms": {
+          "n": 135,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 1808.15,
+          "sd": 541.56,
+          "p10": 1200.0,
+          "p25": 1400.0,
+          "p50": 1700.0,
+          "p75": 2100.0,
+          "p90": 2660.0,
+          "iqr": 700.0,
+          "median_ci95": [
+            1600.0,
+            1800.0
+          ],
+          "mean_ci95": [
+            1719.24,
+            1897.8
+          ]
+        },
+        "raw_lcp_delta_vs_0_apps_ms": 400.0,
+        "raw_inp_ms": {
+          "n": 134,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 171.64,
+          "sd": 64.07,
+          "p10": 100.0,
+          "p25": 125.0,
+          "p50": 162.5,
+          "p75": 200.0,
+          "p90": 250.0,
+          "iqr": 75.0,
+          "median_ci95": [
+            150.0,
+            175.0
+          ],
+          "mean_ci95": [
+            161.19,
+            182.09
+          ]
+        },
+        "raw_scripts": {
+          "n": 135,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 359.84,
+          "sd": 86.85,
+          "p10": 256.2,
+          "p25": 305.5,
+          "p50": 362.0,
+          "p75": 416.0,
+          "p90": 461.6,
+          "iqr": 110.5,
+          "median_ci95": [
+            346.0,
+            381.0
+          ],
+          "mean_ci95": [
+            345.24,
+            373.62
+          ]
+        },
+        "exclusive_lcp_p50": 1600.0,
+        "lcp_gt_2500": {
+          "k": 15,
+          "n": 135,
+          "pct": 11.11,
+          "ci95_pct": [
+            6.85,
+            17.52
+          ]
+        },
+        "inp_gt_200": {
+          "k": 28,
+          "n": 134,
+          "pct": 20.9,
+          "ci95_pct": [
+            14.87,
+            28.54
+          ]
+        },
+        "controlled_lcp_model_a_total_footprint": {
+          "coef": 0.067117,
+          "se_hc3": 0.02562,
+          "ci95": [
+            0.016904,
+            0.117331
+          ],
+          "z": 2.62,
+          "p_value": 0.008799,
+          "pct_effect": 6.94,
+          "pct_ci95": [
+            1.7,
+            12.45
+          ],
+          "delta_at_ref_median": 97.2,
+          "delta_ci95_at_ref": [
+            23.9,
+            174.3
+          ]
+        },
+        "controlled_lcp_model_b_excl_script_mediator": {
+          "coef": 0.072678,
+          "se_hc3": 0.025717,
+          "ci95": [
+            0.022273,
+            0.123083
+          ],
+          "z": 2.826,
+          "p_value": 0.004713,
+          "pct_effect": 7.54,
+          "pct_ci95": [
+            2.25,
+            13.1
+          ],
+          "delta_at_ref_median": 105.5,
+          "delta_ci95_at_ref": [
+            31.5,
+            183.4
+          ]
+        },
+        "controlled_inp_model_a_total_footprint": {
+          "coef": 0.102307,
+          "se_hc3": 0.030377,
+          "ci95": [
+            0.04277,
+            0.161844
+          ],
+          "z": 3.368,
+          "p_value": 0.000757,
+          "pct_effect": 10.77,
+          "pct_ci95": [
+            4.37,
+            17.57
+          ],
+          "delta_at_ref_median": 13.5,
+          "delta_ci95_at_ref": [
+            5.5,
+            22.0
+          ]
+        },
+        "controlled_inp_model_b_excl_script_mediator": {
+          "coef": 0.103857,
+          "se_hc3": 0.030417,
+          "ci95": [
+            0.044241,
+            0.163474
+          ],
+          "z": 3.414,
+          "p_value": 0.000639,
+          "pct_effect": 10.94,
+          "pct_ci95": [
+            4.52,
+            17.76
+          ],
+          "delta_at_ref_median": 13.7,
+          "delta_ci95_at_ref": [
+            5.7,
+            22.2
+          ]
+        },
+        "stratified_ate_lcp_vs_0_apps": {
+          "strata_used": 5,
+          "n_treat": 133,
+          "n_control": 5846,
+          "weighted_diff_mean": 317.98,
+          "ci95": [
+            222.8,
+            407.6
+          ],
+          "geometric_pct_diff": 25.52
+        },
+        "vendor_regex_caveat": null,
+        "raw_lcp_rank": 3,
+        "controlled_lcp_rank": 6,
+        "rank_shift_raw_to_controlled": -3
+      },
+      "top_co_installs": [
+        {
+          "app": "BOGOS",
+          "n_both": 19,
+          "pct_of_app_users": 5.69
+        },
+        {
+          "app": "Rebuy",
+          "n_both": 16,
+          "pct_of_app_users": 4.79
+        },
+        {
+          "app": "Searchspring",
+          "n_both": 13,
+          "pct_of_app_users": 3.89
+        },
+        {
+          "app": "iCart",
+          "n_both": 12,
+          "pct_of_app_users": 3.59
+        },
+        {
+          "app": "BoostCommerce",
+          "n_both": 6,
+          "pct_of_app_users": 1.8
+        }
+      ]
+    },
+    {
+      "app": "Searchspring",
+      "raw_bq_count": 317,
+      "raw_bq_pct_27k": {
+        "k": 317,
+        "n": 27165,
+        "pct": 1.17,
+        "ci95_pct": [
+          1.05,
+          1.3
+        ]
+      },
+      "dedup_primary_count": 299,
+      "url_confirmed_count_if_audited": null,
+      "url_confirmed_pct_27k_if_audited": null,
+      "by_country": {
+        "US": {
+          "k": 141,
+          "n": 10208,
+          "pct": 1.38,
+          "ci95_pct": [
+            1.17,
+            1.63
+          ]
+        },
+        "GB": {
+          "k": 14,
+          "n": 4261,
+          "pct": 0.33,
+          "ci95_pct": [
+            0.2,
+            0.55
+          ]
+        },
+        "DE": {
+          "k": 1,
+          "n": 3351,
+          "pct": 0.03,
+          "ci95_pct": [
+            0.01,
+            0.17
+          ]
+        },
+        "CA": {
+          "k": 15,
+          "n": 2188,
+          "pct": 0.69,
+          "ci95_pct": [
+            0.42,
+            1.13
+          ]
+        },
+        "AU": {
+          "k": 102,
+          "n": 1953,
+          "pct": 5.22,
+          "ci95_pct": [
+            4.32,
+            6.3
+          ]
+        },
+        "NL": {
+          "k": 2,
+          "n": 1486,
+          "pct": 0.13,
+          "ci95_pct": [
+            0.04,
+            0.49
+          ]
+        },
+        "NZ": {
+          "k": 33,
+          "n": 862,
+          "pct": 3.83,
+          "ci95_pct": [
+            2.74,
+            5.33
+          ]
+        },
+        "IE": {
+          "k": 5,
+          "n": 810,
+          "pct": 0.62,
+          "ci95_pct": [
+            0.26,
+            1.44
+          ]
+        },
+        "DK": {
+          "k": 1,
+          "n": 674,
+          "pct": 0.15,
+          "ci95_pct": [
+            0.03,
+            0.84
+          ]
+        },
+        "CH": {
+          "k": 1,
+          "n": 561,
+          "pct": 0.18,
+          "ci95_pct": [
+            0.03,
+            1.0
+          ]
+        },
+        "SE": {
+          "k": 2,
+          "n": 491,
+          "pct": 0.41,
+          "ci95_pct": [
+            0.11,
+            1.47
+          ]
+        },
+        "AT": {
+          "k": 0,
+          "n": 320,
+          "pct": 0.0,
+          "ci95_pct": [
+            0.0,
+            1.19
+          ]
+        }
+      },
+      "by_crux_bucket": {
+        "<=100k": {
+          "k": 24,
+          "n": 1369,
+          "pct": 1.75,
+          "ci95_pct": [
+            1.18,
+            2.6
+          ]
+        },
+        "100k-500k": {
+          "k": 173,
+          "n": 10140,
+          "pct": 1.71,
+          "ci95_pct": [
+            1.47,
+            1.98
+          ]
+        },
+        "500k-1M": {
+          "k": 120,
+          "n": 15656,
+          "pct": 0.77,
+          "ci95_pct": [
+            0.64,
+            0.92
+          ]
+        }
+      },
+      "us_speed_summary": {
+        "app": "Searchspring",
+        "n_us_all": 141,
+        "n_us_exclusive": 92,
+        "small_sample": false,
+        "no_ranking_claim": false,
+        "raw_lcp_ms": {
+          "n": 141,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 1883.69,
+          "sd": 589.75,
+          "p10": 1300.0,
+          "p25": 1500.0,
+          "p50": 1800.0,
+          "p75": 2100.0,
+          "p90": 2700.0,
+          "iqr": 600.0,
+          "median_ci95": [
+            1700.0,
+            1900.0
+          ],
+          "mean_ci95": [
+            1791.49,
+            1990.07
+          ]
+        },
+        "raw_lcp_delta_vs_0_apps_ms": 500.0,
+        "raw_inp_ms": {
+          "n": 141,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 164.01,
+          "sd": 62.2,
+          "p10": 100.0,
+          "p25": 125.0,
+          "p50": 150.0,
+          "p75": 200.0,
+          "p90": 250.0,
+          "iqr": 75.0,
+          "median_ci95": [
+            150.0,
+            150.0
+          ],
+          "mean_ci95": [
+            153.72,
+            174.65
+          ]
+        },
+        "raw_scripts": {
+          "n": 141,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 320.31,
+          "sd": 98.56,
+          "p10": 177.0,
+          "p25": 268.0,
+          "p50": 336.0,
+          "p75": 390.0,
+          "p90": 423.0,
+          "iqr": 122.0,
+          "median_ci95": [
+            322.0,
+            351.0
+          ],
+          "mean_ci95": [
+            304.43,
+            337.11
+          ]
+        },
+        "exclusive_lcp_p50": 1800.0,
+        "lcp_gt_2500": {
+          "k": 18,
+          "n": 141,
+          "pct": 12.77,
+          "ci95_pct": [
+            8.23,
+            19.28
+          ]
+        },
+        "inp_gt_200": {
+          "k": 24,
+          "n": 141,
+          "pct": 17.02,
+          "ci95_pct": [
+            11.71,
+            24.08
+          ]
+        },
+        "controlled_lcp_model_a_total_footprint": {
+          "coef": 0.180915,
+          "se_hc3": 0.025767,
+          "ci95": [
+            0.130412,
+            0.231418
+          ],
+          "z": 7.021,
+          "p_value": 2.2e-12,
+          "pct_effect": 19.83,
+          "pct_ci95": [
+            13.93,
+            26.04
+          ],
+          "delta_at_ref_median": 277.6,
+          "delta_ci95_at_ref": [
+            195.0,
+            364.5
+          ]
+        },
+        "controlled_lcp_model_b_excl_script_mediator": {
+          "coef": 0.183221,
+          "se_hc3": 0.025768,
+          "ci95": [
+            0.132717,
+            0.233725
+          ],
+          "z": 7.11,
+          "p_value": 1.16e-12,
+          "pct_effect": 20.11,
+          "pct_ci95": [
+            14.19,
+            26.33
+          ],
+          "delta_at_ref_median": 281.5,
+          "delta_ci95_at_ref": [
+            198.7,
+            368.6
+          ]
+        },
+        "controlled_inp_model_a_total_footprint": {
+          "coef": 0.142399,
+          "se_hc3": 0.02898,
+          "ci95": [
+            0.0856,
+            0.199199
+          ],
+          "z": 4.914,
+          "p_value": 8.94e-07,
+          "pct_effect": 15.3,
+          "pct_ci95": [
+            8.94,
+            22.04
+          ],
+          "delta_at_ref_median": 19.1,
+          "delta_ci95_at_ref": [
+            11.2,
+            27.6
+          ]
+        },
+        "controlled_inp_model_b_excl_script_mediator": {
+          "coef": 0.143027,
+          "se_hc3": 0.029007,
+          "ci95": [
+            0.086175,
+            0.19988
+          ],
+          "z": 4.931,
+          "p_value": 8.19e-07,
+          "pct_effect": 15.38,
+          "pct_ci95": [
+            9.0,
+            22.13
+          ],
+          "delta_at_ref_median": 19.2,
+          "delta_ci95_at_ref": [
+            11.2,
+            27.7
+          ]
+        },
+        "stratified_ate_lcp_vs_0_apps": {
+          "strata_used": 6,
+          "n_treat": 141,
+          "n_control": 5889,
+          "weighted_diff_mean": 397.11,
+          "ci95": [
+            300.44,
+            495.22
+          ],
+          "geometric_pct_diff": 31.57
+        },
+        "vendor_regex_caveat": null,
+        "raw_lcp_rank": 2,
+        "controlled_lcp_rank": 2,
+        "rank_shift_raw_to_controlled": 0
+      },
+      "top_co_installs": [
+        {
+          "app": "BOGOS",
+          "n_both": 24,
+          "pct_of_app_users": 7.57
+        },
+        {
+          "app": "Rebuy",
+          "n_both": 18,
+          "pct_of_app_users": 5.68
+        },
+        {
+          "app": "iCart",
+          "n_both": 16,
+          "pct_of_app_users": 5.05
+        },
+        {
+          "app": "Nosto",
+          "n_both": 13,
+          "pct_of_app_users": 4.1
+        },
+        {
+          "app": "Selleasy",
+          "n_both": 8,
+          "pct_of_app_users": 2.52
+        }
+      ]
+    },
+    {
+      "app": "Zipify",
+      "raw_bq_count": 299,
+      "raw_bq_pct_27k": {
+        "k": 299,
+        "n": 27165,
+        "pct": 1.1,
+        "ci95_pct": [
+          0.98,
+          1.23
+        ]
+      },
+      "dedup_primary_count": 299,
+      "url_confirmed_count_if_audited": null,
+      "url_confirmed_pct_27k_if_audited": null,
+      "by_country": {
+        "US": {
+          "k": 170,
+          "n": 10208,
+          "pct": 1.67,
+          "ci95_pct": [
+            1.43,
+            1.93
+          ]
+        },
+        "GB": {
+          "k": 46,
+          "n": 4261,
+          "pct": 1.08,
+          "ci95_pct": [
+            0.81,
+            1.44
+          ]
+        },
+        "DE": {
+          "k": 22,
+          "n": 3351,
+          "pct": 0.66,
+          "ci95_pct": [
+            0.43,
+            0.99
+          ]
+        },
+        "CA": {
+          "k": 17,
+          "n": 2188,
+          "pct": 0.78,
+          "ci95_pct": [
+            0.49,
+            1.24
+          ]
+        },
+        "AU": {
+          "k": 11,
+          "n": 1953,
+          "pct": 0.56,
+          "ci95_pct": [
+            0.31,
+            1.01
+          ]
+        },
+        "NL": {
+          "k": 2,
+          "n": 1486,
+          "pct": 0.13,
+          "ci95_pct": [
+            0.04,
+            0.49
+          ]
+        },
+        "NZ": {
+          "k": 11,
+          "n": 862,
+          "pct": 1.28,
+          "ci95_pct": [
+            0.71,
+            2.27
+          ]
+        },
+        "IE": {
+          "k": 10,
+          "n": 810,
+          "pct": 1.23,
+          "ci95_pct": [
+            0.67,
+            2.26
+          ]
+        },
+        "DK": {
+          "k": 2,
+          "n": 674,
+          "pct": 0.3,
+          "ci95_pct": [
+            0.08,
+            1.08
+          ]
+        },
+        "CH": {
+          "k": 2,
+          "n": 561,
+          "pct": 0.36,
+          "ci95_pct": [
+            0.1,
+            1.29
+          ]
+        },
+        "SE": {
+          "k": 5,
+          "n": 491,
+          "pct": 1.02,
+          "ci95_pct": [
+            0.44,
+            2.36
+          ]
+        },
+        "AT": {
+          "k": 1,
+          "n": 320,
+          "pct": 0.31,
+          "ci95_pct": [
+            0.06,
+            1.75
+          ]
+        }
+      },
+      "by_crux_bucket": {
+        "<=100k": {
+          "k": 6,
+          "n": 1369,
+          "pct": 0.44,
+          "ci95_pct": [
+            0.2,
+            0.95
+          ]
+        },
+        "100k-500k": {
+          "k": 96,
+          "n": 10140,
+          "pct": 0.95,
+          "ci95_pct": [
+            0.78,
+            1.15
+          ]
+        },
+        "500k-1M": {
+          "k": 197,
+          "n": 15656,
+          "pct": 1.26,
+          "ci95_pct": [
+            1.1,
+            1.45
+          ]
+        }
+      },
+      "us_speed_summary": {
+        "app": "Zipify",
+        "n_us_all": 170,
+        "n_us_exclusive": 76,
+        "small_sample": false,
+        "no_ranking_claim": false,
+        "raw_lcp_ms": {
+          "n": 170,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 1674.71,
+          "sd": 593.96,
+          "p10": 1000.0,
+          "p25": 1225.0,
+          "p50": 1600.0,
+          "p75": 1900.0,
+          "p90": 2400.0,
+          "iqr": 675.0,
+          "median_ci95": [
+            1500.0,
+            1700.0
+          ],
+          "mean_ci95": [
+            1590.59,
+            1765.88
+          ]
+        },
+        "raw_lcp_delta_vs_0_apps_ms": 300.0,
+        "raw_inp_ms": {
+          "n": 170,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 139.12,
+          "sd": 56.13,
+          "p10": 97.5,
+          "p25": 100.0,
+          "p50": 125.0,
+          "p75": 150.0,
+          "p90": 200.0,
+          "iqr": 50.0,
+          "median_ci95": [
+            125.0,
+            125.0
+          ],
+          "mean_ci95": [
+            130.74,
+            147.06
+          ]
+        },
+        "raw_scripts": {
+          "n": 170,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 321.5,
+          "sd": 82.2,
+          "p10": 224.5,
+          "p25": 277.25,
+          "p50": 326.0,
+          "p75": 368.75,
+          "p90": 422.0,
+          "iqr": 91.5,
+          "median_ci95": [
+            315.5,
+            337.0
+          ],
+          "mean_ci95": [
+            308.96,
+            333.51
+          ]
+        },
+        "exclusive_lcp_p50": 1500.0,
+        "lcp_gt_2500": {
+          "k": 12,
+          "n": 170,
+          "pct": 7.06,
+          "ci95_pct": [
+            4.08,
+            11.93
+          ]
+        },
+        "inp_gt_200": {
+          "k": 14,
+          "n": 170,
+          "pct": 8.24,
+          "ci95_pct": [
+            4.97,
+            13.35
+          ]
+        },
+        "controlled_lcp_model_a_total_footprint": {
+          "coef": 0.059417,
+          "se_hc3": 0.026493,
+          "ci95": [
+            0.007491,
+            0.111342
+          ],
+          "z": 2.243,
+          "p_value": 0.024916,
+          "pct_effect": 6.12,
+          "pct_ci95": [
+            0.75,
+            11.78
+          ],
+          "delta_at_ref_median": 85.7,
+          "delta_ci95_at_ref": [
+            10.5,
+            164.9
+          ]
+        },
+        "controlled_lcp_model_b_excl_script_mediator": {
+          "coef": 0.060526,
+          "se_hc3": 0.026551,
+          "ci95": [
+            0.008487,
+            0.112565
+          ],
+          "z": 2.28,
+          "p_value": 0.022632,
+          "pct_effect": 6.24,
+          "pct_ci95": [
+            0.85,
+            11.91
+          ],
+          "delta_at_ref_median": 87.4,
+          "delta_ci95_at_ref": [
+            11.9,
+            166.8
+          ]
+        },
+        "controlled_inp_model_a_total_footprint": {
+          "coef": 0.038984,
+          "se_hc3": 0.025321,
+          "ci95": [
+            -0.010645,
+            0.088612
+          ],
+          "z": 1.54,
+          "p_value": 0.123665,
+          "pct_effect": 3.98,
+          "pct_ci95": [
+            -1.06,
+            9.27
+          ],
+          "delta_at_ref_median": 5.0,
+          "delta_ci95_at_ref": [
+            -1.3,
+            11.6
+          ]
+        },
+        "controlled_inp_model_b_excl_script_mediator": {
+          "coef": 0.039283,
+          "se_hc3": 0.025339,
+          "ci95": [
+            -0.01038,
+            0.088947
+          ],
+          "z": 1.55,
+          "p_value": 0.121069,
+          "pct_effect": 4.01,
+          "pct_ci95": [
+            -1.03,
+            9.3
+          ],
+          "delta_at_ref_median": 5.0,
+          "delta_ci95_at_ref": [
+            -1.3,
+            11.6
+          ]
+        },
+        "stratified_ate_lcp_vs_0_apps": {
+          "strata_used": 5,
+          "n_treat": 169,
+          "n_control": 5846,
+          "weighted_diff_mean": 223.78,
+          "ci95": [
+            143.98,
+            319.84
+          ],
+          "geometric_pct_diff": 17.12
+        },
+        "vendor_regex_caveat": null,
+        "raw_lcp_rank": 7,
+        "controlled_lcp_rank": 7,
+        "rank_shift_raw_to_controlled": 0
+      },
+      "top_co_installs": [
+        {
+          "app": "BOGOS",
+          "n_both": 45,
+          "pct_of_app_users": 15.05
+        },
+        {
+          "app": "Kaching",
+          "n_both": 37,
+          "pct_of_app_users": 12.37
+        },
+        {
+          "app": "CBB_FBT",
+          "n_both": 31,
+          "pct_of_app_users": 10.37
+        },
+        {
+          "app": "Rebuy",
+          "n_both": 20,
+          "pct_of_app_users": 6.69
+        },
+        {
+          "app": "AfterSell",
+          "n_both": 11,
+          "pct_of_app_users": 3.68
+        }
+      ]
+    },
+    {
+      "app": "iCart",
+      "raw_bq_count": 276,
+      "raw_bq_pct_27k": {
+        "k": 276,
+        "n": 27165,
+        "pct": 1.02,
+        "ci95_pct": [
+          0.9,
+          1.14
+        ]
+      },
+      "dedup_primary_count": 255,
+      "url_confirmed_count_if_audited": 15,
+      "url_confirmed_pct_27k_if_audited": 0.06,
+      "by_country": {
+        "US": {
+          "k": 119,
+          "n": 10208,
+          "pct": 1.17,
+          "ci95_pct": [
+            0.98,
+            1.39
+          ]
+        },
+        "GB": {
+          "k": 45,
+          "n": 4261,
+          "pct": 1.06,
+          "ci95_pct": [
+            0.79,
+            1.41
+          ]
+        },
+        "DE": {
+          "k": 28,
+          "n": 3351,
+          "pct": 0.84,
+          "ci95_pct": [
+            0.58,
+            1.2
+          ]
+        },
+        "CA": {
+          "k": 22,
+          "n": 2188,
+          "pct": 1.01,
+          "ci95_pct": [
+            0.66,
+            1.52
+          ]
+        },
+        "AU": {
+          "k": 21,
+          "n": 1953,
+          "pct": 1.08,
+          "ci95_pct": [
+            0.7,
+            1.64
+          ]
+        },
+        "NL": {
+          "k": 10,
+          "n": 1486,
+          "pct": 0.67,
+          "ci95_pct": [
+            0.37,
+            1.23
+          ]
+        },
+        "NZ": {
+          "k": 6,
+          "n": 862,
+          "pct": 0.7,
+          "ci95_pct": [
+            0.32,
+            1.51
+          ]
+        },
+        "IE": {
+          "k": 8,
+          "n": 810,
+          "pct": 0.99,
+          "ci95_pct": [
+            0.5,
+            1.94
+          ]
+        },
+        "DK": {
+          "k": 4,
+          "n": 674,
+          "pct": 0.59,
+          "ci95_pct": [
+            0.23,
+            1.52
+          ]
+        },
+        "CH": {
+          "k": 4,
+          "n": 561,
+          "pct": 0.71,
+          "ci95_pct": [
+            0.28,
+            1.82
+          ]
+        },
+        "SE": {
+          "k": 3,
+          "n": 491,
+          "pct": 0.61,
+          "ci95_pct": [
+            0.21,
+            1.78
+          ]
+        },
+        "AT": {
+          "k": 6,
+          "n": 320,
+          "pct": 1.88,
+          "ci95_pct": [
+            0.86,
+            4.03
+          ]
+        }
+      },
+      "by_crux_bucket": {
+        "<=100k": {
+          "k": 23,
+          "n": 1369,
+          "pct": 1.68,
+          "ci95_pct": [
+            1.12,
+            2.51
+          ]
+        },
+        "100k-500k": {
+          "k": 120,
+          "n": 10140,
+          "pct": 1.18,
+          "ci95_pct": [
+            0.99,
+            1.41
+          ]
+        },
+        "500k-1M": {
+          "k": 133,
+          "n": 15656,
+          "pct": 0.85,
+          "ci95_pct": [
+            0.72,
+            1.01
+          ]
+        }
+      },
+      "us_speed_summary": null,
+      "top_co_installs": [
+        {
+          "app": "UpCart",
+          "n_both": 21,
+          "pct_of_app_users": 7.61
+        },
+        {
+          "app": "BOGOS",
+          "n_both": 19,
+          "pct_of_app_users": 6.88
+        },
+        {
+          "app": "SlideCart",
+          "n_both": 17,
+          "pct_of_app_users": 6.16
+        },
+        {
+          "app": "Searchspring",
+          "n_both": 16,
+          "pct_of_app_users": 5.8
+        },
+        {
+          "app": "OpusCart",
+          "n_both": 13,
+          "pct_of_app_users": 4.71
+        }
+      ]
+    },
+    {
+      "app": "Bold",
+      "raw_bq_count": 235,
+      "raw_bq_pct_27k": {
+        "k": 235,
+        "n": 27165,
+        "pct": 0.87,
+        "ci95_pct": [
+          0.76,
+          0.98
+        ]
+      },
+      "dedup_primary_count": 232,
+      "url_confirmed_count_if_audited": null,
+      "url_confirmed_pct_27k_if_audited": null,
+      "by_country": {
+        "US": {
+          "k": 144,
+          "n": 10208,
+          "pct": 1.41,
+          "ci95_pct": [
+            1.2,
+            1.66
+          ]
+        },
+        "GB": {
+          "k": 29,
+          "n": 4261,
+          "pct": 0.68,
+          "ci95_pct": [
+            0.47,
+            0.98
+          ]
+        },
+        "DE": {
+          "k": 8,
+          "n": 3351,
+          "pct": 0.24,
+          "ci95_pct": [
+            0.12,
+            0.47
+          ]
+        },
+        "CA": {
+          "k": 26,
+          "n": 2188,
+          "pct": 1.19,
+          "ci95_pct": [
+            0.81,
+            1.74
+          ]
+        },
+        "AU": {
+          "k": 12,
+          "n": 1953,
+          "pct": 0.61,
+          "ci95_pct": [
+            0.35,
+            1.07
+          ]
+        },
+        "NL": {
+          "k": 1,
+          "n": 1486,
+          "pct": 0.07,
+          "ci95_pct": [
+            0.01,
+            0.38
+          ]
+        },
+        "NZ": {
+          "k": 4,
+          "n": 862,
+          "pct": 0.46,
+          "ci95_pct": [
+            0.18,
+            1.19
+          ]
+        },
+        "IE": {
+          "k": 5,
+          "n": 810,
+          "pct": 0.62,
+          "ci95_pct": [
+            0.26,
+            1.44
+          ]
+        },
+        "DK": {
+          "k": 0,
+          "n": 674,
+          "pct": 0.0,
+          "ci95_pct": [
+            0.0,
+            0.57
+          ]
+        },
+        "CH": {
+          "k": 1,
+          "n": 561,
+          "pct": 0.18,
+          "ci95_pct": [
+            0.03,
+            1.0
+          ]
+        },
+        "SE": {
+          "k": 2,
+          "n": 491,
+          "pct": 0.41,
+          "ci95_pct": [
+            0.11,
+            1.47
+          ]
+        },
+        "AT": {
+          "k": 3,
+          "n": 320,
+          "pct": 0.94,
+          "ci95_pct": [
+            0.32,
+            2.72
+          ]
+        }
+      },
+      "by_crux_bucket": {
+        "<=100k": {
+          "k": 6,
+          "n": 1369,
+          "pct": 0.44,
+          "ci95_pct": [
+            0.2,
+            0.95
+          ]
+        },
+        "100k-500k": {
+          "k": 65,
+          "n": 10140,
+          "pct": 0.64,
+          "ci95_pct": [
+            0.5,
+            0.82
+          ]
+        },
+        "500k-1M": {
+          "k": 164,
+          "n": 15656,
+          "pct": 1.05,
+          "ci95_pct": [
+            0.9,
+            1.22
+          ]
+        }
+      },
+      "us_speed_summary": {
+        "app": "Bold",
+        "n_us_all": 144,
+        "n_us_exclusive": 85,
+        "small_sample": false,
+        "no_ranking_claim": false,
+        "raw_lcp_ms": {
+          "n": 144,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 1444.44,
+          "sd": 513.43,
+          "p10": 900.0,
+          "p25": 1100.0,
+          "p50": 1300.0,
+          "p75": 1725.0,
+          "p90": 2200.0,
+          "iqr": 625.0,
+          "median_ci95": [
+            1200.0,
+            1400.0
+          ],
+          "mean_ci95": [
+            1366.65,
+            1523.63
+          ]
+        },
+        "raw_lcp_delta_vs_0_apps_ms": 0.0,
+        "raw_inp_ms": {
+          "n": 142,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 117.61,
+          "sd": 53.66,
+          "p10": 75.0,
+          "p25": 75.0,
+          "p50": 100.0,
+          "p75": 150.0,
+          "p90": 175.0,
+          "iqr": 75.0,
+          "median_ci95": [
+            100.0,
+            125.0
+          ],
+          "mean_ci95": [
+            109.33,
+            126.58
+          ]
+        },
+        "raw_scripts": {
+          "n": 144,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 287.83,
+          "sd": 88.92,
+          "p10": 185.3,
+          "p25": 227.25,
+          "p50": 288.5,
+          "p75": 336.0,
+          "p90": 401.1,
+          "iqr": 108.75,
+          "median_ci95": [
+            277.0,
+            300.0
+          ],
+          "mean_ci95": [
+            273.31,
+            303.22
+          ]
+        },
+        "exclusive_lcp_p50": 1200.0,
+        "lcp_gt_2500": {
+          "k": 4,
+          "n": 144,
+          "pct": 2.78,
+          "ci95_pct": [
+            1.09,
+            6.92
+          ]
+        },
+        "inp_gt_200": {
+          "k": 9,
+          "n": 142,
+          "pct": 6.34,
+          "ci95_pct": [
+            3.37,
+            11.61
+          ]
+        },
+        "controlled_lcp_model_a_total_footprint": {
+          "coef": -0.023327,
+          "se_hc3": 0.027539,
+          "ci95": [
+            -0.077302,
+            0.030648
+          ],
+          "z": -0.847,
+          "p_value": 0.396957,
+          "pct_effect": -2.31,
+          "pct_ci95": [
+            -7.44,
+            3.11
+          ],
+          "delta_at_ref_median": -32.3,
+          "delta_ci95_at_ref": [
+            -104.1,
+            43.6
+          ]
+        },
+        "controlled_lcp_model_b_excl_script_mediator": {
+          "coef": -0.022726,
+          "se_hc3": 0.027757,
+          "ci95": [
+            -0.077128,
+            0.031676
+          ],
+          "z": -0.819,
+          "p_value": 0.412926,
+          "pct_effect": -2.25,
+          "pct_ci95": [
+            -7.42,
+            3.22
+          ],
+          "delta_at_ref_median": -31.5,
+          "delta_ci95_at_ref": [
+            -103.9,
+            45.1
+          ]
+        },
+        "controlled_inp_model_a_total_footprint": {
+          "coef": -0.082728,
+          "se_hc3": 0.030148,
+          "ci95": [
+            -0.141816,
+            -0.023639
+          ],
+          "z": -2.744,
+          "p_value": 0.006068,
+          "pct_effect": -7.94,
+          "pct_ci95": [
+            -13.22,
+            -2.34
+          ],
+          "delta_at_ref_median": -9.9,
+          "delta_ci95_at_ref": [
+            -16.5,
+            -2.9
+          ]
+        },
+        "controlled_inp_model_b_excl_script_mediator": {
+          "coef": -0.082545,
+          "se_hc3": 0.030195,
+          "ci95": [
+            -0.141726,
+            -0.023363
+          ],
+          "z": -2.734,
+          "p_value": 0.006263,
+          "pct_effect": -7.92,
+          "pct_ci95": [
+            -13.21,
+            -2.31
+          ],
+          "delta_at_ref_median": -9.9,
+          "delta_ci95_at_ref": [
+            -16.5,
+            -2.9
+          ]
+        },
+        "stratified_ate_lcp_vs_0_apps": {
+          "strata_used": 5,
+          "n_treat": 144,
+          "n_control": 5846,
+          "weighted_diff_mean": -0.84,
+          "ci95": [
+            -86.16,
+            82.22
+          ],
+          "geometric_pct_diff": 1.84
+        },
+        "vendor_regex_caveat": null,
+        "raw_lcp_rank": 16,
+        "controlled_lcp_rank": 14,
+        "rank_shift_raw_to_controlled": 2
+      },
+      "top_co_installs": [
+        {
+          "app": "BOGOS",
+          "n_both": 24,
+          "pct_of_app_users": 10.21
+        },
+        {
+          "app": "Rebuy",
+          "n_both": 23,
+          "pct_of_app_users": 9.79
+        },
+        {
+          "app": "CBB_FBT",
+          "n_both": 14,
+          "pct_of_app_users": 5.96
+        },
+        {
+          "app": "UpCart",
+          "n_both": 8,
+          "pct_of_app_users": 3.4
+        },
+        {
+          "app": "AfterSell",
+          "n_both": 7,
+          "pct_of_app_users": 2.98
+        }
+      ]
+    },
+    {
+      "app": "SlideCart",
+      "raw_bq_count": 231,
+      "raw_bq_pct_27k": {
+        "k": 231,
+        "n": 27165,
+        "pct": 0.85,
+        "ci95_pct": [
+          0.75,
+          0.97
+        ]
+      },
+      "dedup_primary_count": 228,
+      "url_confirmed_count_if_audited": null,
+      "url_confirmed_pct_27k_if_audited": null,
+      "by_country": {
+        "US": {
+          "k": 87,
+          "n": 10208,
+          "pct": 0.85,
+          "ci95_pct": [
+            0.69,
+            1.05
+          ]
+        },
+        "GB": {
+          "k": 28,
+          "n": 4261,
+          "pct": 0.66,
+          "ci95_pct": [
+            0.46,
+            0.95
+          ]
+        },
+        "DE": {
+          "k": 39,
+          "n": 3351,
+          "pct": 1.16,
+          "ci95_pct": [
+            0.85,
+            1.59
+          ]
+        },
+        "CA": {
+          "k": 11,
+          "n": 2188,
+          "pct": 0.5,
+          "ci95_pct": [
+            0.28,
+            0.9
+          ]
+        },
+        "AU": {
+          "k": 25,
+          "n": 1953,
+          "pct": 1.28,
+          "ci95_pct": [
+            0.87,
+            1.88
+          ]
+        },
+        "NL": {
+          "k": 14,
+          "n": 1486,
+          "pct": 0.94,
+          "ci95_pct": [
+            0.56,
+            1.58
+          ]
+        },
+        "NZ": {
+          "k": 8,
+          "n": 862,
+          "pct": 0.93,
+          "ci95_pct": [
+            0.47,
+            1.82
+          ]
+        },
+        "IE": {
+          "k": 4,
+          "n": 810,
+          "pct": 0.49,
+          "ci95_pct": [
+            0.19,
+            1.26
+          ]
+        },
+        "DK": {
+          "k": 5,
+          "n": 674,
+          "pct": 0.74,
+          "ci95_pct": [
+            0.32,
+            1.72
+          ]
+        },
+        "CH": {
+          "k": 4,
+          "n": 561,
+          "pct": 0.71,
+          "ci95_pct": [
+            0.28,
+            1.82
+          ]
+        },
+        "SE": {
+          "k": 4,
+          "n": 491,
+          "pct": 0.81,
+          "ci95_pct": [
+            0.32,
+            2.08
+          ]
+        },
+        "AT": {
+          "k": 2,
+          "n": 320,
+          "pct": 0.62,
+          "ci95_pct": [
+            0.17,
+            2.25
+          ]
+        }
+      },
+      "by_crux_bucket": {
+        "<=100k": {
+          "k": 4,
+          "n": 1369,
+          "pct": 0.29,
+          "ci95_pct": [
+            0.11,
+            0.75
+          ]
+        },
+        "100k-500k": {
+          "k": 65,
+          "n": 10140,
+          "pct": 0.64,
+          "ci95_pct": [
+            0.5,
+            0.82
+          ]
+        },
+        "500k-1M": {
+          "k": 162,
+          "n": 15656,
+          "pct": 1.03,
+          "ci95_pct": [
+            0.89,
+            1.21
+          ]
+        }
+      },
+      "us_speed_summary": {
+        "app": "SlideCart",
+        "n_us_all": 87,
+        "n_us_exclusive": 37,
+        "small_sample": false,
+        "no_ranking_claim": false,
+        "raw_lcp_ms": {
+          "n": 87,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 1505.75,
+          "sd": 526.14,
+          "p10": 900.0,
+          "p25": 1100.0,
+          "p50": 1400.0,
+          "p75": 1750.0,
+          "p90": 2140.0,
+          "iqr": 650.0,
+          "median_ci95": [
+            1300.0,
+            1600.0
+          ],
+          "mean_ci95": [
+            1395.37,
+            1611.52
+          ]
+        },
+        "raw_lcp_delta_vs_0_apps_ms": 100.0,
+        "raw_inp_ms": {
+          "n": 87,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 127.87,
+          "sd": 56.6,
+          "p10": 75.0,
+          "p25": 100.0,
+          "p50": 125.0,
+          "p75": 150.0,
+          "p90": 175.0,
+          "iqr": 50.0,
+          "median_ci95": [
+            100.0,
+            125.0
+          ],
+          "mean_ci95": [
+            116.95,
+            140.52
+          ]
+        },
+        "raw_scripts": {
+          "n": 87,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 318.25,
+          "sd": 76.88,
+          "p10": 214.2,
+          "p25": 278.5,
+          "p50": 320.0,
+          "p75": 359.5,
+          "p90": 397.8,
+          "iqr": 81.0,
+          "median_ci95": [
+            300.0,
+            333.0
+          ],
+          "mean_ci95": [
+            302.86,
+            333.88
+          ]
+        },
+        "exclusive_lcp_p50": 1400.0,
+        "lcp_gt_2500": {
+          "k": 5,
+          "n": 87,
+          "pct": 5.75,
+          "ci95_pct": [
+            2.48,
+            12.76
+          ]
+        },
+        "inp_gt_200": {
+          "k": 2,
+          "n": 87,
+          "pct": 2.3,
+          "ci95_pct": [
+            0.63,
+            8.0
+          ]
+        },
+        "controlled_lcp_model_a_total_footprint": {
+          "coef": -0.035875,
+          "se_hc3": 0.035664,
+          "ci95": [
+            -0.105776,
+            0.034026
+          ],
+          "z": -1.006,
+          "p_value": 0.31446,
+          "pct_effect": -3.52,
+          "pct_ci95": [
+            -10.04,
+            3.46
+          ],
+          "delta_at_ref_median": -49.3,
+          "delta_ci95_at_ref": [
+            -140.5,
+            48.5
+          ]
+        },
+        "controlled_lcp_model_b_excl_script_mediator": {
+          "coef": -0.033556,
+          "se_hc3": 0.035743,
+          "ci95": [
+            -0.103611,
+            0.0365
+          ],
+          "z": -0.939,
+          "p_value": 0.347835,
+          "pct_effect": -3.3,
+          "pct_ci95": [
+            -9.84,
+            3.72
+          ],
+          "delta_at_ref_median": -46.2,
+          "delta_ci95_at_ref": [
+            -137.8,
+            52.0
+          ]
+        },
+        "controlled_inp_model_a_total_footprint": {
+          "coef": -0.02173,
+          "se_hc3": 0.034199,
+          "ci95": [
+            -0.088759,
+            0.045298
+          ],
+          "z": -0.635,
+          "p_value": 0.525161,
+          "pct_effect": -2.15,
+          "pct_ci95": [
+            -8.49,
+            4.63
+          ],
+          "delta_at_ref_median": -2.7,
+          "delta_ci95_at_ref": [
+            -10.6,
+            5.8
+          ]
+        },
+        "controlled_inp_model_b_excl_script_mediator": {
+          "coef": -0.021099,
+          "se_hc3": 0.034224,
+          "ci95": [
+            -0.088178,
+            0.04598
+          ],
+          "z": -0.616,
+          "p_value": 0.537569,
+          "pct_effect": -2.09,
+          "pct_ci95": [
+            -8.44,
+            4.71
+          ],
+          "delta_at_ref_median": -2.6,
+          "delta_ci95_at_ref": [
+            -10.6,
+            5.9
+          ]
+        },
+        "stratified_ate_lcp_vs_0_apps": {
+          "strata_used": 3,
+          "n_treat": 84,
+          "n_control": 5259,
+          "weighted_diff_mean": 51.21,
+          "ci95": [
+            -59.07,
+            165.23
+          ],
+          "geometric_pct_diff": 5.09
+        },
+        "vendor_regex_caveat": null,
+        "raw_lcp_rank": 14,
+        "controlled_lcp_rank": 16,
+        "rank_shift_raw_to_controlled": -2
+      },
+      "top_co_installs": [
+        {
+          "app": "BOGOS",
+          "n_both": 25,
+          "pct_of_app_users": 10.82
+        },
+        {
+          "app": "UpCart",
+          "n_both": 21,
+          "pct_of_app_users": 9.09
+        },
+        {
+          "app": "CBB_FBT",
+          "n_both": 19,
+          "pct_of_app_users": 8.23
+        },
+        {
+          "app": "Kaching",
+          "n_both": 18,
+          "pct_of_app_users": 7.79
+        },
+        {
+          "app": "iCart",
+          "n_both": 17,
+          "pct_of_app_users": 7.36
+        }
+      ]
+    },
+    {
+      "app": "CandyRack",
+      "raw_bq_count": 212,
+      "raw_bq_pct_27k": {
+        "k": 212,
+        "n": 27165,
+        "pct": 0.78,
+        "ci95_pct": [
+          0.68,
+          0.89
+        ]
+      },
+      "dedup_primary_count": 211,
+      "url_confirmed_count_if_audited": null,
+      "url_confirmed_pct_27k_if_audited": null,
+      "by_country": {
+        "US": {
+          "k": 67,
+          "n": 10208,
+          "pct": 0.66,
+          "ci95_pct": [
+            0.52,
+            0.83
+          ]
+        },
+        "GB": {
+          "k": 40,
+          "n": 4261,
+          "pct": 0.94,
+          "ci95_pct": [
+            0.69,
+            1.28
+          ]
+        },
+        "DE": {
+          "k": 42,
+          "n": 3351,
+          "pct": 1.25,
+          "ci95_pct": [
+            0.93,
+            1.69
+          ]
+        },
+        "CA": {
+          "k": 16,
+          "n": 2188,
+          "pct": 0.73,
+          "ci95_pct": [
+            0.45,
+            1.18
+          ]
+        },
+        "AU": {
+          "k": 10,
+          "n": 1953,
+          "pct": 0.51,
+          "ci95_pct": [
+            0.28,
+            0.94
+          ]
+        },
+        "NL": {
+          "k": 4,
+          "n": 1486,
+          "pct": 0.27,
+          "ci95_pct": [
+            0.1,
+            0.69
+          ]
+        },
+        "NZ": {
+          "k": 10,
+          "n": 862,
+          "pct": 1.16,
+          "ci95_pct": [
+            0.63,
+            2.12
+          ]
+        },
+        "IE": {
+          "k": 3,
+          "n": 810,
+          "pct": 0.37,
+          "ci95_pct": [
+            0.13,
+            1.08
+          ]
+        },
+        "DK": {
+          "k": 8,
+          "n": 674,
+          "pct": 1.19,
+          "ci95_pct": [
+            0.6,
+            2.32
+          ]
+        },
+        "CH": {
+          "k": 4,
+          "n": 561,
+          "pct": 0.71,
+          "ci95_pct": [
+            0.28,
+            1.82
+          ]
+        },
+        "SE": {
+          "k": 4,
+          "n": 491,
+          "pct": 0.81,
+          "ci95_pct": [
+            0.32,
+            2.08
+          ]
+        },
+        "AT": {
+          "k": 4,
+          "n": 320,
+          "pct": 1.25,
+          "ci95_pct": [
+            0.49,
+            3.17
+          ]
+        }
+      },
+      "by_crux_bucket": {
+        "<=100k": {
+          "k": 9,
+          "n": 1369,
+          "pct": 0.66,
+          "ci95_pct": [
+            0.35,
+            1.24
+          ]
+        },
+        "100k-500k": {
+          "k": 81,
+          "n": 10140,
+          "pct": 0.8,
+          "ci95_pct": [
+            0.64,
+            0.99
+          ]
+        },
+        "500k-1M": {
+          "k": 122,
+          "n": 15656,
+          "pct": 0.78,
+          "ci95_pct": [
+            0.65,
+            0.93
+          ]
+        }
+      },
+      "us_speed_summary": {
+        "app": "CandyRack",
+        "n_us_all": 67,
+        "n_us_exclusive": 40,
+        "small_sample": false,
+        "no_ranking_claim": false,
+        "raw_lcp_ms": {
+          "n": 67,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 1604.48,
+          "sd": 732.66,
+          "p10": 860.0,
+          "p25": 1150.0,
+          "p50": 1400.0,
+          "p75": 2000.0,
+          "p90": 2240.0,
+          "iqr": 850.0,
+          "median_ci95": [
+            1300.0,
+            1600.0
+          ],
+          "mean_ci95": [
+            1440.3,
+            1780.63
+          ]
+        },
+        "raw_lcp_delta_vs_0_apps_ms": 100.0,
+        "raw_inp_ms": {
+          "n": 66,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 125.38,
+          "sd": 40.31,
+          "p10": 75.0,
+          "p25": 100.0,
+          "p50": 125.0,
+          "p75": 150.0,
+          "p90": 175.0,
+          "iqr": 50.0,
+          "median_ci95": [
+            112.5,
+            125.0
+          ],
+          "mean_ci95": [
+            115.53,
+            134.85
+          ]
+        },
+        "raw_scripts": {
+          "n": 67,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 298.27,
+          "sd": 102.1,
+          "p10": 148.2,
+          "p25": 271.5,
+          "p50": 325.0,
+          "p75": 366.5,
+          "p90": 393.2,
+          "iqr": 95.0,
+          "median_ci95": [
+            299.0,
+            342.0
+          ],
+          "mean_ci95": [
+            273.27,
+            320.68
+          ]
+        },
+        "exclusive_lcp_p50": 1300.0,
+        "lcp_gt_2500": {
+          "k": 4,
+          "n": 67,
+          "pct": 5.97,
+          "ci95_pct": [
+            2.35,
+            14.37
+          ]
+        },
+        "inp_gt_200": {
+          "k": 1,
+          "n": 66,
+          "pct": 1.52,
+          "ci95_pct": [
+            0.27,
+            8.1
+          ]
+        },
+        "controlled_lcp_model_a_total_footprint": {
+          "coef": 0.044252,
+          "se_hc3": 0.046515,
+          "ci95": [
+            -0.046915,
+            0.13542
+          ],
+          "z": 0.951,
+          "p_value": 0.34142,
+          "pct_effect": 4.52,
+          "pct_ci95": [
+            -4.58,
+            14.5
+          ],
+          "delta_at_ref_median": 63.3,
+          "delta_ci95_at_ref": [
+            -64.2,
+            203.0
+          ]
+        },
+        "controlled_lcp_model_b_excl_script_mediator": {
+          "coef": 0.046498,
+          "se_hc3": 0.046782,
+          "ci95": [
+            -0.045193,
+            0.13819
+          ],
+          "z": 0.994,
+          "p_value": 0.320254,
+          "pct_effect": 4.76,
+          "pct_ci95": [
+            -4.42,
+            14.82
+          ],
+          "delta_at_ref_median": 66.6,
+          "delta_ci95_at_ref": [
+            -61.9,
+            207.5
+          ]
+        },
+        "controlled_inp_model_a_total_footprint": {
+          "coef": 0.017285,
+          "se_hc3": 0.040309,
+          "ci95": [
+            -0.06172,
+            0.09629
+          ],
+          "z": 0.429,
+          "p_value": 0.668071,
+          "pct_effect": 1.74,
+          "pct_ci95": [
+            -5.99,
+            10.11
+          ],
+          "delta_at_ref_median": 2.2,
+          "delta_ci95_at_ref": [
+            -7.5,
+            12.6
+          ]
+        },
+        "controlled_inp_model_b_excl_script_mediator": {
+          "coef": 0.017893,
+          "se_hc3": 0.040343,
+          "ci95": [
+            -0.061178,
+            0.096963
+          ],
+          "z": 0.444,
+          "p_value": 0.657391,
+          "pct_effect": 1.81,
+          "pct_ci95": [
+            -5.93,
+            10.18
+          ],
+          "delta_at_ref_median": 2.3,
+          "delta_ci95_at_ref": [
+            -7.4,
+            12.7
+          ]
+        },
+        "stratified_ate_lcp_vs_0_apps": {
+          "strata_used": 4,
+          "n_treat": 65,
+          "n_control": 5674,
+          "weighted_diff_mean": 167.85,
+          "ci95": [
+            8.78,
+            351.51
+          ],
+          "geometric_pct_diff": 10.78
+        },
+        "vendor_regex_caveat": null,
+        "raw_lcp_rank": 15,
+        "controlled_lcp_rank": 9,
+        "rank_shift_raw_to_controlled": 6
+      },
+      "top_co_installs": [
+        {
+          "app": "BOGOS",
+          "n_both": 22,
+          "pct_of_app_users": 10.38
+        },
+        {
+          "app": "CBB_FBT",
+          "n_both": 21,
+          "pct_of_app_users": 9.91
+        },
+        {
+          "app": "Kaching",
+          "n_both": 19,
+          "pct_of_app_users": 8.96
+        },
+        {
+          "app": "UpCart",
+          "n_both": 10,
+          "pct_of_app_users": 4.72
+        },
+        {
+          "app": "AfterSell",
+          "n_both": 9,
+          "pct_of_app_users": 4.25
+        }
+      ]
+    },
+    {
+      "app": "FastSimon",
+      "raw_bq_count": 149,
+      "raw_bq_pct_27k": {
+        "k": 149,
+        "n": 27165,
+        "pct": 0.55,
+        "ci95_pct": [
+          0.47,
+          0.64
+        ]
+      },
+      "dedup_primary_count": 144,
+      "url_confirmed_count_if_audited": null,
+      "url_confirmed_pct_27k_if_audited": null,
+      "by_country": {
+        "US": {
+          "k": 87,
+          "n": 10208,
+          "pct": 0.85,
+          "ci95_pct": [
+            0.69,
+            1.05
+          ]
+        },
+        "GB": {
+          "k": 14,
+          "n": 4261,
+          "pct": 0.33,
+          "ci95_pct": [
+            0.2,
+            0.55
+          ]
+        },
+        "DE": {
+          "k": 3,
+          "n": 3351,
+          "pct": 0.09,
+          "ci95_pct": [
+            0.03,
+            0.26
+          ]
+        },
+        "CA": {
+          "k": 15,
+          "n": 2188,
+          "pct": 0.69,
+          "ci95_pct": [
+            0.42,
+            1.13
+          ]
+        },
+        "AU": {
+          "k": 15,
+          "n": 1953,
+          "pct": 0.77,
+          "ci95_pct": [
+            0.47,
+            1.26
+          ]
+        },
+        "NL": {
+          "k": 5,
+          "n": 1486,
+          "pct": 0.34,
+          "ci95_pct": [
+            0.14,
+            0.79
+          ]
+        },
+        "NZ": {
+          "k": 6,
+          "n": 862,
+          "pct": 0.7,
+          "ci95_pct": [
+            0.32,
+            1.51
+          ]
+        },
+        "IE": {
+          "k": 3,
+          "n": 810,
+          "pct": 0.37,
+          "ci95_pct": [
+            0.13,
+            1.08
+          ]
+        },
+        "DK": {
+          "k": 1,
+          "n": 674,
+          "pct": 0.15,
+          "ci95_pct": [
+            0.03,
+            0.84
+          ]
+        },
+        "CH": {
+          "k": 0,
+          "n": 561,
+          "pct": 0.0,
+          "ci95_pct": [
+            0.0,
+            0.68
+          ]
+        },
+        "SE": {
+          "k": 0,
+          "n": 491,
+          "pct": 0.0,
+          "ci95_pct": [
+            0.0,
+            0.78
+          ]
+        },
+        "AT": {
+          "k": 0,
+          "n": 320,
+          "pct": 0.0,
+          "ci95_pct": [
+            0.0,
+            1.19
+          ]
+        }
+      },
+      "by_crux_bucket": {
+        "<=100k": {
+          "k": 18,
+          "n": 1369,
+          "pct": 1.31,
+          "ci95_pct": [
+            0.83,
+            2.07
+          ]
+        },
+        "100k-500k": {
+          "k": 81,
+          "n": 10140,
+          "pct": 0.8,
+          "ci95_pct": [
+            0.64,
+            0.99
+          ]
+        },
+        "500k-1M": {
+          "k": 50,
+          "n": 15656,
+          "pct": 0.32,
+          "ci95_pct": [
+            0.24,
+            0.42
+          ]
+        }
+      },
+      "us_speed_summary": {
+        "app": "FastSimon",
+        "n_us_all": 87,
+        "n_us_exclusive": 54,
+        "small_sample": false,
+        "no_ranking_claim": false,
+        "raw_lcp_ms": {
+          "n": 86,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 1803.49,
+          "sd": 548.89,
+          "p10": 1200.0,
+          "p25": 1500.0,
+          "p50": 1700.0,
+          "p75": 2000.0,
+          "p90": 2450.0,
+          "iqr": 500.0,
+          "median_ci95": [
+            1600.0,
+            1850.0
+          ],
+          "mean_ci95": [
+            1690.67,
+            1916.28
+          ]
+        },
+        "raw_lcp_delta_vs_0_apps_ms": 400.0,
+        "raw_inp_ms": {
+          "n": 86,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 175.29,
+          "sd": 112.69,
+          "p10": 100.0,
+          "p25": 125.0,
+          "p50": 150.0,
+          "p75": 200.0,
+          "p90": 237.5,
+          "iqr": 75.0,
+          "median_ci95": [
+            137.5,
+            150.0
+          ],
+          "mean_ci95": [
+            154.36,
+            200.01
+          ]
+        },
+        "raw_scripts": {
+          "n": 87,
+          "small_sample": false,
+          "no_ranking_claim": false,
+          "mean": 306.21,
+          "sd": 108.97,
+          "p10": 153.0,
+          "p25": 253.5,
+          "p50": 328.0,
+          "p75": 371.5,
+          "p90": 417.0,
+          "iqr": 118.0,
+          "median_ci95": [
+            316.0,
+            350.0
+          ],
+          "mean_ci95": [
+            282.93,
+            328.1
+          ]
+        },
+        "exclusive_lcp_p50": 1700.0,
+        "lcp_gt_2500": {
+          "k": 8,
+          "n": 86,
+          "pct": 9.3,
+          "ci95_pct": [
+            4.79,
+            17.3
+          ]
+        },
+        "inp_gt_200": {
+          "k": 14,
+          "n": 86,
+          "pct": 16.28,
+          "ci95_pct": [
+            9.95,
+            25.49
+          ]
+        },
+        "controlled_lcp_model_a_total_footprint": {
+          "coef": 0.128564,
+          "se_hc3": 0.031552,
+          "ci95": [
+            0.066723,
+            0.190404
+          ],
+          "z": 4.075,
+          "p_value": 4.6e-05,
+          "pct_effect": 13.72,
+          "pct_ci95": [
+            6.9,
+            20.97
+          ],
+          "delta_at_ref_median": 192.1,
+          "delta_ci95_at_ref": [
+            96.6,
+            293.6
+          ]
+        },
+        "controlled_lcp_model_b_excl_script_mediator": {
+          "coef": 0.129053,
+          "se_hc3": 0.031413,
+          "ci95": [
+            0.067485,
+            0.190621
+          ],
+          "z": 4.108,
+          "p_value": 4e-05,
+          "pct_effect": 13.78,
+          "pct_ci95": [
+            6.98,
+            21.0
+          ],
+          "delta_at_ref_median": 192.9,
+          "delta_ci95_at_ref": [
+            97.7,
+            294.0
+          ]
+        },
+        "controlled_inp_model_a_total_footprint": {
+          "coef": 0.155282,
+          "se_hc3": 0.039851,
+          "ci95": [
+            0.077175,
+            0.233389
+          ],
+          "z": 3.897,
+          "p_value": 9.8e-05,
+          "pct_effect": 16.8,
+          "pct_ci95": [
+            8.02,
+            26.29
+          ],
+          "delta_at_ref_median": 21.0,
+          "delta_ci95_at_ref": [
+            10.0,
+            32.9
+          ]
+        },
+        "controlled_inp_model_b_excl_script_mediator": {
+          "coef": 0.155414,
+          "se_hc3": 0.039824,
+          "ci95": [
+            0.077362,
+            0.233467
+          ],
+          "z": 3.903,
+          "p_value": 9.5e-05,
+          "pct_effect": 16.81,
+          "pct_ci95": [
+            8.04,
+            26.3
+          ],
+          "delta_at_ref_median": 21.0,
+          "delta_ci95_at_ref": [
+            10.1,
+            32.9
+          ]
+        },
+        "stratified_ate_lcp_vs_0_apps": {
+          "strata_used": 5,
+          "n_treat": 85,
+          "n_control": 5846,
+          "weighted_diff_mean": 316.97,
+          "ci95": [
+            204.06,
+            443.56
+          ],
+          "geometric_pct_diff": 26.09
+        },
+        "vendor_regex_caveat": null,
+        "raw_lcp_rank": 4,
+        "controlled_lcp_rank": 3,
+        "rank_shift_raw_to_controlled": 1
+      },
+      "top_co_installs": [
+        {
+          "app": "Rebuy",
+          "n_both": 18,
+          "pct_of_app_users": 12.08
+        },
+        {
+          "app": "iCart",
+          "n_both": 10,
+          "pct_of_app_users": 6.71
+        },
+        {
+          "app": "BOGOS",
+          "n_both": 9,
+          "pct_of_app_users": 6.04
+        },
+        {
+          "app": "Qikify",
+          "n_both": 6,
+          "pct_of_app_users": 4.03
+        },
+        {
+          "app": "Nosto",
+          "n_both": 6,
+          "pct_of_app_users": 4.03
+        }
+      ]
+    },
+    {
+      "app": "Clerk",
+      "raw_bq_count": 73,
+      "raw_bq_pct_27k": {
+        "k": 73,
+        "n": 27165,
+        "pct": 0.27,
+        "ci95_pct": [
+          0.21,
+          0.34
+        ]
+      },
+      "dedup_primary_count": 72,
+      "url_confirmed_count_if_audited": null,
+      "url_confirmed_pct_27k_if_audited": null,
+      "by_country": {
+        "US": {
+          "k": 3,
+          "n": 10208,
+          "pct": 0.03,
+          "ci95_pct": [
+            0.01,
+            0.09
+          ]
+        },
+        "GB": {
+          "k": 16,
+          "n": 4261,
+          "pct": 0.38,
+          "ci95_pct": [
+            0.23,
+            0.61
+          ]
+        },
+        "DE": {
+          "k": 7,
+          "n": 3351,
+          "pct": 0.21,
+          "ci95_pct": [
+            0.1,
+            0.43
+          ]
+        },
+        "CA": {
+          "k": 1,
+          "n": 2188,
+          "pct": 0.05,
+          "ci95_pct": [
+            0.01,
+            0.26
+          ]
+        },
+        "AU": {
+          "k": 0,
+          "n": 1953,
+          "pct": 0.0,
+          "ci95_pct": [
+            0.0,
+            0.2
+          ]
+        },
+        "NL": {
+          "k": 7,
+          "n": 1486,
+          "pct": 0.47,
+          "ci95_pct": [
+            0.23,
+            0.97
+          ]
+        },
+        "NZ": {
+          "k": 0,
+          "n": 862,
+          "pct": 0.0,
+          "ci95_pct": [
+            0.0,
+            0.44
+          ]
+        },
+        "IE": {
+          "k": 5,
+          "n": 810,
+          "pct": 0.62,
+          "ci95_pct": [
+            0.26,
+            1.44
+          ]
+        },
+        "DK": {
+          "k": 20,
+          "n": 674,
+          "pct": 2.97,
+          "ci95_pct": [
+            1.93,
+            4.54
+          ]
+        },
+        "CH": {
+          "k": 5,
+          "n": 561,
+          "pct": 0.89,
+          "ci95_pct": [
+            0.38,
+            2.07
+          ]
+        },
+        "SE": {
+          "k": 6,
+          "n": 491,
+          "pct": 1.22,
+          "ci95_pct": [
+            0.56,
+            2.64
+          ]
+        },
+        "AT": {
+          "k": 3,
+          "n": 320,
+          "pct": 0.94,
+          "ci95_pct": [
+            0.32,
+            2.72
+          ]
+        }
+      },
+      "by_crux_bucket": {
+        "<=100k": {
+          "k": 5,
+          "n": 1369,
+          "pct": 0.37,
+          "ci95_pct": [
+            0.16,
+            0.85
+          ]
+        },
+        "100k-500k": {
+          "k": 38,
+          "n": 10140,
+          "pct": 0.37,
+          "ci95_pct": [
+            0.27,
+            0.51
+          ]
+        },
+        "500k-1M": {
+          "k": 30,
+          "n": 15656,
+          "pct": 0.19,
+          "ci95_pct": [
+            0.13,
+            0.27
+          ]
+        }
+      },
+      "us_speed_summary": null,
+      "top_co_installs": [
+        {
+          "app": "BOGOS",
+          "n_both": 7,
+          "pct_of_app_users": 9.59
+        },
+        {
+          "app": "Selleasy",
+          "n_both": 5,
+          "pct_of_app_users": 6.85
+        },
+        {
+          "app": "CBB_FBT",
+          "n_both": 5,
+          "pct_of_app_users": 6.85
+        },
+        {
+          "app": "BoostCommerce",
+          "n_both": 3,
+          "pct_of_app_users": 4.11
+        },
+        {
+          "app": "AfterSell",
+          "n_both": 2,
+          "pct_of_app_users": 2.74
+        }
+      ]
+    }
+  ],
+  "live_audit_metrics_v32_stage3_verified": {
+    "methodological_note": "Strictly filtered to v32-stage3 rows with unverified_fallback_only == false (n=167; 114 unverified fallback-only rows excluded; 0 rows from legacy full-stage3). IMPORTANT INSPECTION-MODE CAVEAT: 25/30 Rebuy rows had Playwright DOM inspection (24 with rebuy_recommended_fallback+playwright), compared to 8/43 Selleasy rows and 8/44 CBB_FBT rows. Do not interpret cross-app raw flag rates as controlled apples-to-apples defect rates without noting inspection asymmetry.",
+    "overall": {
+      "group": "ALL_VERIFIED_V32_STAGE3",
+      "n_verified": 167,
+      "small_sample": false,
+      "no_ranking_claim": false,
+      "playwright_used_count": 44,
+      "xray_status_ok_count": 128,
+      "endpoint_modes": {
+        "rebuy_recommended_fallback+playwright": 24,
+        "none": 141,
+        "playwright_verified": 1,
+        "rebuy_custom_widget": 1
+      },
+      "adapters": {
+        "rebuy_api+playwright": 25,
+        "shopify_native": 50,
+        "selleasy_setup_api": 33,
+        "clerk_api": 5,
+        "cbb_fbt+playwright": 8,
+        "selleasy_setup_api+playwright": 8,
+        "playwright_target": 4,
+        "upcart_inline_config+playwright": 1,
+        "cbb_fbt": 25,
+        "playwright_target+playwright": 2,
+        "rebuy_api": 5,
+        "upcart_inline_config": 1
+      },
+      "flags": {
+        "DUPLICATE_OR_SUBSTITUTE": {
+          "k": 48,
+          "n": 167,
+          "pct": 28.74,
+          "ci95_pct": [
+            22.42,
+            36.02
+          ]
+        },
+        "MANUAL_RULES_COLLAPSE": {
+          "k": 41,
+          "n": 167,
+          "pct": 24.55,
+          "ci95_pct": [
+            18.64,
+            31.6
+          ]
+        },
+        "EXPRESS_CHECKOUT_BYPASS": {
+          "k": 23,
+          "n": 167,
+          "pct": 13.77,
+          "ci95_pct": [
+            9.36,
+            19.82
+          ]
+        },
+        "REBUY_SUBSCRIPTION_OR_POS_TAX": {
+          "k": 22,
+          "n": 167,
+          "pct": 13.17,
+          "ci95_pct": [
+            8.86,
+            19.14
+          ]
+        },
+        "SHIPPING_BRIDGE_MISS": {
+          "k": 14,
+          "n": 167,
+          "pct": 8.38,
+          "ci95_pct": [
+            5.06,
+            13.58
+          ]
+        },
+        "OOS_OR_BROKEN_REC": {
+          "k": 12,
+          "n": 167,
+          "pct": 7.19,
+          "ci95_pct": [
+            4.16,
+            12.14
+          ]
+        },
+        "COLD_START_NEW_LAUNCH": {
+          "k": 20,
+          "n": 167,
+          "pct": 11.98,
+          "ci95_pct": [
+            7.89,
+            17.77
+          ]
+        },
+        "STATIC_GLOBAL_UPSELL": {
+          "k": 4,
+          "n": 167,
+          "pct": 2.4,
+          "ci95_pct": [
+            0.94,
+            6.0
+          ]
+        },
+        "HEAVY_APP_BLOAT_BAD_INP": {
+          "k": 27,
+          "n": 167,
+          "pct": 16.17,
+          "ci95_pct": [
+            11.36,
+            22.5
+          ]
+        },
+        "SELF_OR_IN_CART_DUPLICATE": {
+          "k": 11,
+          "n": 167,
+          "pct": 6.59,
+          "ci95_pct": [
+            3.72,
+            11.41
+          ]
+        },
+        "MULTI_VARIANT_CART_FRICTION": {
+          "k": 11,
+          "n": 167,
+          "pct": 6.59,
+          "ci95_pct": [
+            3.72,
+            11.41
+          ]
+        },
+        "NATIVE_OVERWHELMED": {
+          "k": 6,
+          "n": 167,
+          "pct": 3.59,
+          "ci95_pct": [
+            1.66,
+            7.62
+          ]
+        }
+      }
+    },
+    "xray_status_ok_sensitivity": {
+      "group": "XRAY_STATUS_OK_ONLY",
+      "n_verified": 128,
+      "small_sample": false,
+      "no_ranking_claim": false,
+      "playwright_used_count": 44,
+      "xray_status_ok_count": 128,
+      "endpoint_modes": {
+        "rebuy_recommended_fallback+playwright": 24,
+        "none": 102,
+        "playwright_verified": 1,
+        "rebuy_custom_widget": 1
+      },
+      "adapters": {
+        "rebuy_api+playwright": 25,
+        "shopify_native": 50,
+        "selleasy_setup_api": 29,
+        "clerk_api": 4,
+        "cbb_fbt+playwright": 8,
+        "selleasy_setup_api+playwright": 8,
+        "upcart_inline_config+playwright": 1,
+        "playwright_target+playwright": 2,
+        "rebuy_api": 1
+      },
+      "flags": {
+        "DUPLICATE_OR_SUBSTITUTE": {
+          "k": 48,
+          "n": 128,
+          "pct": 37.5,
+          "ci95_pct": [
+            29.59,
+            46.14
+          ]
+        },
+        "MANUAL_RULES_COLLAPSE": {
+          "k": 38,
+          "n": 128,
+          "pct": 29.69,
+          "ci95_pct": [
+            22.46,
+            38.1
+          ]
+        },
+        "EXPRESS_CHECKOUT_BYPASS": {
+          "k": 7,
+          "n": 128,
+          "pct": 5.47,
+          "ci95_pct": [
+            2.67,
+            10.86
+          ]
+        },
+        "REBUY_SUBSCRIPTION_OR_POS_TAX": {
+          "k": 22,
+          "n": 128,
+          "pct": 17.19,
+          "ci95_pct": [
+            11.63,
+            24.65
+          ]
+        },
+        "SHIPPING_BRIDGE_MISS": {
+          "k": 14,
+          "n": 128,
+          "pct": 10.94,
+          "ci95_pct": [
+            6.63,
+            17.52
+          ]
+        },
+        "OOS_OR_BROKEN_REC": {
+          "k": 12,
+          "n": 128,
+          "pct": 9.38,
+          "ci95_pct": [
+            5.44,
+            15.67
+          ]
+        },
+        "COLD_START_NEW_LAUNCH": {
+          "k": 20,
+          "n": 128,
+          "pct": 15.62,
+          "ci95_pct": [
+            10.35,
+            22.9
+          ]
+        },
+        "STATIC_GLOBAL_UPSELL": {
+          "k": 4,
+          "n": 128,
+          "pct": 3.12,
+          "ci95_pct": [
+            1.22,
+            7.76
+          ]
+        },
+        "HEAVY_APP_BLOAT_BAD_INP": {
+          "k": 23,
+          "n": 128,
+          "pct": 17.97,
+          "ci95_pct": [
+            12.28,
+            25.52
+          ]
+        },
+        "SELF_OR_IN_CART_DUPLICATE": {
+          "k": 11,
+          "n": 128,
+          "pct": 8.59,
+          "ci95_pct": [
+            4.87,
+            14.73
+          ]
+        },
+        "MULTI_VARIANT_CART_FRICTION": {
+          "k": 11,
+          "n": 128,
+          "pct": 8.59,
+          "ci95_pct": [
+            4.87,
+            14.73
+          ]
+        },
+        "NATIVE_OVERWHELMED": {
+          "k": 6,
+          "n": 128,
+          "pct": 4.69,
+          "ci95_pct": [
+            2.17,
+            9.85
+          ]
+        }
+      }
+    },
+    "by_app": {
+      "CBB_FBT": {
+        "group": "CBB_FBT",
+        "n_verified": 44,
+        "small_sample": false,
+        "no_ranking_claim": false,
+        "playwright_used_count": 13,
+        "xray_status_ok_count": 17,
+        "endpoint_modes": {
+          "rebuy_recommended_fallback+playwright": 2,
+          "none": 42
+        },
+        "adapters": {
+          "rebuy_api+playwright": 2,
+          "cbb_fbt+playwright": 8,
+          "selleasy_setup_api": 4,
+          "upcart_inline_config+playwright": 1,
+          "cbb_fbt": 25,
+          "selleasy_setup_api+playwright": 2,
+          "upcart_inline_config": 1,
+          "rebuy_api": 1
+        },
+        "flags": {
+          "DUPLICATE_OR_SUBSTITUTE": {
+            "k": 5,
+            "n": 44,
+            "pct": 11.36,
+            "ci95_pct": [
+              4.95,
+              23.98
+            ]
+          },
+          "MANUAL_RULES_COLLAPSE": {
+            "k": 3,
+            "n": 44,
+            "pct": 6.82,
+            "ci95_pct": [
+              2.35,
+              18.23
+            ]
+          },
+          "EXPRESS_CHECKOUT_BYPASS": {
+            "k": 13,
+            "n": 44,
+            "pct": 29.55,
+            "ci95_pct": [
+              18.16,
+              44.22
+            ]
+          },
+          "REBUY_SUBSCRIPTION_OR_POS_TAX": {
+            "k": 2,
+            "n": 44,
+            "pct": 4.55,
+            "ci95_pct": [
+              1.26,
+              15.13
+            ]
+          },
+          "SHIPPING_BRIDGE_MISS": {
+            "k": 2,
+            "n": 44,
+            "pct": 4.55,
+            "ci95_pct": [
+              1.26,
+              15.13
+            ]
+          },
+          "OOS_OR_BROKEN_REC": {
+            "k": 1,
+            "n": 44,
+            "pct": 2.27,
+            "ci95_pct": [
+              0.4,
+              11.81
+            ]
+          },
+          "COLD_START_NEW_LAUNCH": {
+            "k": 0,
+            "n": 44,
+            "pct": 0.0,
+            "ci95_pct": [
+              0.0,
+              8.03
+            ]
+          },
+          "STATIC_GLOBAL_UPSELL": {
+            "k": 0,
+            "n": 44,
+            "pct": 0.0,
+            "ci95_pct": [
+              0.0,
+              8.03
+            ]
+          },
+          "HEAVY_APP_BLOAT_BAD_INP": {
+            "k": 6,
+            "n": 44,
+            "pct": 13.64,
+            "ci95_pct": [
+              6.4,
+              26.71
+            ]
+          },
+          "SELF_OR_IN_CART_DUPLICATE": {
+            "k": 2,
+            "n": 44,
+            "pct": 4.55,
+            "ci95_pct": [
+              1.26,
+              15.13
+            ]
+          },
+          "MULTI_VARIANT_CART_FRICTION": {
+            "k": 1,
+            "n": 44,
+            "pct": 2.27,
+            "ci95_pct": [
+              0.4,
+              11.81
+            ]
+          },
+          "NATIVE_OVERWHELMED": {
+            "k": 0,
+            "n": 44,
+            "pct": 0.0,
+            "ci95_pct": [
+              0.0,
+              8.03
+            ]
+          }
+        }
+      },
+      "Selleasy": {
+        "group": "Selleasy",
+        "n_verified": 43,
+        "small_sample": false,
+        "no_ranking_claim": false,
+        "playwright_used_count": 8,
+        "xray_status_ok_count": 37,
+        "endpoint_modes": {
+          "none": 43
+        },
+        "adapters": {
+          "selleasy_setup_api": 33,
+          "selleasy_setup_api+playwright": 8,
+          "rebuy_api": 2
+        },
+        "flags": {
+          "DUPLICATE_OR_SUBSTITUTE": {
+            "k": 8,
+            "n": 43,
+            "pct": 18.6,
+            "ci95_pct": [
+              9.74,
+              32.62
+            ]
+          },
+          "MANUAL_RULES_COLLAPSE": {
+            "k": 15,
+            "n": 43,
+            "pct": 34.88,
+            "ci95_pct": [
+              22.42,
+              49.83
+            ]
+          },
+          "EXPRESS_CHECKOUT_BYPASS": {
+            "k": 8,
+            "n": 43,
+            "pct": 18.6,
+            "ci95_pct": [
+              9.74,
+              32.62
+            ]
+          },
+          "REBUY_SUBSCRIPTION_OR_POS_TAX": {
+            "k": 0,
+            "n": 43,
+            "pct": 0.0,
+            "ci95_pct": [
+              0.0,
+              8.2
+            ]
+          },
+          "SHIPPING_BRIDGE_MISS": {
+            "k": 1,
+            "n": 43,
+            "pct": 2.33,
+            "ci95_pct": [
+              0.41,
+              12.06
+            ]
+          },
+          "OOS_OR_BROKEN_REC": {
+            "k": 1,
+            "n": 43,
+            "pct": 2.33,
+            "ci95_pct": [
+              0.41,
+              12.06
+            ]
+          },
+          "COLD_START_NEW_LAUNCH": {
+            "k": 11,
+            "n": 43,
+            "pct": 25.58,
+            "ci95_pct": [
+              14.93,
+              40.24
+            ]
+          },
+          "STATIC_GLOBAL_UPSELL": {
+            "k": 4,
+            "n": 43,
+            "pct": 9.3,
+            "ci95_pct": [
+              3.68,
+              21.6
+            ]
+          },
+          "HEAVY_APP_BLOAT_BAD_INP": {
+            "k": 3,
+            "n": 43,
+            "pct": 6.98,
+            "ci95_pct": [
+              2.4,
+              18.61
+            ]
+          },
+          "SELF_OR_IN_CART_DUPLICATE": {
+            "k": 3,
+            "n": 43,
+            "pct": 6.98,
+            "ci95_pct": [
+              2.4,
+              18.61
+            ]
+          },
+          "MULTI_VARIANT_CART_FRICTION": {
+            "k": 0,
+            "n": 43,
+            "pct": 0.0,
+            "ci95_pct": [
+              0.0,
+              8.2
+            ]
+          },
+          "NATIVE_OVERWHELMED": {
+            "k": 0,
+            "n": 43,
+            "pct": 0.0,
+            "ci95_pct": [
+              0.0,
+              8.2
+            ]
+          }
+        }
+      },
+      "iCart": {
+        "group": "iCart",
+        "n_verified": 31,
+        "small_sample": false,
+        "no_ranking_claim": false,
+        "playwright_used_count": 9,
+        "xray_status_ok_count": 19,
+        "endpoint_modes": {
+          "rebuy_recommended_fallback+playwright": 6,
+          "none": 25
+        },
+        "adapters": {
+          "rebuy_api+playwright": 6,
+          "selleasy_setup_api": 11,
+          "selleasy_setup_api+playwright": 1,
+          "playwright_target": 3,
+          "cbb_fbt": 8,
+          "playwright_target+playwright": 2
+        },
+        "flags": {
+          "DUPLICATE_OR_SUBSTITUTE": {
+            "k": 10,
+            "n": 31,
+            "pct": 32.26,
+            "ci95_pct": [
+              18.57,
+              49.86
+            ]
+          },
+          "MANUAL_RULES_COLLAPSE": {
+            "k": 3,
+            "n": 31,
+            "pct": 9.68,
+            "ci95_pct": [
+              3.35,
+              24.9
+            ]
+          },
+          "EXPRESS_CHECKOUT_BYPASS": {
+            "k": 18,
+            "n": 31,
+            "pct": 58.06,
+            "ci95_pct": [
+              40.77,
+              73.58
+            ]
+          },
+          "REBUY_SUBSCRIPTION_OR_POS_TAX": {
+            "k": 6,
+            "n": 31,
+            "pct": 19.35,
+            "ci95_pct": [
+              9.19,
+              36.28
+            ]
+          },
+          "SHIPPING_BRIDGE_MISS": {
+            "k": 4,
+            "n": 31,
+            "pct": 12.9,
+            "ci95_pct": [
+              5.13,
+              28.85
+            ]
+          },
+          "OOS_OR_BROKEN_REC": {
+            "k": 4,
+            "n": 31,
+            "pct": 12.9,
+            "ci95_pct": [
+              5.13,
+              28.85
+            ]
+          },
+          "COLD_START_NEW_LAUNCH": {
+            "k": 3,
+            "n": 31,
+            "pct": 9.68,
+            "ci95_pct": [
+              3.35,
+              24.9
+            ]
+          },
+          "STATIC_GLOBAL_UPSELL": {
+            "k": 1,
+            "n": 31,
+            "pct": 3.23,
+            "ci95_pct": [
+              0.57,
+              16.19
+            ]
+          },
+          "HEAVY_APP_BLOAT_BAD_INP": {
+            "k": 8,
+            "n": 31,
+            "pct": 25.81,
+            "ci95_pct": [
+              13.7,
+              43.25
+            ]
+          },
+          "SELF_OR_IN_CART_DUPLICATE": {
+            "k": 1,
+            "n": 31,
+            "pct": 3.23,
+            "ci95_pct": [
+              0.57,
+              16.19
+            ]
+          },
+          "MULTI_VARIANT_CART_FRICTION": {
+            "k": 4,
+            "n": 31,
+            "pct": 12.9,
+            "ci95_pct": [
+              5.13,
+              28.85
+            ]
+          },
+          "NATIVE_OVERWHELMED": {
+            "k": 0,
+            "n": 31,
+            "pct": 0.0,
+            "ci95_pct": [
+              0.0,
+              11.03
+            ]
+          }
+        }
+      },
+      "Rebuy": {
+        "group": "Rebuy",
+        "n_verified": 30,
+        "small_sample": false,
+        "no_ranking_claim": false,
+        "playwright_used_count": 25,
+        "xray_status_ok_count": 26,
+        "endpoint_modes": {
+          "rebuy_recommended_fallback+playwright": 24,
+          "playwright_verified": 1,
+          "rebuy_custom_widget": 1,
+          "none": 4
+        },
+        "adapters": {
+          "rebuy_api+playwright": 25,
+          "rebuy_api": 5
+        },
+        "flags": {
+          "DUPLICATE_OR_SUBSTITUTE": {
+            "k": 24,
+            "n": 30,
+            "pct": 80.0,
+            "ci95_pct": [
+              62.69,
+              90.49
+            ]
+          },
+          "MANUAL_RULES_COLLAPSE": {
+            "k": 0,
+            "n": 30,
+            "pct": 0.0,
+            "ci95_pct": [
+              0.0,
+              11.35
+            ]
+          },
+          "EXPRESS_CHECKOUT_BYPASS": {
+            "k": 0,
+            "n": 30,
+            "pct": 0.0,
+            "ci95_pct": [
+              0.0,
+              11.35
+            ]
+          },
+          "REBUY_SUBSCRIPTION_OR_POS_TAX": {
+            "k": 22,
+            "n": 30,
+            "pct": 73.33,
+            "ci95_pct": [
+              55.55,
+              85.82
+            ]
+          },
+          "SHIPPING_BRIDGE_MISS": {
+            "k": 6,
+            "n": 30,
+            "pct": 20.0,
+            "ci95_pct": [
+              9.51,
+              37.31
+            ]
+          },
+          "OOS_OR_BROKEN_REC": {
+            "k": 11,
+            "n": 30,
+            "pct": 36.67,
+            "ci95_pct": [
+              21.87,
+              54.49
+            ]
+          },
+          "COLD_START_NEW_LAUNCH": {
+            "k": 0,
+            "n": 30,
+            "pct": 0.0,
+            "ci95_pct": [
+              0.0,
+              11.35
+            ]
+          },
+          "STATIC_GLOBAL_UPSELL": {
+            "k": 0,
+            "n": 30,
+            "pct": 0.0,
+            "ci95_pct": [
+              0.0,
+              11.35
+            ]
+          },
+          "HEAVY_APP_BLOAT_BAD_INP": {
+            "k": 13,
+            "n": 30,
+            "pct": 43.33,
+            "ci95_pct": [
+              27.38,
+              60.8
+            ]
+          },
+          "SELF_OR_IN_CART_DUPLICATE": {
+            "k": 5,
+            "n": 30,
+            "pct": 16.67,
+            "ci95_pct": [
+              7.34,
+              33.56
+            ]
+          },
+          "MULTI_VARIANT_CART_FRICTION": {
+            "k": 10,
+            "n": 30,
+            "pct": 33.33,
+            "ci95_pct": [
+              19.23,
+              51.22
+            ]
+          },
+          "NATIVE_OVERWHELMED": {
+            "k": 0,
+            "n": 30,
+            "pct": 0.0,
+            "ci95_pct": [
+              0.0,
+              11.35
+            ]
+          }
+        }
+      },
+      "BOGOS": {
+        "group": "BOGOS",
+        "n_verified": 13,
+        "small_sample": true,
+        "no_ranking_claim": false,
+        "playwright_used_count": 6,
+        "xray_status_ok_count": 8,
+        "endpoint_modes": {
+          "rebuy_recommended_fallback+playwright": 3,
+          "none": 10
+        },
+        "adapters": {
+          "rebuy_api+playwright": 3,
+          "clerk_api": 2,
+          "cbb_fbt+playwright": 3,
+          "selleasy_setup_api": 1,
+          "upcart_inline_config": 1,
+          "rebuy_api": 1,
+          "playwright_target": 1,
+          "cbb_fbt": 1
+        },
+        "flags": {
+          "DUPLICATE_OR_SUBSTITUTE": {
+            "k": 5,
+            "n": 13,
+            "pct": 38.46,
+            "ci95_pct": [
+              17.71,
+              64.48
+            ]
+          },
+          "MANUAL_RULES_COLLAPSE": {
+            "k": 1,
+            "n": 13,
+            "pct": 7.69,
+            "ci95_pct": [
+              1.37,
+              33.31
+            ]
+          },
+          "EXPRESS_CHECKOUT_BYPASS": {
+            "k": 1,
+            "n": 13,
+            "pct": 7.69,
+            "ci95_pct": [
+              1.37,
+              33.31
+            ]
+          },
+          "REBUY_SUBSCRIPTION_OR_POS_TAX": {
+            "k": 3,
+            "n": 13,
+            "pct": 23.08,
+            "ci95_pct": [
+              8.18,
+              50.26
+            ]
+          },
+          "SHIPPING_BRIDGE_MISS": {
+            "k": 2,
+            "n": 13,
+            "pct": 15.38,
+            "ci95_pct": [
+              4.33,
+              42.23
+            ]
+          },
+          "OOS_OR_BROKEN_REC": {
+            "k": 1,
+            "n": 13,
+            "pct": 7.69,
+            "ci95_pct": [
+              1.37,
+              33.31
+            ]
+          },
+          "COLD_START_NEW_LAUNCH": {
+            "k": 0,
+            "n": 13,
+            "pct": 0.0,
+            "ci95_pct": [
+              0.0,
+              22.81
+            ]
+          },
+          "STATIC_GLOBAL_UPSELL": {
+            "k": 0,
+            "n": 13,
+            "pct": 0.0,
+            "ci95_pct": [
+              0.0,
+              22.81
+            ]
+          },
+          "HEAVY_APP_BLOAT_BAD_INP": {
+            "k": 3,
+            "n": 13,
+            "pct": 23.08,
+            "ci95_pct": [
+              8.18,
+              50.26
+            ]
+          },
+          "SELF_OR_IN_CART_DUPLICATE": {
+            "k": 2,
+            "n": 13,
+            "pct": 15.38,
+            "ci95_pct": [
+              4.33,
+              42.23
+            ]
+          },
+          "MULTI_VARIANT_CART_FRICTION": {
+            "k": 2,
+            "n": 13,
+            "pct": 15.38,
+            "ci95_pct": [
+              4.33,
+              42.23
+            ]
+          },
+          "NATIVE_OVERWHELMED": {
+            "k": 0,
+            "n": 13,
+            "pct": 0.0,
+            "ci95_pct": [
+              0.0,
+              22.81
+            ]
+          }
+        }
+      },
+      "shopify_native_adapter": {
+        "group": "shopify_native_adapter",
+        "n_verified": 50,
+        "small_sample": false,
+        "no_ranking_claim": false,
+        "playwright_used_count": 0,
+        "xray_status_ok_count": 50,
+        "endpoint_modes": {
+          "none": 50
+        },
+        "adapters": {
+          "shopify_native": 50
+        },
+        "flags": {
+          "DUPLICATE_OR_SUBSTITUTE": {
+            "k": 8,
+            "n": 50,
+            "pct": 16.0,
+            "ci95_pct": [
+              8.34,
+              28.51
+            ]
+          },
+          "MANUAL_RULES_COLLAPSE": {
+            "k": 26,
+            "n": 50,
+            "pct": 52.0,
+            "ci95_pct": [
+              38.51,
+              65.2
+            ]
+          },
+          "EXPRESS_CHECKOUT_BYPASS": {
+            "k": 0,
+            "n": 50,
+            "pct": 0.0,
+            "ci95_pct": [
+              0.0,
+              7.13
+            ]
+          },
+          "REBUY_SUBSCRIPTION_OR_POS_TAX": {
+            "k": 0,
+            "n": 50,
+            "pct": 0.0,
+            "ci95_pct": [
+              0.0,
+              7.13
+            ]
+          },
+          "SHIPPING_BRIDGE_MISS": {
+            "k": 4,
+            "n": 50,
+            "pct": 8.0,
+            "ci95_pct": [
+              3.15,
+              18.84
+            ]
+          },
+          "OOS_OR_BROKEN_REC": {
+            "k": 0,
+            "n": 50,
+            "pct": 0.0,
+            "ci95_pct": [
+              0.0,
+              7.13
+            ]
+          },
+          "COLD_START_NEW_LAUNCH": {
+            "k": 9,
+            "n": 50,
+            "pct": 18.0,
+            "ci95_pct": [
+              9.77,
+              30.8
+            ]
+          },
+          "STATIC_GLOBAL_UPSELL": {
+            "k": 0,
+            "n": 50,
+            "pct": 0.0,
+            "ci95_pct": [
+              0.0,
+              7.13
+            ]
+          },
+          "HEAVY_APP_BLOAT_BAD_INP": {
+            "k": 2,
+            "n": 50,
+            "pct": 4.0,
+            "ci95_pct": [
+              1.1,
+              13.46
+            ]
+          },
+          "SELF_OR_IN_CART_DUPLICATE": {
+            "k": 1,
+            "n": 50,
+            "pct": 2.0,
+            "ci95_pct": [
+              0.35,
+              10.5
+            ]
+          },
+          "MULTI_VARIANT_CART_FRICTION": {
+            "k": 0,
+            "n": 50,
+            "pct": 0.0,
+            "ci95_pct": [
+              0.0,
+              7.13
+            ]
+          },
+          "NATIVE_OVERWHELMED": {
+            "k": 6,
+            "n": 50,
+            "pct": 12.0,
+            "ci95_pct": [
+              5.62,
+              23.8
+            ]
+          }
+        }
+      }
+    }
+  },
+  "express_checkout_reality": {
+    "bq_27165": {
+      "has_shop_pay": {
+        "k": 19113,
+        "n": 27165,
+        "pct": 70.36,
+        "ci95_pct": [
+          69.81,
+          70.9
+        ]
+      },
+      "has_apple_pay": {
+        "k": 21360,
+        "n": 27165,
+        "pct": 78.63,
+        "ci95_pct": [
+          78.14,
+          79.11
+        ]
+      },
+      "has_either_shop_or_apple_pay": {
+        "k": 22016,
+        "n": 27165,
+        "pct": 81.05,
+        "ci95_pct": [
+          80.58,
+          81.51
+        ]
+      },
+      "has_both_shop_and_apple_pay": {
+        "k": 18457,
+        "n": 27165,
+        "pct": 67.94,
+        "ci95_pct": [
+          67.39,
+          68.5
+        ]
+      },
+      "note": "Homepage/tech-stack detection in HTTP Archive; exact PDP dynamic checkout button presence is measured directly in v32-stage2 below."
+    },
+    "v32_stage2_pdp_measured": {
+      "n_pdps_checked": 314,
+      "has_express_checkout_pdp": {
+        "k": 311,
+        "n": 314,
+        "pct": 99.04,
+        "ci95_pct": [
+          97.23,
+          99.67
+        ]
+      },
+      "caveat": "v32-stage2 checks qualified multi-SKU catalog stores (selection leans toward mid-market DTC, not random SMB)."
+    },
+    "strategic_implication": "Because Shop Pay / Apple Pay Express Checkout buttons appear on most Shopify storefronts, PDP-only widgets and post-purchase-only funnels can miss or get bypassed during accelerated checkout flows — making clean, fast in-cart / cart-drawer relevance a distinct conversion lever."
+  },
+  "verified_pricing_tco_matrix": [
+    {
+      "app_key": "CartMatch",
+      "display_name": "Cartmatch: Cart Upsells",
+      "developer": "cartmatch",
+      "rating": null,
+      "review_count": 0,
+      "pricing_model": "Flat monthly (Founding Rate)",
+      "order_tier_tax": false,
+      "revenue_share": false,
+      "source_url": "https://apps.shopify.com/cartmatch-cart-upsells",
+      "verification_status": "live_app_store_http_200",
+      "verified_at": "2026-12-23",
+      "exact_offer_copy": "$29/mo flat · 30-day free trial · 0% revenue share · first 25 brands",
+      "tco_monthly_usd": {
+        "250_orders": "$29",
+        "500_orders": "$29",
+        "1500_orders": "$29",
+        "5000_orders": "$29",
+        "10000_orders": "$29"
+      },
+      "notes": "Founding Rate locked for life for the first 25 brands; works across the full catalog using plain-English rules + built-in 50/50 split test."
+    },
+    {
+      "app_key": "SearchAndDiscovery",
+      "display_name": "Shopify Search & Discovery",
+      "developer": "Shopify",
+      "rating": 2.7,
+      "review_count": 516,
+      "pricing_model": "Free (native Shopify)",
+      "order_tier_tax": false,
+      "revenue_share": false,
+      "source_url": "https://apps.shopify.com/search-and-discovery",
+      "verification_status": "live_app_store_http_200",
+      "verified_at": "2026-12-23",
+      "tco_monthly_usd": {
+        "250_orders": "$0",
+        "500_orders": "$0",
+        "1500_orders": "$0",
+        "5000_orders": "$0",
+        "10000_orders": "$0"
+      },
+      "notes": "Free native app; manual complementary slots require SKU-by-SKU setup (10 products per item max, no A/B test, no automatic catalog-wide rule engine)."
+    },
+    {
+      "app_key": "Rebuy",
+      "display_name": "Rebuy Personalization Engine",
+      "developer": "Rebuy",
+      "rating": 4.8,
+      "review_count": 864,
+      "pricing_model": "Modular packages + total store orders/month (OPM)",
+      "order_tier_tax": true,
+      "revenue_share": false,
+      "source_url": "https://apps.shopify.com/rebuy",
+      "verification_status": "live_app_store_http_200",
+      "verified_at": "2026-12-23",
+      "tco_monthly_usd": {
+        "250_orders": "$25–$45 (1 module)",
+        "500_orders": "$45 (Cart & Merch base)",
+        "1500_orders": "~$89+ (1 module; scales w/ OPM)*",
+        "5000_orders": "Scales w/ OPM (custom slider)*",
+        "10000_orders": "Custom Enterprise quote*"
+      },
+      "notes": "Verified live on apps.shopify.com/rebuy: Rebuy Monetize free; Post-Purchase from $25/mo, Search & Flows from $35/mo, Cart & Merchandise from $45/mo. Scales with total store orders (online + POS + renewals). Multi-package bundle discounts up to 30%. *Exact mid/high OPM quotes live inside Rebuy's interactive slider."
+    },
+    {
+      "app_key": "Selleasy",
+      "display_name": "Selleasy",
+      "developer": "Logbase",
+      "rating": 4.9,
+      "review_count": 2860,
+      "pricing_model": "Flat tiers capped by campaigns & AI recs (unlimited orders)",
+      "order_tier_tax": false,
+      "revenue_share": false,
+      "source_url": "https://apps.shopify.com/upsell-cross-sell-kit-1",
+      "verification_status": "live_app_store_http_200",
+      "verified_at": "2026-12-23",
+      "tco_monthly_usd": {
+        "250_orders": "$0 (<=5 campaigns) / $9",
+        "500_orders": "$9 (50 AI) / $29 (1,000 AI)",
+        "1500_orders": "$29 (1,000 AI) / $59 (2,500 AI)",
+        "5000_orders": "$29–$59 (capped by AI recs)",
+        "10000_orders": "$59 (2,500 AI recs/mo cap)"
+      },
+      "notes": "Changed from legacy order-tier pricing to unlimited orders with campaign/AI-recommendation caps (Free, Starter $9, Pro $29, Max $59/mo). 30-day free trial."
+    },
+    {
+      "app_key": "BOGOS",
+      "display_name": "BOGOS: Free Gift Bundle Upsell",
+      "developer": "BOGOS",
+      "rating": 5.0,
+      "review_count": 4953,
+      "pricing_model": "Shopify-plan tier + promo order allowance ($0.05/extra)",
+      "order_tier_tax": true,
+      "revenue_share": false,
+      "source_url": "https://apps.shopify.com/freegifts",
+      "verification_status": "live_app_store_http_200",
+      "verified_at": "2026-12-23",
+      "tco_monthly_usd": {
+        "250_orders": "$29.99 (300 promo ord incl.)",
+        "500_orders": "$49.99 (600 promo ord incl.)",
+        "1500_orders": "$94.99–$109.99 (Plus/overage)",
+        "5000_orders": "$109.99 + $0.05/extra promo ord",
+        "10000_orders": "$109.99 + $0.05/extra promo ord"
+      },
+      "notes": "Free tier = 30 lifetime orders. Basic $29.99 (300/mo), Grow $49.99 (600/mo; Advanced $69.99 for 1,000), Plus $109.99 (2,000/mo), all +$0.05 per extra BOGOS-attributed free order. Note: BQ regex conflates BOGOS with Secomapp Affiliate (see methodology!)."
+    },
+    {
+      "app_key": "CBB_FBT",
+      "display_name": "Frequently Bought Together CBB",
+      "developer": "Code Black Belt",
+      "rating": 4.9,
+      "review_count": 1235,
+      "pricing_model": "Order-tier flat cap (max $39.99/mo)",
+      "order_tier_tax": false,
+      "revenue_share": false,
+      "source_url": "https://apps.shopify.com/frequently-bought-together",
+      "verification_status": "live_app_store_http_200",
+      "verified_at": "2026-12-23",
+      "tco_monthly_usd": {
+        "250_orders": "$24.99",
+        "500_orders": "$24.99",
+        "1500_orders": "$39.99",
+        "5000_orders": "$39.99",
+        "10000_orders": "$39.99"
+      },
+      "notes": "Starter Free (max 3 manual bundles), Prof I $9.99 (<=50), Prof II $24.99 (<=500), Prof III $39.99 (500+ orders, unlimited)."
+    },
+    {
+      "app_key": "UpCart",
+      "display_name": "Upcart—Cart Drawer Cart Upsell",
+      "developer": "Rokt",
+      "rating": 4.8,
+      "review_count": 973,
+      "pricing_model": "Total monthly store orders bracket",
+      "order_tier_tax": true,
+      "revenue_share": false,
+      "source_url": "https://apps.shopify.com/upcart-cart-builder",
+      "verification_status": "live_app_store_http_200",
+      "verified_at": "2026-12-23",
+      "tco_monthly_usd": {
+        "250_orders": "$34.99",
+        "500_orders": "$34.99",
+        "1500_orders": "Higher bracket (>$54.99)*",
+        "5000_orders": "Higher bracket (see approval page)*",
+        "10000_orders": "Higher bracket (see approval page)*"
+      },
+      "notes": "Live on App Store (developed by Rokt): 0–200 orders $29.99/mo, 201–500 orders $34.99/mo, 501–1,000 orders $54.99/mo. *Cards >1,000 orders appear behind 'See all pricing options'."
+    },
+    {
+      "app_key": "AfterSell",
+      "display_name": "Aftersell Post Purchase Upsell",
+      "developer": "AfterSell (Rokt)",
+      "rating": 4.9,
+      "review_count": 1148,
+      "pricing_model": "Base fee + per-order fee >500 orders (capped)",
+      "order_tier_tax": true,
+      "revenue_share": false,
+      "source_url": "https://apps.shopify.com/aftersell",
+      "verification_status": "live_app_store_http_200 + vendor_docs_search",
+      "verified_at": "2026-12-23",
+      "tco_monthly_usd": {
+        "250_orders": "$34.99 (PP) / $79.99 (Complete)",
+        "500_orders": "$34.99 (PP) / $79.99 (Complete)",
+        "1500_orders": "$84.99 (PP) / $149.99 (Complete)*",
+        "5000_orders": "$259.99 (PP) / $394.99 (Complete)*",
+        "10000_orders": "$509.99 (PP) / $744.99 (Complete)*"
+      },
+      "notes": "Live App Store base cards: Post-Purchase $34.99/mo, Pre-Purchase $59.99/mo, Complete $79.99/mo. *Per-order overage above 500 orders ($0.05 PP cap $999.99, $0.03 Pre cap $599.99, $0.07 Complete cap $1,359.99) sourced from aftersell.com search snippet."
+    },
+    {
+      "app_key": "Zipify",
+      "display_name": "OCU Post Purchase Upsell (Zipify)",
+      "developer": "Zipify",
+      "rating": 4.6,
+      "review_count": 581,
+      "pricing_model": "Tiered by app-attributed upsell revenue (capped $999/mo)",
+      "order_tier_tax": false,
+      "revenue_share": true,
+      "source_url": "https://apps.shopify.com/zipify-oneclickupsell",
+      "verification_status": "live_app_store_http_200",
+      "verified_at": "2026-12-23",
+      "tco_monthly_usd": {
+        "250_orders": "$9.95–$49 (by upsell rev)",
+        "500_orders": "$25–$99 (by upsell rev)",
+        "1500_orders": "$99–$199 (by upsell rev)",
+        "5000_orders": "$149–$500+ (by upsell rev)",
+        "10000_orders": "Up to $999 cap ($40k+ upsell rev)"
+      },
+      "notes": "All features included on all tiers; scales strictly with attributed upsell revenue ($9.95 <= $200; $25–$99 for $200–$2,500; $149+ above $2,500 up to $999/mo cap)."
+    },
+    {
+      "app_key": "Kaching",
+      "display_name": "Kaching Bundles",
+      "developer": "Kaching Appz",
+      "rating": null,
+      "review_count": null,
+      "pricing_model": "Tiered by extra bundle revenue",
+      "order_tier_tax": false,
+      "revenue_share": true,
+      "source_url": "https://www.kachingappz.com/",
+      "verification_status": "web_search_secondary (App Store slug 404 during run)",
+      "verified_at": "2026-12-23",
+      "tco_monthly_usd": {
+        "250_orders": "$14.99 (up to $1k rev)*",
+        "500_orders": "$29.99 (up to $5k rev)*",
+        "1500_orders": "$59.99 (up to $10k+ rev)*",
+        "5000_orders": "$59.99+ (tier check)*",
+        "10000_orders": "Custom / higher tier*"
+      },
+      "notes": "*Secondary source — verify directly in Shopify App Store approval screen (slug changed/404 during automated HTTP check)."
+    },
+    {
+      "app_key": "BoostCommerce",
+      "display_name": "Boost AI Search & Filter",
+      "developer": "Boost Commerce",
+      "rating": 4.7,
+      "review_count": 1632,
+      "pricing_model": "Tiered by online GMV",
+      "order_tier_tax": true,
+      "revenue_share": true,
+      "source_url": "https://apps.shopify.com/product-filter-search",
+      "verification_status": "live_app_store_http_200",
+      "verified_at": "2026-12-23",
+      "tco_monthly_usd": {
+        "250_orders": "$29–$159 (<$50k GMV)",
+        "500_orders": "$159–$299 (GMV-dependent)",
+        "1500_orders": "$299–$599 (<$400k GMV)",
+        "5000_orders": "$299–$599 (<$400k GMV)",
+        "10000_orders": "$699–$1,499 (<$2.5M GMV)"
+      },
+      "notes": "Search & filter + recommendations; Launch from $29–$159 (<$50k GMV), Convert $299–$599 (<$400k GMV), Accelerate $699–$1,499 (<$2.5M GMV)."
+    },
+    {
+      "app_key": "SlideCart",
+      "display_name": "Amp Slide Cart Drawer Upsell",
+      "developer": "Amp",
+      "rating": 5.0,
+      "review_count": 791,
+      "pricing_model": "Flat monthly (never increases with sales)",
+      "order_tier_tax": false,
+      "revenue_share": false,
+      "source_url": "https://apps.shopify.com/slide-cart",
+      "verification_status": "live_app_store_http_200",
+      "verified_at": "2026-12-23",
+      "tco_monthly_usd": {
+        "250_orders": "$29.99 / $49.99",
+        "500_orders": "$29.99 / $49.99",
+        "1500_orders": "$29.99 / $49.99",
+        "5000_orders": "$29.99 / $49.99",
+        "10000_orders": "$29.99 / $49.99"
+      },
+      "notes": "Free Forever (no upsells), Growth $29.99 flat, Pro $49.99 flat."
+    },
+    {
+      "app_key": "iCart",
+      "display_name": "iCart Cart Drawer Cart Upsell",
+      "developer": "iCart (Identixweb)",
+      "rating": 4.7,
+      "review_count": 451,
+      "pricing_model": "Order-tier brackets",
+      "order_tier_tax": true,
+      "revenue_share": false,
+      "source_url": "https://apps.shopify.com/icart",
+      "verification_status": "live_app_store_http_200",
+      "verified_at": "2026-12-23",
+      "tco_monthly_usd": {
+        "250_orders": "$29 (201–500 ord)",
+        "500_orders": "$29 (201–500 ord)",
+        "1500_orders": "Higher bracket*",
+        "5000_orders": "Higher bracket*",
+        "10000_orders": "Higher bracket*"
+      },
+      "notes": "Free <=100 lifetime; $9 (0–100), $19 (101–200), $29 (201–500). *Note: BQ regex conflates iCart with other Identixweb apps (see methodology!)."
+    },
+    {
+      "app_key": "CandyRack",
+      "display_name": "Candy Rack • All-in-One Upsell",
+      "developer": "Digismoothie",
+      "rating": 5.0,
+      "review_count": 277,
+      "pricing_model": "Order-tier brackets",
+      "order_tier_tax": true,
+      "revenue_share": false,
+      "source_url": "https://apps.shopify.com/candyrack",
+      "verification_status": "live_app_store_http_200",
+      "verified_at": "2026-12-23",
+      "tco_monthly_usd": {
+        "250_orders": "$59.99 (201–500 ord)",
+        "500_orders": "$59.99 (201–500 ord)",
+        "1500_orders": "Higher bracket*",
+        "5000_orders": "Higher bracket*",
+        "10000_orders": "Higher bracket*"
+      },
+      "notes": "Lite $29.99 (0–50), Starter $39.99 (51–200), Growth $59.99 (201–500)."
+    },
+    {
+      "app_key": "Bold",
+      "display_name": "Bold AI Upsell & Cross-Sell",
+      "developer": "Bold",
+      "rating": 4.4,
+      "review_count": 597,
+      "pricing_model": "Shopify-plan tier",
+      "order_tier_tax": false,
+      "revenue_share": false,
+      "source_url": "https://apps.shopify.com/product-upsell",
+      "verification_status": "live_app_store_http_200",
+      "verified_at": "2026-12-23",
+      "tco_monthly_usd": {
+        "250_orders": "$4.99–$24.99 (plan tier)",
+        "500_orders": "$24.99–$74.99 (plan tier)",
+        "1500_orders": "$74.99–$399.99 (Plus)",
+        "5000_orders": "$74.99–$399.99 (Plus)",
+        "10000_orders": "$399.99 (Shopify Plus)"
+      },
+      "notes": "Basic $4.99, Grow $24.99, Advanced $74.99, Shopify Plus $399.99/mo."
+    },
+    {
+      "app_key": "LimeSpot",
+      "display_name": "LimeSpot Growth Agents",
+      "developer": "LimeSpot",
+      "rating": 4.7,
+      "review_count": 505,
+      "pricing_model": "30-day Online Store revenue tier",
+      "order_tier_tax": true,
+      "revenue_share": true,
+      "source_url": "https://apps.shopify.com/limespot",
+      "verification_status": "live_app_store_http_200",
+      "verified_at": "2026-12-23",
+      "tco_monthly_usd": {
+        "250_orders": "$79 (<=$25k rev/30d)",
+        "500_orders": "$79–$199+ (rev tier)",
+        "1500_orders": "$199+ (rev tier)",
+        "5000_orders": "Custom / revenue tier",
+        "10000_orders": "Custom / revenue tier"
+      },
+      "notes": "Live App Store card starts at $79/mo up to $25k monthly online revenue."
+    },
+    {
+      "app_key": "Nosto",
+      "display_name": "Nosto",
+      "developer": "Nosto",
+      "rating": null,
+      "review_count": null,
+      "pricing_model": "Custom annual enterprise contract",
+      "order_tier_tax": true,
+      "revenue_share": false,
+      "source_url": "https://www.nosto.com/pricing/",
+      "verification_status": "vendor_sales_led_no_public_price",
+      "verified_at": "2026-12-23",
+      "tco_monthly_usd": {
+        "250_orders": "Custom quote",
+        "500_orders": "Custom quote",
+        "1500_orders": "Custom quote",
+        "5000_orders": "Custom quote",
+        "10000_orders": "Custom quote"
+      },
+      "notes": "Sales-led enterprise personalization platform; no public self-serve pricing tiers."
+    },
+    {
+      "app_key": "Searchspring",
+      "display_name": "Searchspring (Athos Commerce)",
+      "developer": "Athos Commerce",
+      "rating": null,
+      "review_count": null,
+      "pricing_model": "Custom annual contract",
+      "order_tier_tax": true,
+      "revenue_share": false,
+      "source_url": "https://searchspring.com/pricing/",
+      "verification_status": "web_search_secondary",
+      "verified_at": "2026-12-23",
+      "tco_monthly_usd": {
+        "250_orders": "Custom (~$500+/mo)*",
+        "500_orders": "Custom (~$500+/mo)*",
+        "1500_orders": "Custom (~$500–$1,000+/mo)*",
+        "5000_orders": "Custom (~$1,000+/mo)*",
+        "10000_orders": "Custom enterprise ACV*"
+      },
+      "notes": "*Annual contract, no self-serve month-to-month plan; secondary industry estimate ACV $6k–$24k+/yr."
+    }
+  ],
+  "pick_skip_decision_matrix": [
+    {
+      "tool": "Shopify Search & Discovery",
+      "pick_if": "You have < 50 SKUs, rarely launch new products, and want $0 app overhead with a few hand-curated complementary pairs.",
+      "skip_if": "You run 100–5,000 SKUs, change stock/launches weekly, or want automatic catalog-wide rules, shipping-gap bridging, or 50/50 split testing."
+    },
+    {
+      "tool": "Cartmatch: Cart Upsells",
+      "pick_if": "You run a complex multi-SKU Shopify catalog (accessories, sizes, models, routines), want catalog-wide plain-English rules instead of manual SKU mapping, need built-in 50/50 split testing, and want flat $29/mo pricing with 0% revenue share (Founding Rate, first 25 brands, 30-day free trial).",
+      "skip_if": "You need a full custom cart-drawer theme replacement, post-purchase checkout extensions, or a paid partner-brand monetization network."
+    },
+    {
+      "tool": "Rebuy",
+      "pick_if": "You are a high-AOV/high-volume DTC brand ($5M+ GMV) that wants one modular suite spanning Smart Cart, AI Search, Collections, Post-Purchase, and Flows — and you have engineering/CRO bandwidth to maintain rules and monitor INP/scripts.",
+      "skip_if": "You are sensitive to total-store-order (OPM) billing scaling (incl. POS & subscription renewals) or only need accurate cart/product complementary matching without replacing your theme cart drawer."
+    },
+    {
+      "tool": "Selleasy",
+      "pick_if": "You want low-cost PDP 'Frequently Bought Together' bundles with unlimited orders ($0–$29/mo) and mostly manual curated rules.",
+      "skip_if": "You rely heavily on Shop Pay / Apple Pay express buttons on PDPs (PDP widgets can get bypassed!) or outgrow 1,000–2,500 AI recs/mo caps on large catalogs."
+    },
+    {
+      "tool": "UpCart",
+      "pick_if": "Your theme lacks a solid slide-out cart drawer and you want a polished visual drawer + free-shipping bar + add-on toggles with custom CSS.",
+      "skip_if": "You run > 500–1,000 orders/mo on tight app budgets (order brackets climb) or need deep catalog-compatibility recommendation logic."
+    },
+    {
+      "tool": "AfterSell",
+      "pick_if": "Most of your buyers complete standard card checkout (not Apple Pay/Shop Pay bypass where applicable) and you specifically want 1-click post-purchase funnel offers + Rokt Thanks monetization.",
+      "skip_if": "You want pre-purchase cart relevance without per-order overage fees above 500 monthly orders."
+    },
+    {
+      "tool": "CBB Frequently Bought Together",
+      "pick_if": "You want a proven, set-and-forget Amazon-style PDP bundle widget capped at $39.99/mo regardless of order volume.",
+      "skip_if": "Your conversion funnel lives inside the cart drawer rather than below the fold on the PDP."
+    },
+    {
+      "tool": "BOGOS",
+      "pick_if": "Your primary AOV lever is promotional mechanics: Free Gift with Purchase, BOGO, Buy X Get Y, or tiered volume discounts.",
+      "skip_if": "You need ongoing catalog-wide complementary recommendations rather than campaign-driven gift/discount promos (also watch $0.05/extra promo order overages)."
+    }
+  ]
+}

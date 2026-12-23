@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "Shopify Storefront Speed, Theme & App Stack Benchmark (2026/2027)"
+message: "If you use or cite this dataset, please credit CartMatch and link to https://cartmatch.io/guides/shopify-speed-optimization-data."
+type: dataset
+authors:
+  - name: "CartMatch"
+    website: "https://cartmatch.io"
+repository-code: "https://github.com/cartmatch-io/shopify-benchmark-2026"
+url: "https://cartmatch.io/guides/shopify-speed-optimization-data"
+version: "1.1.0"
+date-released: "2026-12-23"
+license: CC-BY-4.0
+keywords:
+  - shopify
+  - core-web-vitals
+  - crux
+  - http-archive
+  - web-performance
+  - ecommerce
+  - shopify-themes
+  - shopify-apps
+  - open-data
+abstract: "Confounder-controlled empirical dataset covering 27,165 Shopify storefronts (Chrome UX Report mobile p75 2026-10 joined with HTTP Archive 2026-11-01), 1,564 live-themed stores across 15 themes (with 15/15 official theme demo comparisons), 100 live-verified multi-SKU DTC brands, 167 strictly verified widget audits, and live-verified vendor pricing (2026-12-23)."

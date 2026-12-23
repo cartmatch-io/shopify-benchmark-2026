@@ -1,0 +1,989 @@
+{
+  "slug": "rebuy-vs-aftersell",
+  "generated_at": "2026-12-23T09:33:35.281401+00:00",
+  "source": "BQ 27,165 HTTP Archive (upsell_apps)",
+  "sample_sizes": {
+    "Rebuy_only": 1772,
+    "AfterSell_only": 740,
+    "both_overlap_double_billing_signal": 17,
+    "overlap_pct_of_a": 0.95,
+    "overlap_pct_of_b": 2.25
+  },
+  "adoption_by_country": {
+    "US": {
+      "n_country": 10208,
+      "Rebuy": {
+        "k": 1090,
+        "n": 10208,
+        "pct": 10.68,
+        "ci95_pct": [
+          10.09,
+          11.29
+        ]
+      },
+      "AfterSell": {
+        "k": 357,
+        "n": 10208,
+        "pct": 3.5,
+        "ci95_pct": [
+          3.16,
+          3.87
+        ]
+      },
+      "both_overlap": 11
+    },
+    "GB": {
+      "n_country": 4261,
+      "Rebuy": {
+        "k": 178,
+        "n": 4261,
+        "pct": 4.18,
+        "ci95_pct": [
+          3.62,
+          4.82
+        ]
+      },
+      "AfterSell": {
+        "k": 92,
+        "n": 4261,
+        "pct": 2.16,
+        "ci95_pct": [
+          1.76,
+          2.64
+        ]
+      },
+      "both_overlap": 1
+    },
+    "CA": {
+      "n_country": 2188,
+      "Rebuy": {
+        "k": 152,
+        "n": 2188,
+        "pct": 6.95,
+        "ci95_pct": [
+          5.96,
+          8.09
+        ]
+      },
+      "AfterSell": {
+        "k": 48,
+        "n": 2188,
+        "pct": 2.19,
+        "ci95_pct": [
+          1.66,
+          2.9
+        ]
+      },
+      "both_overlap": 1
+    },
+    "AU": {
+      "n_country": 1953,
+      "Rebuy": {
+        "k": 108,
+        "n": 1953,
+        "pct": 5.53,
+        "ci95_pct": [
+          4.6,
+          6.63
+        ]
+      },
+      "AfterSell": {
+        "k": 46,
+        "n": 1953,
+        "pct": 2.36,
+        "ci95_pct": [
+          1.77,
+          3.13
+        ]
+      },
+      "both_overlap": 3
+    },
+    "NZ": {
+      "n_country": 862,
+      "Rebuy": {
+        "k": 44,
+        "n": 862,
+        "pct": 5.1,
+        "ci95_pct": [
+          3.82,
+          6.78
+        ]
+      },
+      "AfterSell": {
+        "k": 40,
+        "n": 862,
+        "pct": 4.64,
+        "ci95_pct": [
+          3.43,
+          6.26
+        ]
+      },
+      "both_overlap": 0
+    },
+    "DE": {
+      "n_country": 3351,
+      "Rebuy": {
+        "k": 71,
+        "n": 3351,
+        "pct": 2.12,
+        "ci95_pct": [
+          1.68,
+          2.66
+        ]
+      },
+      "AfterSell": {
+        "k": 71,
+        "n": 3351,
+        "pct": 2.12,
+        "ci95_pct": [
+          1.68,
+          2.66
+        ]
+      },
+      "both_overlap": 1
+    },
+    "NL": {
+      "n_country": 1486,
+      "Rebuy": {
+        "k": 43,
+        "n": 1486,
+        "pct": 2.89,
+        "ci95_pct": [
+          2.16,
+          3.87
+        ]
+      },
+      "AfterSell": {
+        "k": 19,
+        "n": 1486,
+        "pct": 1.28,
+        "ci95_pct": [
+          0.82,
+          1.99
+        ]
+      },
+      "both_overlap": 0
+    },
+    "IE": {
+      "n_country": 810,
+      "Rebuy": {
+        "k": 44,
+        "n": 810,
+        "pct": 5.43,
+        "ci95_pct": [
+          4.07,
+          7.21
+        ]
+      },
+      "AfterSell": {
+        "k": 22,
+        "n": 810,
+        "pct": 2.72,
+        "ci95_pct": [
+          1.8,
+          4.08
+        ]
+      },
+      "both_overlap": 0
+    },
+    "DK": {
+      "n_country": 674,
+      "Rebuy": {
+        "k": 25,
+        "n": 674,
+        "pct": 3.71,
+        "ci95_pct": [
+          2.52,
+          5.42
+        ]
+      },
+      "AfterSell": {
+        "k": 23,
+        "n": 674,
+        "pct": 3.41,
+        "ci95_pct": [
+          2.28,
+          5.07
+        ]
+      },
+      "both_overlap": 0
+    },
+    "CH": {
+      "n_country": 561,
+      "Rebuy": {
+        "k": 12,
+        "n": 561,
+        "pct": 2.14,
+        "ci95_pct": [
+          1.23,
+          3.7
+        ]
+      },
+      "AfterSell": {
+        "k": 21,
+        "n": 561,
+        "pct": 3.74,
+        "ci95_pct": [
+          2.46,
+          5.65
+        ]
+      },
+      "both_overlap": 0
+    },
+    "SE": {
+      "n_country": 491,
+      "Rebuy": {
+        "k": 15,
+        "n": 491,
+        "pct": 3.05,
+        "ci95_pct": [
+          1.86,
+          4.98
+        ]
+      },
+      "AfterSell": {
+        "k": 8,
+        "n": 491,
+        "pct": 1.63,
+        "ci95_pct": [
+          0.83,
+          3.18
+        ]
+      },
+      "both_overlap": 0
+    },
+    "AT": {
+      "n_country": 320,
+      "Rebuy": {
+        "k": 7,
+        "n": 320,
+        "pct": 2.19,
+        "ci95_pct": [
+          1.06,
+          4.45
+        ]
+      },
+      "AfterSell": {
+        "k": 10,
+        "n": 320,
+        "pct": 3.12,
+        "ci95_pct": [
+          1.71,
+          5.66
+        ]
+      },
+      "both_overlap": 0
+    }
+  },
+  "adoption_by_crux_bucket": {
+    "<=100k": {
+      "n_bucket": 1369,
+      "Rebuy": {
+        "k": 48,
+        "n": 1369,
+        "pct": 3.51,
+        "ci95_pct": [
+          2.65,
+          4.62
+        ]
+      },
+      "AfterSell": {
+        "k": 24,
+        "n": 1369,
+        "pct": 1.75,
+        "ci95_pct": [
+          1.18,
+          2.6
+        ]
+      }
+    },
+    "100k-500k": {
+      "n_bucket": 10140,
+      "Rebuy": {
+        "k": 725,
+        "n": 10140,
+        "pct": 7.15,
+        "ci95_pct": [
+          6.66,
+          7.67
+        ]
+      },
+      "AfterSell": {
+        "k": 337,
+        "n": 10140,
+        "pct": 3.32,
+        "ci95_pct": [
+          2.99,
+          3.69
+        ]
+      }
+    },
+    "500k-1M": {
+      "n_bucket": 15656,
+      "Rebuy": {
+        "k": 1016,
+        "n": 15656,
+        "pct": 6.49,
+        "ci95_pct": [
+          6.11,
+          6.89
+        ]
+      },
+      "AfterSell": {
+        "k": 396,
+        "n": 15656,
+        "pct": 2.53,
+        "ci95_pct": [
+          2.29,
+          2.79
+        ]
+      }
+    }
+  },
+  "distributions": {
+    "Rebuy_only": {
+      "lcp_ms": {
+        "n": 1769,
+        "small_sample": false,
+        "no_ranking_claim": false,
+        "mean": 1611.64,
+        "sd": 550.61,
+        "p10": 1000.0,
+        "p25": 1200.0,
+        "p50": 1500.0,
+        "p75": 1900.0,
+        "p90": 2300.0,
+        "iqr": 700.0,
+        "median_ci95": [
+          1500.0,
+          1500.0
+        ],
+        "mean_ci95": [
+          1586.99,
+          1638.84
+        ]
+      },
+      "inp_ms": {
+        "n": 1752,
+        "small_sample": false,
+        "no_ranking_claim": false,
+        "mean": 152.47,
+        "sd": 109.47,
+        "p10": 100.0,
+        "p25": 100.0,
+        "p50": 125.0,
+        "p75": 175.0,
+        "p90": 200.0,
+        "iqr": 75.0,
+        "median_ci95": [
+          125.0,
+          150.0
+        ],
+        "mean_ci95": [
+          147.83,
+          157.72
+        ]
+      },
+      "scripts": {
+        "n": 1772,
+        "small_sample": false,
+        "no_ranking_claim": false,
+        "mean": 322.17,
+        "sd": 84.98,
+        "p10": 217.1,
+        "p25": 283.0,
+        "p50": 330.0,
+        "p75": 374.0,
+        "p90": 414.0,
+        "iqr": 91.0,
+        "median_ci95": [
+          325.0,
+          333.5
+        ],
+        "mean_ci95": [
+          318.34,
+          326.13
+        ]
+      },
+      "cwv": {
+        "lcp": {
+          "n": 1769,
+          "good_lte_2500": {
+            "k": 1676,
+            "n": 1769,
+            "pct": 94.74,
+            "ci95_pct": [
+              93.6,
+              95.69
+            ]
+          },
+          "needs_improvement_2500_4000": {
+            "k": 87,
+            "n": 1769,
+            "pct": 4.92,
+            "ci95_pct": [
+              4.0,
+              6.03
+            ]
+          },
+          "poor_gt_4000": {
+            "k": 6,
+            "n": 1769,
+            "pct": 0.34,
+            "ci95_pct": [
+              0.16,
+              0.74
+            ]
+          },
+          "not_good_gt_2500": {
+            "k": 93,
+            "n": 1769,
+            "pct": 5.26,
+            "ci95_pct": [
+              4.31,
+              6.4
+            ]
+          }
+        },
+        "inp": {
+          "n": 1752,
+          "good_lte_200": {
+            "k": 1585,
+            "n": 1752,
+            "pct": 90.47,
+            "ci95_pct": [
+              89.0,
+              91.76
+            ]
+          },
+          "needs_improvement_200_500": {
+            "k": 152,
+            "n": 1752,
+            "pct": 8.68,
+            "ci95_pct": [
+              7.45,
+              10.09
+            ]
+          },
+          "poor_gt_500": {
+            "k": 15,
+            "n": 1752,
+            "pct": 0.86,
+            "ci95_pct": [
+              0.52,
+              1.41
+            ]
+          },
+          "not_good_gt_200": {
+            "k": 167,
+            "n": 1752,
+            "pct": 9.53,
+            "ci95_pct": [
+              8.24,
+              11.0
+            ]
+          }
+        }
+      }
+    },
+    "AfterSell_only": {
+      "lcp_ms": {
+        "n": 734,
+        "small_sample": false,
+        "no_ranking_claim": false,
+        "mean": 1734.88,
+        "sd": 702.0,
+        "p10": 1000.0,
+        "p25": 1300.0,
+        "p50": 1600.0,
+        "p75": 2100.0,
+        "p90": 2600.0,
+        "iqr": 800.0,
+        "median_ci95": [
+          1548.75,
+          1700.0
+        ],
+        "mean_ci95": [
+          1684.33,
+          1788.7
+        ]
+      },
+      "inp_ms": {
+        "n": 719,
+        "small_sample": false,
+        "no_ranking_claim": false,
+        "mean": 154.52,
+        "sd": 82.15,
+        "p10": 100.0,
+        "p25": 100.0,
+        "p50": 150.0,
+        "p75": 175.0,
+        "p90": 225.0,
+        "iqr": 75.0,
+        "median_ci95": [
+          150.0,
+          150.0
+        ],
+        "mean_ci95": [
+          148.96,
+          160.68
+        ]
+      },
+      "scripts": {
+        "n": 740,
+        "small_sample": false,
+        "no_ranking_claim": false,
+        "mean": 287.38,
+        "sd": 109.67,
+        "p10": 89.8,
+        "p25": 255.5,
+        "p50": 308.0,
+        "p75": 356.0,
+        "p90": 395.0,
+        "iqr": 100.5,
+        "median_ci95": [
+          303.0,
+          313.0
+        ],
+        "mean_ci95": [
+          279.0,
+          294.86
+        ]
+      },
+      "cwv": {
+        "lcp": {
+          "n": 734,
+          "good_lte_2500": {
+            "k": 652,
+            "n": 734,
+            "pct": 88.83,
+            "ci95_pct": [
+              86.34,
+              90.91
+            ]
+          },
+          "needs_improvement_2500_4000": {
+            "k": 76,
+            "n": 734,
+            "pct": 10.35,
+            "ci95_pct": [
+              8.35,
+              12.77
+            ]
+          },
+          "poor_gt_4000": {
+            "k": 6,
+            "n": 734,
+            "pct": 0.82,
+            "ci95_pct": [
+              0.38,
+              1.77
+            ]
+          },
+          "not_good_gt_2500": {
+            "k": 82,
+            "n": 734,
+            "pct": 11.17,
+            "ci95_pct": [
+              9.09,
+              13.66
+            ]
+          }
+        },
+        "inp": {
+          "n": 719,
+          "good_lte_200": {
+            "k": 640,
+            "n": 719,
+            "pct": 89.01,
+            "ci95_pct": [
+              86.52,
+              91.09
+            ]
+          },
+          "needs_improvement_200_500": {
+            "k": 75,
+            "n": 719,
+            "pct": 10.43,
+            "ci95_pct": [
+              8.4,
+              12.88
+            ]
+          },
+          "poor_gt_500": {
+            "k": 4,
+            "n": 719,
+            "pct": 0.56,
+            "ci95_pct": [
+              0.22,
+              1.42
+            ]
+          },
+          "not_good_gt_200": {
+            "k": 79,
+            "n": 719,
+            "pct": 10.99,
+            "ci95_pct": [
+              8.91,
+              13.48
+            ]
+          }
+        }
+      }
+    },
+    "both_overlap": {
+      "lcp_ms": {
+        "n": 17,
+        "small_sample": true,
+        "no_ranking_claim": false,
+        "mean": 1905.88,
+        "sd": 706.64,
+        "p10": 1060.0,
+        "p25": 1500.0,
+        "p50": 2000.0,
+        "p75": 2400.0,
+        "p90": 2580.0,
+        "iqr": 900.0,
+        "median_ci95": null,
+        "mean_ci95": null
+      },
+      "inp_ms": {
+        "n": 17,
+        "small_sample": true,
+        "no_ranking_claim": false,
+        "mean": 163.24,
+        "sd": 76.09,
+        "p10": 100.0,
+        "p25": 125.0,
+        "p50": 125.0,
+        "p75": 175.0,
+        "p90": 285.0,
+        "iqr": 50.0,
+        "median_ci95": null,
+        "mean_ci95": null
+      },
+      "scripts": {
+        "n": 17,
+        "small_sample": true,
+        "no_ranking_claim": false,
+        "mean": 331.82,
+        "sd": 125.47,
+        "p10": 168.6,
+        "p25": 321.0,
+        "p50": 348.0,
+        "p75": 388.0,
+        "p90": 450.8,
+        "iqr": 67.0,
+        "median_ci95": null,
+        "mean_ci95": null
+      }
+    }
+  },
+  "direct_head_to_head_controlled": {
+    "interpretation": "Positive coefficient = Rebuy slower than AfterSell (reference); negative = Rebuy faster.",
+    "lcp_excl_scripts_total_footprint": {
+      "coef": -0.023734,
+      "se_hc3": 0.016339,
+      "ci95": [
+        -0.055759,
+        0.00829
+      ],
+      "z": -1.453,
+      "p_value": 0.146334,
+      "pct_effect": -2.35,
+      "pct_ci95": [
+        -5.42,
+        0.83
+      ],
+      "delta_at_ref_median": -37.5,
+      "delta_ci95_at_ref": [
+        -86.8,
+        13.3
+      ]
+    },
+    "lcp_incl_scripts_residual": {
+      "coef": -0.037545,
+      "se_hc3": 0.016261,
+      "ci95": [
+        -0.069415,
+        -0.005674
+      ],
+      "z": -2.309,
+      "p_value": 0.020948,
+      "pct_effect": -3.68,
+      "pct_ci95": [
+        -6.71,
+        -0.57
+      ],
+      "delta_at_ref_median": -59.0,
+      "delta_ci95_at_ref": [
+        -107.3,
+        -9.1
+      ]
+    },
+    "inp_excl_scripts_total_footprint": {
+      "coef": 0.017218,
+      "se_hc3": 0.017738,
+      "ci95": [
+        -0.017549,
+        0.051984
+      ],
+      "z": 0.971,
+      "p_value": 0.331732,
+      "pct_effect": 1.74,
+      "pct_ci95": [
+        -1.74,
+        5.34
+      ],
+      "delta_at_ref_median": 2.6,
+      "delta_ci95_at_ref": [
+        -2.6,
+        8.0
+      ]
+    },
+    "stratified_nonparametric_lcp": {
+      "strata_used": 25,
+      "n_treat": 1741,
+      "n_control": 720,
+      "weighted_diff_mean": -108.86,
+      "ci95": [
+        -164.76,
+        -56.54
+      ],
+      "geometric_pct_diff": -4.4
+    },
+    "raw_diff_median_lcp": {
+      "n_a": 1769,
+      "n_b": 734,
+      "median_a": 1500.0,
+      "median_b": 1600.0,
+      "diff": -100.0,
+      "ci95": [
+        -200.0,
+        -50.0
+      ],
+      "p_boot_two_sided": 0.046,
+      "small_sample": false
+    }
+  },
+  "tech_stack_affinity": {
+    "Rebuy": {
+      "klaviyo_pct": 86.0,
+      "gorgias_pct": 33.18,
+      "elevar_pct": 13.43,
+      "attentive_pct": 14.0,
+      "northbeam_pct": 6.26,
+      "postscript_pct": 8.01,
+      "skio_pct": 1.86,
+      "paid_ads_pct": 86.0,
+      "ab_testing_pct_xray": 25.3,
+      "xray_n": 664,
+      "top_themes_xray": [
+        [
+          "Dawn",
+          100
+        ],
+        [
+          "Impulse",
+          48
+        ],
+        [
+          "Horizon",
+          22
+        ],
+        [
+          "Prestige",
+          20
+        ],
+        [
+          "Impact",
+          18
+        ]
+      ]
+    },
+    "AfterSell": {
+      "klaviyo_pct": 78.38,
+      "gorgias_pct": 15.54,
+      "elevar_pct": 7.97,
+      "attentive_pct": 5.68,
+      "northbeam_pct": 5.27,
+      "postscript_pct": 6.62,
+      "skio_pct": 2.57,
+      "paid_ads_pct": 83.92,
+      "ab_testing_pct_xray": 22.7,
+      "xray_n": 22,
+      "top_themes_xray": [
+        [
+          "Horizon",
+          3
+        ],
+        [
+          "Prestige",
+          3
+        ],
+        [
+          "Enterprise",
+          2
+        ],
+        [
+          "SDG Shopify Skeleton",
+          1
+        ],
+        [
+          "Dawn",
+          1
+        ]
+      ]
+    }
+  },
+  "verified_pricing": {
+    "Rebuy": {
+      "app_key": "Rebuy",
+      "display_name": "Rebuy Personalization Engine",
+      "developer": "Rebuy",
+      "rating": 4.8,
+      "review_count": 864,
+      "pricing_model": "Modular packages + total store orders/month (OPM)",
+      "order_tier_tax": true,
+      "revenue_share": false,
+      "source_url": "https://apps.shopify.com/rebuy",
+      "verification_status": "live_app_store_http_200",
+      "verified_at": "2026-12-23",
+      "tco_monthly_usd": {
+        "250_orders": "$25–$45 (1 module)",
+        "500_orders": "$45 (Cart & Merch base)",
+        "1500_orders": "~$89+ (1 module; scales w/ OPM)*",
+        "5000_orders": "Scales w/ OPM (custom slider)*",
+        "10000_orders": "Custom Enterprise quote*"
+      },
+      "notes": "Verified live on apps.shopify.com/rebuy: Rebuy Monetize free; Post-Purchase from $25/mo, Search & Flows from $35/mo, Cart & Merchandise from $45/mo. Scales with total store orders (online + POS + renewals). Multi-package bundle discounts up to 30%. *Exact mid/high OPM quotes live inside Rebuy's interactive slider."
+    },
+    "AfterSell": {
+      "app_key": "AfterSell",
+      "display_name": "Aftersell Post Purchase Upsell",
+      "developer": "AfterSell (Rokt)",
+      "rating": 4.9,
+      "review_count": 1148,
+      "pricing_model": "Base fee + per-order fee >500 orders (capped)",
+      "order_tier_tax": true,
+      "revenue_share": false,
+      "source_url": "https://apps.shopify.com/aftersell",
+      "verification_status": "live_app_store_http_200 + vendor_docs_search",
+      "verified_at": "2026-12-23",
+      "tco_monthly_usd": {
+        "250_orders": "$34.99 (PP) / $79.99 (Complete)",
+        "500_orders": "$34.99 (PP) / $79.99 (Complete)",
+        "1500_orders": "$84.99 (PP) / $149.99 (Complete)*",
+        "5000_orders": "$259.99 (PP) / $394.99 (Complete)*",
+        "10000_orders": "$509.99 (PP) / $744.99 (Complete)*"
+      },
+      "notes": "Live App Store base cards: Post-Purchase $34.99/mo, Pre-Purchase $59.99/mo, Complete $79.99/mo. *Per-order overage above 500 orders ($0.05 PP cap $999.99, $0.03 Pre cap $599.99, $0.07 Complete cap $1,359.99) sourced from aftersell.com search snippet."
+    }
+  },
+  "example_brands": {
+    "Rebuy": [
+      {
+        "domain": "humehealth.com",
+        "country": "US",
+        "crux_rank_bucket": "<=100k",
+        "mobile_p75_lcp_ms": 2100.0,
+        "mobile_p75_inp_ms": 125.0,
+        "home_script_count": 410,
+        "live_verified_2026_12_23": true,
+        "detector_url": "/tools/shopify-app-detector?domain=humehealth.com"
+      },
+      {
+        "domain": "goosecreek.com",
+        "country": "US",
+        "crux_rank_bucket": "<=100k",
+        "mobile_p75_lcp_ms": 2700.0,
+        "mobile_p75_inp_ms": 200.0,
+        "home_script_count": 465,
+        "live_verified_2026_12_23": true,
+        "detector_url": "/tools/shopify-app-detector?domain=goosecreek.com"
+      },
+      {
+        "domain": "poppyandpeonies.com",
+        "country": "CA",
+        "crux_rank_bucket": "<=100k",
+        "mobile_p75_lcp_ms": 1100.0,
+        "mobile_p75_inp_ms": 425.0,
+        "home_script_count": 300,
+        "live_verified_2026_12_23": true,
+        "detector_url": "/tools/shopify-app-detector?domain=poppyandpeonies.com"
+      },
+      {
+        "domain": "cadenlane.com",
+        "country": "US",
+        "crux_rank_bucket": "<=100k",
+        "mobile_p75_lcp_ms": 2200.0,
+        "mobile_p75_inp_ms": 175.0,
+        "home_script_count": 452,
+        "live_verified_2026_12_23": true,
+        "detector_url": "/tools/shopify-app-detector?domain=cadenlane.com"
+      },
+      {
+        "domain": "midnighthour.com",
+        "country": "US",
+        "crux_rank_bucket": "<=100k",
+        "mobile_p75_lcp_ms": 1500.0,
+        "mobile_p75_inp_ms": 175.0,
+        "home_script_count": 210,
+        "live_verified_2026_12_23": true,
+        "detector_url": "/tools/shopify-app-detector?domain=midnighthour.com"
+      }
+    ],
+    "AfterSell": [
+      {
+        "domain": "aldoshoes.com",
+        "country": "CA",
+        "crux_rank_bucket": "<=100k",
+        "mobile_p75_lcp_ms": 1300.0,
+        "mobile_p75_inp_ms": 175.0,
+        "home_script_count": 332,
+        "live_verified_2026_12_23": true,
+        "detector_url": "/tools/shopify-app-detector?domain=aldoshoes.com"
+      },
+      {
+        "domain": "nutritiongeeks.co",
+        "country": "GB",
+        "crux_rank_bucket": "<=100k",
+        "mobile_p75_lcp_ms": 1600.0,
+        "mobile_p75_inp_ms": 150.0,
+        "home_script_count": 362,
+        "live_verified_2026_12_23": true,
+        "detector_url": "/tools/shopify-app-detector?domain=nutritiongeeks.co"
+      },
+      {
+        "domain": "microperfumes.com",
+        "country": "US",
+        "crux_rank_bucket": "<=100k",
+        "mobile_p75_lcp_ms": 1300.0,
+        "mobile_p75_inp_ms": 125.0,
+        "home_script_count": 343,
+        "live_verified_2026_12_23": true,
+        "detector_url": "/tools/shopify-app-detector?domain=microperfumes.com"
+      },
+      {
+        "domain": "lymphoria.co",
+        "country": "US",
+        "crux_rank_bucket": "<=100k",
+        "mobile_p75_lcp_ms": 1300.0,
+        "mobile_p75_inp_ms": 150.0,
+        "home_script_count": 28,
+        "live_verified_2026_12_23": true,
+        "detector_url": "/tools/shopify-app-detector?domain=lymphoria.co"
+      },
+      {
+        "domain": "resilia.shop",
+        "country": "US",
+        "crux_rank_bucket": "<=100k",
+        "mobile_p75_lcp_ms": 2800.0,
+        "mobile_p75_inp_ms": 225.0,
+        "home_script_count": 469,
+        "live_verified_2026_12_23": true,
+        "detector_url": "/tools/shopify-app-detector?domain=resilia.shop"
+      }
+    ]
+  }
+}
